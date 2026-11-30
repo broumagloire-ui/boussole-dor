@@ -24,6 +24,23 @@ node outils/serveur.mjs 8793     # aperçu sur l'ordinateur (appli + packs)
 node outils/apercu-marque.mjs    # planche de marque dans apercus/
 ```
 
+## Publication automatique (phase 2)
+
+Chaque matin vers 6 h 30 (Abidjan), `.github/workflows/publier.yml` lance `usine/publier.mjs`, qui lit le pack du jour
+sur GitHub Pages et le publie sur chaque réseau dont le jeton est rangé dans les secrets du dépôt :
+
+| Réseau | Secret | Ce qui est publié |
+|---|---|---|
+| Telegram (`@boussoledorcoach`) | `TELEGRAM_BOT_TOKEN` (robot créé avec @BotFather, administrateur de la chaîne) | la vidéo avec la légende, puis l'audio |
+
+Sans secret, le réseau est ignoré : supprimer le secret coupe la publication. Un journal (cache GitHub) empêche de
+publier deux fois le même jour. À la main : onglet Actions → « Publication Boussole d'Or » → Run workflow
+(par défaut en mode essai : vérifie le robot sans rien publier).
+
+```
+node usine/publier.mjs --date 2026-12-01 --essai   # montre ce qui serait publié
+```
+
 ## Règles du contenu
 
 - Versets : Louis Segond 1910 (domaine public), en toutes lettres dans la voix (« Josué, chapitre un, verset neuf »).

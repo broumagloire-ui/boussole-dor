@@ -1,0 +1,71 @@
+# Publication automatique : chaque matin, publie le pack du jour (déjà fabriqué par l'usine)
+# sur les réseaux dont le jeton est rangé dans les secrets du dépôt.
+#   Telegram : secret TELEGRAM_BOT_TOKEN (robot administrateur de la chaîne @boussoledorcoach)
+# Sans jeton, le réseau est simplement ignoré : retirer le secret = couper la publication.
+name: Publication Boussole d'Or
+
+on:
+  schedule:
+    - cron: '30 6 * * *'   # chaque jour vers 6 h 30, heure d'Abidjan (= UTC) ; GitHub peut avoir quelques minutes de retard
+  workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
+    inputs:
+      date:
+        description: "Jour à publier (AAAA-MM-JJ). Vide = aujourd'hui"
+        required: false
+        default: ''
+      essai:
+        description: 'Essai : vérifier le robot sans rien publier'
+        type: boolean
+        default: true
+      forcer:
+        description: 'Republier même si déjà fait ce jour-là'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Quel jour publier ?
+        id: jour
+        env:
+          DATE_DEMANDEE: ${{ inputs.date }}
+        run: |
+          J="${DATE_DEMANDEE:-$(date -u +%F)}"
+          if ! [[ "$J" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then echo "Date invalide : $J"; exit 1; fi
+          echo "date=$J" >> "$GITHUB_OUTPUT"
+
+      - name: Journal des publications (évite de publier deux fois le même jour)
+        uses: actions/cache/restore@v4
+        with:
+          path: journal
+          key: journal-${{ steps.jour.outputs.date }}-${{ github.run_id }}
+          restore-keys: journal-${{ steps.jour.outputs.date }}-
+
+      - name: Publier
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ESSAI: ${{ inputs.essai && '--essai' || '' }}
+          FORCER: ${{ inputs.forcer && '--forcer' || '' }}
+        run: node usine/publier.mjs --date "${{ steps.jour.outputs.date }}" --journal journal $ESSAI $FORCER
+
+      - name: Garder le journal
+        if: always() && hashFiles('journal/*') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: journal
+          key: journal-${{ steps.jour.outputs.date }}-${{ github.run_id }}
