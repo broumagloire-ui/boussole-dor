@@ -1,0 +1,62 @@
+# L'usine Boussole d'Or : chaque nuit, fabrique les packs des jours à venir (images, voix, vidéo, audio)
+# et les publie sur GitHub Pages (branche gh-pages), où l'appli les télécharge.
+name: Usine Boussole d'Or
+
+on:
+  schedule:
+    - cron: '15 1 * * *'   # chaque nuit à 1 h 15 (heure d'Abidjan = UTC)
+  workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
+  push:
+    branches: [main]
+    paths: ['contenu/**', 'usine/**', 'src/commun/**', 'marque/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: usine
+  cancel-in-progress: false
+
+jobs:
+  fabriquer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Reprendre les packs déjà publiés (pour ne refaire que ce qui manque)
+        run: |
+          mkdir -p site
+          if git fetch --depth=1 origin gh-pages; then git archive FETCH_HEAD | tar -x -C site; fi
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installer les outils
+        run: |
+          pip install edge-tts
+          npm ci
+
+      - name: Vérifier la banque de contenu
+        run: node outils/verifier.mjs
+
+      - name: Fabriquer les packs (J-3 à J+7) et les bonus
+        env:
+          PYTHON: python
+        run: node usine/fabriquer.mjs --fenetre --bonus --sortie site
+
+      - name: Publier sur GitHub Pages
+        run: |
+          cd site
+          git init -q -b gh-pages
+          git config user.name "usine-boussole"
+          git config user.email "usine-boussole@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Packs du $(date -u +%F)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages

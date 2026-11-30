@@ -1,0 +1,37 @@
+# Boussole d'Or — « Retrouve ton cap, chaque jour. »
+
+Appli Android (APK) de coach motivation : chaque jour, un pack prêt à publier (image post 4:5, image statut 9:16,
+vidéo 9:16 avec voix et musique, audio, légendes par réseau, défi du jour) + coaching perso (« Mon cap »).
+
+## Les trois morceaux
+
+| Dossier | Rôle |
+|---|---|
+| `contenu/` | La banque : `AAAA-MM.json` (un jour par entrée) et `bonus.json` (fêtes, examens…). |
+| `usine/` | Fabrique les packs : dessin (`src/commun/dessin.js`), voix Microsoft (`voix.py`, edge-tts), musique maison (`musique.mjs`), vidéo (ffmpeg). |
+| `src/` + `android/` | L'appli (JavaScript + Capacitor 8). Plugin Java `BoussolePlugin` : téléchargement et partage direct vers chaque réseau. |
+
+## Commandes
+
+```
+npm test                         # vérifie la banque (champs, longueurs, versets du dimanche…)
+npm run usine -- --du 2026-12-01 --au 2026-12-07   # fabrique des packs dans packs/
+npm run usine -- --fenetre --bonus                  # J-3 à J+7 + bonus (ce que fait GitHub chaque nuit)
+npm run musique                  # recompose les 3 musiques (marque/musique/)
+npm run build                    # appli web dans www/
+npm run apk                      # APK signé → OneDrive\Environnement travail claude\Boussole d'Or\
+node outils/serveur.mjs 8793     # aperçu sur l'ordinateur (appli + packs)
+node outils/apercu-marque.mjs    # planche de marque dans apercus/
+```
+
+## Règles du contenu
+
+- Versets : Louis Segond 1910 (domaine public), en toutes lettres dans la voix (« Josué, chapitre un, verset neuf »).
+- Citations : seulement si vérifiées ; sinon messages originaux de la marque. Proverbes : « Proverbe africain ».
+- Pas d'emoji dans `phrase`, `voix`, `action`, `titre` (dessinés ou lus à voix haute).
+- `or` = morceau exact de la phrase, affiché en doré.
+
+## Clé de signature
+
+`signature/` (jamais sur GitHub) : garder une copie de sauvegarde. Sans elle, impossible de mettre à jour l'appli
+sans la désinstaller.

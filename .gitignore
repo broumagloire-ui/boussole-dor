@@ -1,0 +1,23 @@
+# Jamais sur GitHub : la clé de signature de l'appli
+signature/
+
+# Fabriqués automatiquement
+node_modules/
+www/
+src/genere/
+packs/
+site/
+voix-cache/
+apercus/
+venv-voix/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+android/app/src/main/assets/public/
+*.apk
+*.aab
+.idea/

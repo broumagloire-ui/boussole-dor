@@ -1,0 +1,26 @@
+{
+  "appId": "local.boussole.dor",
+  "appName": "Boussole d’Or",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#06121F",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "launchShowDuration": 3000,
+      "backgroundColor": "#06121F",
+      "showSpinner": false,
+      "androidScaleType": "CENTER_CROP"
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_boussole",
+      "iconColor": "#E0A526"
+    },
+    "SystemBars": {
+      "insetsHandling": "css"
+    }
+  }
+}
