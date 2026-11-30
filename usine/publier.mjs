@@ -53,8 +53,22 @@ async function telecharger(pack, cle) {
 }
 
 // --- Telegram (API des robots) ---
+// Le jeton ressemble à 123456789:AAH… ; on le retrouve même s'il a été collé avec des espaces
+// ou avec le texte du message de BotFather autour.
+function jetonTelegram() {
+  const brut = process.env.TELEGRAM_BOT_TOKEN || '';
+  const trouve = brut.match(/\d{6,}:[A-Za-z0-9_-]{30,}/);
+  if (!trouve) {
+    throw new Error(
+      `le secret TELEGRAM_BOT_TOKEN n'a pas la forme d'un jeton (${brut.trim().length} caractères ; attendu : ` +
+        `des chiffres, « : », puis une trentaine de lettres, comme 123456789:AAH…). Recopie-le depuis BotFather.`,
+    );
+  }
+  return trouve[0];
+}
+
 async function telegram(methode, corps) {
-  const jeton = process.env.TELEGRAM_BOT_TOKEN;
+  const jeton = jetonTelegram();
   let r;
   try {
     r = await fetch(`https://api.telegram.org/bot${jeton}/${methode}`, {
