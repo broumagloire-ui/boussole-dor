@@ -11,6 +11,7 @@ site/
 voix-cache/
 apercus/
 venv-voix/
+__pycache__/
 
 # Android
 android/.gradle/
