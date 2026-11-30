@@ -9,6 +9,8 @@
 //
 // Les jetons viennent des variables d'environnement (secrets GitHub), jamais du code ni de l'appli :
 //   TELEGRAM_BOT_TOKEN  jeton du robot Telegram (créé avec @BotFather), administrateur de la chaîne
+//   META_PAGE_TOKEN     clé de la Page Facebook (outils/jetons-meta.mjs), sert aussi pour Instagram
+// Pour de vrai, seuls les réseaux listés dans config.json → publication.actifs sont publiés.
 //
 // Le script lit les packs déjà fabriqués sur GitHub Pages : il n'a besoin d'aucun paquet npm.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
@@ -91,6 +93,49 @@ async function telegram(methode, corps) {
   return d.result;
 }
 
+// --- Meta : Page Facebook et Instagram (clé de la Page, qui n'expire pas) ---
+const META = CONFIG.meta;
+const GRAPH = `https://graph.facebook.com/${META.version}`;
+
+function jetonMeta() {
+  const t = (process.env.META_PAGE_TOKEN || '').normalize('NFKC').replace(/\s+/g, '');
+  if (!/^[A-Za-z0-9]{50,}$/.test(t)) throw new Error(`le secret META_PAGE_TOKEN n'a pas la forme d'une clé Meta (${t.length} caractères)`);
+  return t;
+}
+
+async function meta(methode, chemin, params = {}, { hote = GRAPH, entetes = {} } = {}) {
+  const corps = new URLSearchParams({ ...params, access_token: jetonMeta() });
+  let r;
+  try {
+    r =
+      methode === 'GET'
+        ? await fetch(`${hote}/${chemin}?${corps}`)
+        : await fetch(`${hote}/${chemin}`, { method: 'POST', body: corps, headers: entetes });
+  } catch (e) {
+    throw new Error(`Meta ${chemin.split('?')[0]} : réseau injoignable (${e.cause?.code || e.name})`);
+  }
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok || d.error) throw new Error(`Meta ${chemin.split('/').pop()} : ${d.error?.error_user_msg || d.error?.message || `HTTP ${r.status}`}`);
+  return d;
+}
+
+let pageMeta;
+const lirePage = async () =>
+  (pageMeta ??= await meta('GET', 'me', { fields: 'id,name,instagram_business_account{id,username}' }));
+const attendre = (ms) => new Promise((ok) => setTimeout(ok, ms));
+const urlPublique = (pack, cle) => `${ADRESSE}${pack.id}/${pack.fichiers[cle].nom}?v=${pack.version}`;
+
+async function compteInstagram() {
+  const p = await lirePage();
+  if (!p.instagram_business_account) {
+    throw new Error(
+      `aucun compte Instagram relié à la Page « ${p.name} ». Dans l'appli Instagram : Modifier le profil → Page → ` +
+        `choisir ${p.name}, puis relancer « node outils/jetons-meta.mjs ».`,
+    );
+  }
+  return p.instagram_business_account;
+}
+
 function formulaire(champs, fichier, champFichier, type) {
   const f = new FormData();
   for (const [k, v] of Object.entries(champs)) if (v !== undefined) f.append(k, String(v));
@@ -164,6 +209,78 @@ const RESEAUX = {
       return { liens: [m1, m2].map((m) => `https://t.me/${nom}/${m.message_id}`) };
     },
   },
+
+  facebook: {
+    libelle: 'Facebook',
+    pret: () => Boolean(process.env.META_PAGE_TOKEN),
+    manque: 'le secret META_PAGE_TOKEN',
+
+    async verifier() {
+      const p = await lirePage();
+      return `Page « ${p.name} » (${p.id})`;
+    },
+
+    apercu: (pack) => [
+      `reel ${pack.fichiers.video.nom} (${pack.fichiers.video.duree} s) + légende de ${pack.legendes.facebook.length} caractères`,
+    ],
+
+    // Reel en 3 temps : réserver, faire télécharger la vidéo par Facebook depuis GitHub Pages, publier
+    async publier(pack) {
+      const p = await lirePage();
+      const debut = await meta('POST', `${p.id}/video_reels`, { upload_phase: 'start' });
+      const envoi = await fetch(`https://rupload.facebook.com/video-upload/${META.version}/${debut.video_id}`, {
+        method: 'POST',
+        headers: { authorization: `OAuth ${jetonMeta()}`, file_url: urlPublique(pack, 'video') },
+      });
+      const e = await envoi.json().catch(() => ({}));
+      if (!envoi.ok || !e.success) throw new Error(`Meta envoi de la vidéo : ${e.debug_info?.message || e.error?.message || `HTTP ${envoi.status}`}`);
+      await meta('POST', `${p.id}/video_reels`, {
+        upload_phase: 'finish',
+        video_id: debut.video_id,
+        video_state: 'PUBLISHED',
+        description: pack.legendes.facebook,
+      });
+      return { liens: [`https://www.facebook.com/reel/${debut.video_id}`] };
+    },
+  },
+
+  instagram: {
+    libelle: 'Instagram',
+    pret: () => Boolean(process.env.META_PAGE_TOKEN),
+    manque: 'le secret META_PAGE_TOKEN',
+
+    async verifier() {
+      const ig = await compteInstagram();
+      const q = await meta('GET', `${ig.id}/content_publishing_limit`, { fields: 'quota_usage,config' }).catch(() => null);
+      const quota = q?.data?.[0] ? ` — ${q.data[0].quota_usage}/${q.data[0].config?.quota_total ?? '?'} publications sur 24 h` : '';
+      return `compte @${ig.username}${quota}`;
+    },
+
+    apercu: (pack) => [
+      `reel ${pack.fichiers.video.nom} (${pack.fichiers.video.duree} s) + légende de ${pack.legendes.instagram.length} caractères`,
+    ],
+
+    // Reel : Instagram télécharge la vidéo, la prépare (quelques dizaines de secondes), puis on publie
+    async publier(pack) {
+      const ig = await compteInstagram();
+      const conteneur = await meta('POST', `${ig.id}/media`, {
+        media_type: 'REELS',
+        video_url: urlPublique(pack, 'video'),
+        caption: pack.legendes.instagram,
+        share_to_feed: 'true',
+      });
+      for (let essai = 0; ; essai++) {
+        const s = await meta('GET', conteneur.id, { fields: 'status_code,status' });
+        if (s.status_code === 'FINISHED') break;
+        if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error(`Instagram refuse la vidéo : ${s.status || s.status_code}`);
+        if (essai >= 60) throw new Error('Instagram met plus de 5 minutes à préparer la vidéo');
+        await attendre(5000);
+      }
+      const media = await meta('POST', `${ig.id}/media_publish`, { creation_id: conteneur.id });
+      const lien = await meta('GET', media.id, { fields: 'permalink' }).catch(() => ({}));
+      return { liens: [lien.permalink || `https://www.instagram.com/${ig.username}/`] };
+    },
+  },
 };
 
 // --- Journal : ce qui a déjà été publié ---
@@ -176,7 +293,9 @@ function noter(reseau, resultat) {
 }
 
 // --- Programme ---
-const demandes = (option('--reseaux') || Object.keys(RESEAUX).join(','))
+// Par défaut : en essai, on vérifie tous les réseaux ; pour de vrai, seulement ceux activés dans config.json
+const parDefaut = ESSAI ? Object.keys(RESEAUX) : CONFIG.actifs;
+const demandes = (option('--reseaux') || parDefaut.join(','))
   .split(',')
   .map((s) => s.trim())
   .filter(Boolean);

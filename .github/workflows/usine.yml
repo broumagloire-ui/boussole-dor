@@ -61,6 +61,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node usine/fabriquer.mjs --fenetre --bonus --sortie site
 
+      - name: Ajouter les pages fixes (politique de confidentialité…)
+        run: cp -r statique/. site/
+
       - name: Publier sur GitHub Pages
         run: |
           cd site

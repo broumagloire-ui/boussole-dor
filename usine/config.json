@@ -4,6 +4,8 @@
   "garderJoursPasses": 3,
   "publication": {
     "adresse": "https://broumagloire-ui.github.io/boussole-dor/",
-    "telegram": { "canal": "@boussoledorcoach" }
+    "actifs": ["telegram"],
+    "telegram": { "canal": "@boussoledorcoach" },
+    "meta": { "appId": "1836448934147294", "version": "v23.0" }
   }
 }

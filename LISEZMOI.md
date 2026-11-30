@@ -32,7 +32,11 @@ sur GitHub Pages et le publie sur chaque réseau dont le jeton est rangé dans l
 | Réseau | Secret | Ce qui est publié |
 |---|---|---|
 | Telegram (`@boussoledorcoach`) | `TELEGRAM_BOT_TOKEN` (robot créé avec @BotFather, administrateur de la chaîne) | la vidéo avec la légende, puis l'audio |
+| Facebook (Page Boussole d'Or) | `META_PAGE_TOKEN` (rangé par `node outils/jetons-meta.mjs`, n'expire pas) | un reel avec la légende |
+| Instagram (`@boussoledorcoach`) | le même `META_PAGE_TOKEN` (Instagram doit être relié à la Page) | un reel avec la légende |
 
+Seuls les réseaux de `usine/config.json` → `publication.actifs` sont publiés pour de vrai ; l'essai vérifie tous les
+réseaux. L'appli Meta doit être en mode Live, sinon les posts ne sont visibles que par ses administrateurs.
 Sans secret, le réseau est ignoré : supprimer le secret coupe la publication. Un journal (cache GitHub) empêche de
 publier deux fois le même jour. À la main : onglet Actions → « Publication Boussole d'Or » → Run workflow
 (par défaut en mode essai : vérifie le robot sans rien publier).

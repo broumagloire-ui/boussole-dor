@@ -59,6 +59,7 @@ jobs:
       - name: Publier
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           ESSAI: ${{ inputs.essai && '--essai' || '' }}
           FORCER: ${{ inputs.forcer && '--forcer' || '' }}
         run: node usine/publier.mjs --date "${{ steps.jour.outputs.date }}" --journal journal $ESSAI $FORCER
