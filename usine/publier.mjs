@@ -57,14 +57,19 @@ async function telecharger(pack, cle) {
 // ou avec le texte du message de BotFather autour.
 function jetonTelegram() {
   const brut = process.env.TELEGRAM_BOT_TOKEN || '';
-  const trouve = brut.match(/\d{6,}:[A-Za-z0-9_-]{30,}/);
-  if (!trouve) {
-    throw new Error(
-      `le secret TELEGRAM_BOT_TOKEN n'a pas la forme d'un jeton (${brut.trim().length} caractères ; attendu : ` +
-        `des chiffres, « : », puis une trentaine de lettres, comme 123456789:AAH…). Recopie-le depuis BotFather.`,
-    );
-  }
-  return trouve[0];
+  // caractères « pleine largeur » des claviers de téléphone (： －) → ASCII, tirets typographiques → « - », sans espaces
+  const propre = brut.normalize('NFKC').replace(/[‐-―−]/g, '-').replace(/\s+/g, '');
+  const trouve = propre.match(/\d{6,}:[A-Za-z0-9_-]{30,}/);
+  if (trouve) return trouve[0];
+  // Diagnostic sans jamais montrer le jeton (les journaux GitHub d'un dépôt public sont visibles de tous)
+  const [avant = '', apres = ''] = propre.split(':');
+  const bizarres = [...new Set([...propre].filter((c) => !/[A-Za-z0-9_:-]/.test(c)).map((c) => `U+${c.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')}`))];
+  throw new Error(
+    `le secret TELEGRAM_BOT_TOKEN n'a pas la forme d'un jeton : ${propre.length} caractères sans espaces, ` +
+      `${propre.includes(':') ? `${(avant.match(/\d/g) || []).length} chiffres avant « : » et ${apres.length} caractères après` : 'aucun « : »'}` +
+      `${bizarres.length ? `, caractères inattendus : ${bizarres.join(' ')}` : ''}. ` +
+      `Attendu : 8 à 10 chiffres, « : », puis environ 35 lettres/chiffres (123456789:AAH…). Recopie-le depuis BotFather.`,
+  );
 }
 
 async function telegram(methode, corps) {
