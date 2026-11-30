@@ -3,7 +3,8 @@ import { jourDe, estBonus, medias, telecharger, infosEnLigne, cleDuJour } from '
 import { RESEAUX, FORMATS, partager, appsInstallees, estInstalle } from '../partage.js';
 import { imageCarte } from '../rendu.js';
 import { publies, reglages, serie } from '../etat.js';
-import { etiquette, libelleDate, legende, texteAudio, genreVoix, aujourdhui, ajouterJours, THEMES } from '../commun/calendrier.js';
+import { etiquette, libelleDate, legende, texteAudio, aujourdhui, ajouterJours, THEMES } from '../commun/calendrier.js';
+import { voixDuJour, libelleVoix } from '../commun/voix.js';
 import { esc, phraseHtml, toast, ouvrirFeuille, fermerFeuille, formatOctets, ICONES, EMBLEME_SVG, $, $$ } from '../ui.js';
 import { copier, vibrer, estNatif } from '../natif.js';
 import { rappelsAutorises, demanderRappels } from '../rappels.js';
@@ -55,7 +56,7 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
       <div class="puces">
         <span class="puce">${esc(j.etiquette || th?.nom || '')}</span>
         ${accueil && s ? `<span class="puce vert">🔥 ${s} jour${s > 1 ? 's' : ''} de suite</span>` : ''}
-        ${!bonus ? `<span class="puce">🎙️ Voix ${genreVoix(cle) === 'homme' ? "d'homme" : 'de femme'}</span>` : ''}
+        ${!bonus ? `<span class="puce">🎙️ ${esc(libelleVoix(voixDuJour(cle)))}</span>` : ''}
       </div>
       <section class="carte">
         <h2>${esc(j.titre)}</h2>

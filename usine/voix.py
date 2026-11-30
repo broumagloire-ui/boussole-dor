@@ -7,6 +7,12 @@ import asyncio, json, os, sys
 
 import edge_tts
 
+for flux in (sys.stdout, sys.stderr):  # messages en UTF-8 même sous Windows
+    try:
+        flux.reconfigure(encoding='utf-8', errors='replace')
+    except Exception:
+        pass
+
 taches = json.load(open(sys.argv[1], encoding='utf-8'))
 
 

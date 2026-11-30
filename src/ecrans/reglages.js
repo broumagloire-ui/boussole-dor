@@ -54,7 +54,7 @@ export async function vueReglages(racine) {
     <section class="carte douce petit">
       <h3>À propos</h3>
       <p style="margin:0 0 6px">${esc(MARQUE.nom)} : ${esc(MARQUE.slogan)}</p>
-      <p class="brume" style="margin:0">Versets : Bible Louis Segond 1910 (domaine public). Musiques composées par synthèse, libres de droits. Voix : synthèse vocale Microsoft.</p>
+      <p class="brume" style="margin:0">Versets : Bible Louis Segond 1910 (domaine public). Musiques composées par synthèse, libres de droits. Voix : synthèse vocale Microsoft (Vivienne) et Google Gemini (Algenib, Algieba, Iapetus).</p>
     </section>`;
 
   const maj = (m) => { reglages.set(m); };

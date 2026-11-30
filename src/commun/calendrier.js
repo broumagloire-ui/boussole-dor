@@ -100,10 +100,19 @@ const FINS = [
   "Tu n'es pas seul. Garde le cap, et à demain !",
 ];
 
-// Texte complet du message audio du jour (salutation + message + défi + au revoir)
-export function texteAudio(j) {
+// Les parties du message audio du jour : salutation, message, défi, au revoir
+export function partiesAudio(j) {
   const h = hachage(j.date || j.phrase);
-  const salut = j.date && jourSemaine(j.date) === 0 ? SALUT_DIMANCHE : SALUTS[h % SALUTS.length];
-  const fin = FINS[(h >>> 3) % FINS.length];
-  return [salut, j.voix, j.action ? `Ton défi du jour : ${j.action}` : '', fin].filter(Boolean).join(' ');
+  return {
+    salut: j.date && jourSemaine(j.date) === 0 ? SALUT_DIMANCHE : SALUTS[h % SALUTS.length],
+    message: j.voix,
+    defi: j.action ? `Ton défi du jour : ${j.action}` : '',
+    fin: FINS[(h >>> 3) % FINS.length],
+  };
+}
+
+// Texte complet du message audio du jour
+export function texteAudio(j) {
+  const p = partiesAudio(j);
+  return [p.salut, p.message, p.defi, p.fin].filter(Boolean).join(' ');
 }

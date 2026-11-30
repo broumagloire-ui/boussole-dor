@@ -13,10 +13,11 @@ import { createCanvas } from './toile.mjs';
 import { chargerBanque, chargerBonus } from './banque.mjs';
 import { aligner } from './aligner.mjs';
 import { dessinerCarte, dessinerFond, creerEtoiles, preparerSousTitres, dessinerImageVideo } from '../src/commun/dessin.js';
-import { etiquette, legende, texteAudio, genreVoix, ajouterJours, aujourdhui, isoDe } from '../src/commun/calendrier.js';
+import { etiquette, legende, texteAudio, ajouterJours, aujourdhui, isoDe } from '../src/commun/calendrier.js';
+import { TROUPE, DISTRIBUTION, voixDuJour, segmentsVideo, segmentsAudio, libelleVoix } from '../src/commun/voix.js';
 
 // Augmenter ce numéro quand le dessin ou le montage change : tous les packs seront refaits.
-const VERSION_RENDU = 1;
+const VERSION_RENDU = 2;
 
 const args = process.argv.slice(2);
 const opt = (n, def) => {
@@ -45,32 +46,111 @@ if (manquantes.length) console.warn(`⚠ Pas de contenu pour : ${manquantes.join
 dates = dates.filter((d) => banque.has(d));
 
 // Éléments à fabriquer (clé = sous-dossier de sortie) : les jours, plus les bonus avec --bonus
-const elements = new Map(dates.map((d) => [d, { j: banque.get(d), genre: genreVoix(d) }]));
-if (opt('bonus', false)) chargerBonus().forEach((b, i) => elements.set('bonus/' + b.id, { j: b, genre: i % 2 ? 'femme' : 'homme', bonus: true }));
-const voixDe = (k) => cfg.voix[elements.get(k).genre];
-const versionDe = (k) => sha(JSON.stringify([elements.get(k).j, voixDe(k), cfg.musique, cfg.video, VERSION_RENDU, !!sansVideo])).slice(0, 12);
+const elements = new Map(dates.map((d) => [d, { j: banque.get(d), v: voixDuJour(d) }]));
+if (opt('bonus', false)) chargerBonus().forEach((b, i) => elements.set('bonus/' + b.id, { j: b, v: voixDuJour('bonus', i), bonus: true }));
+const versionDe = (k) => {
+  const { j, v } = elements.get(k);
+  return sha(JSON.stringify([j, v, TROUPE[v.a], TROUPE[v.b], DISTRIBUTION.mode, cfg.musique, cfg.video, VERSION_RENDU, !!sansVideo])).slice(0, 12);
+};
 const lirePack = (k) => { try { return JSON.parse(readFileSync(path.join(SORTIE, k, 'pack.json'), 'utf8')); } catch { return null; } };
-const aFaire = [...elements.keys()].filter((k) => forcer || lirePack(k)?.version !== versionDe(k));
+const avecGemini = Object.values(TROUPE).some((v) => v.moteur === 'gemini');
+const cleGemini = !!(process.env.GEMINI_API_KEY || existsSync(path.join(RACINE, 'secrets', 'gemini.txt')));
+// À refaire : contenu ou réglages changés, ou pack « provisoire » (voix de secours) quand Gemini est disponible
+const aFaire = [...elements.keys()].filter((k) => {
+  const p = lirePack(k);
+  return forcer || p?.version !== versionDe(k) || (p?.provisoire && avecGemini && cleGemini);
+});
 console.log(`Usine : ${elements.size} élément(s) demandés, ${aFaire.length} à fabriquer → ${SORTIE}`);
 
-// 1) Voix : tous les enregistrements d'un coup (le cache évite de refaire)
+// 1) Voix : chaque morceau (accroche, message, chute…) est enregistré à part avec sa voix ; le cache évite de refaire
 mkdirSync(CACHE, { recursive: true });
-const taches = [];
-const voixDuJour = {};
+const tacheDe = (id, texte) => {
+  const v = TROUPE[id];
+  if (v.moteur === 'gemini') {
+    const h = sha(['gemini', v.modele, v.nom, v.style, texte].join('|')).slice(0, 16);
+    return { moteur: 'gemini', texte, voix: v.nom, modele: v.modele, style: v.style, audio: path.join(CACHE, 'g-' + h + '.wav'), mots: path.join(CACHE, 'g-' + h + '.json') };
+  }
+  const h = sha([v.nom, v.vitesse, v.hauteur, texte].join('|')).slice(0, 16);
+  return { moteur: 'edge', texte, voix: v.nom, vitesse: v.vitesse, hauteur: v.hauteur, audio: path.join(CACHE, h + '.mp3'), mp3: path.join(CACHE, h + '.mp3'), mots: path.join(CACHE, h + '.json') };
+};
+const lancer = (script, liste, nom) => {
+  if (!liste.length) return 0;
+  const f = path.join(CACHE, `_taches-${nom}.json`);
+  writeFileSync(f, JSON.stringify(liste));
+  try { execFileSync(PYTHON, ['-I', path.join(RACINE, 'usine', script), f], { stdio: 'inherit', env: { ...process.env, FFMPEG, PYTHONIOENCODING: 'utf-8' } }); return 0; } catch (e) { return e.status || 1; }
+};
+const morceaux = {};
 for (const d of aFaire) {
-  const j = elements.get(d).j, v = voixDe(d);
-  voixDuJour[d] = {};
-  for (const [type, texte] of [['video', j.voix], ['audio', texteAudio(j)]]) {
-    const h = sha([v.nom, v.vitesse, v.hauteur, texte].join('|')).slice(0, 16);
-    const t = { texte, voix: v.nom, vitesse: v.vitesse, hauteur: v.hauteur, mp3: path.join(CACHE, h + '.mp3'), mots: path.join(CACHE, h + '.json') };
-    taches.push(t);
-    voixDuJour[d][type] = t;
+  const { j, v } = elements.get(d);
+  morceaux[d] = {
+    video: segmentsVideo(j, v).map((s) => ({ ...s, t: tacheDe(s.voix, s.texte) })),
+    audio: segmentsAudio(j, v).map((s) => ({ ...s, t: tacheDe(s.voix, s.texte) })),
+  };
+}
+const tous = () => Object.values(morceaux).flatMap((m) => [...m.video, ...m.audio]);
+const uniques = (moteur) => [...new Map(tous().filter((s) => s.t.moteur === moteur).map((s) => [s.t.audio, s.t])).values()];
+if (lancer('voix.py', uniques('edge'), 'edge')) throw new Error('Voix Microsoft : échec');
+lancer('voix_gemini.py', uniques('gemini'), 'gemini');
+// Voix Gemini manquantes (quota du jour, pas de clé) : voix de secours, pack marqué provisoire (refait plus tard)
+let secours = 0;
+for (const [d, m] of Object.entries(morceaux)) {
+  for (const s of [...m.video, ...m.audio]) {
+    if (s.t.moteur === 'gemini' && !(existsSync(s.t.audio) && existsSync(s.t.mots))) {
+      s.t = tacheDe(DISTRIBUTION.secours, s.texte);
+      elements.get(d).provisoire = true;
+      secours++;
+    }
   }
 }
-if (taches.length) {
-  const f = path.join(CACHE, '_taches.json');
-  writeFileSync(f, JSON.stringify(taches));
-  execFileSync(PYTHON, ['-I', path.join(RACINE, 'usine', 'voix.py'), f], { stdio: 'inherit' });
+if (secours) {
+  console.log(`⚠ ${secours} morceau(x) avec la voix de secours (${TROUPE[DISTRIBUTION.secours].libelle})`);
+  if (lancer('voix.py', uniques('edge'), 'edge')) throw new Error('Voix Microsoft : échec');
+}
+
+// Met les morceaux bout à bout (petite respiration entre deux voix) : un seul fichier WAV + le moment de chaque mot
+const TAUX = 24000;
+function wavMono(pcm) {
+  const h = Buffer.alloc(44);
+  h.write('RIFF', 0); h.writeUInt32LE(36 + pcm.length, 4); h.write('WAVE', 8); h.write('fmt ', 12);
+  h.writeUInt32LE(16, 16); h.writeUInt16LE(1, 20); h.writeUInt16LE(1, 22); h.writeUInt32LE(TAUX, 24);
+  h.writeUInt32LE(TAUX * 2, 28); h.writeUInt16LE(2, 32); h.writeUInt16LE(16, 34); h.write('data', 36); h.writeUInt32LE(pcm.length, 40);
+  return Buffer.concat([h, pcm]);
+}
+// Met toutes les voix au même volume (évite les sauts de son entre deux moteurs)
+function egaliser(pcm, cible = 0.1) {
+  const n = pcm.length / 2;
+  let somme = 0;
+  for (let i = 0; i < n; i++) { const x = pcm.readInt16LE(i * 2) / 32768; somme += x * x; }
+  const rms = Math.sqrt(somme / Math.max(1, n));
+  if (rms < 1e-4) return pcm;
+  const g = cible / rms;
+  const res = Buffer.alloc(pcm.length);
+  for (let i = 0; i < n; i++) {
+    let x = (pcm.readInt16LE(i * 2) / 32768) * g;
+    if (x > 0.95) x = 0.95 + Math.tanh((x - 0.95) * 4) * 0.04; else if (x < -0.95) x = -0.95 + Math.tanh((x + 0.95) * 4) * 0.04;
+    res.writeInt16LE(Math.round(x * 32767), i * 2);
+  }
+  return res;
+}
+
+function assembler(segs) {
+  const wav = path.join(CACHE, `assemblage-${sha(segs.map((s) => s.t.audio).join('|') + '|v2').slice(0, 16)}.wav`);
+  const parts = [], mots = [];
+  let t = 0, avant = null;
+  for (const s of segs) {
+    if (avant !== null) {
+      const pause = avant !== s.voix ? 0.3 : 0.15;
+      parts.push(Buffer.alloc(Math.round(pause * TAUX) * 2));
+      t += pause;
+    }
+    const pcm = egaliser(execFileSync(FFMPEG, ['-loglevel', 'error', '-i', s.t.audio, '-f', 's16le', '-ac', '1', '-ar', String(TAUX), '-'], { maxBuffer: 1 << 28 }));
+    for (const m of aligner(s.texte, JSON.parse(readFileSync(s.t.mots, 'utf8')))) mots.push({ ...m, d: m.d + t, f: m.f + t, voix: s.voix });
+    parts.push(pcm);
+    t += pcm.length / 2 / TAUX;
+    avant = s.voix;
+  }
+  if (!existsSync(wav)) writeFileSync(wav, wavMono(Buffer.concat(parts)));
+  return { wav, mots, duree: t };
 }
 
 const musiqueDe = (j) => path.join(RACINE, 'marque', 'musique', (cfg.musique.parTheme[j.theme] || cfg.musique.defaut) + '.m4a');
@@ -83,10 +163,9 @@ function carte(j, d, W, H, fichier) {
   writeFileSync(fichier, c.encodeSync('jpeg', 90));
 }
 
-function audio(j, t, fichier) {
-  const mots = JSON.parse(readFileSync(t.mots, 'utf8'));
-  const duree = 1.2 + mots[mots.length - 1].f + 3.6;
-  ff(['-i', t.mp3, '-stream_loop', '-1', '-i', musiqueDe(j), '-filter_complex',
+function audio(j, voix, fichier) {
+  const duree = 1.2 + voix.duree + 3.2;
+  ff(['-i', voix.wav, '-stream_loop', '-1', '-i', musiqueDe(j), '-filter_complex',
     `[0:a]adelay=1200:all=1,aformat=sample_rates=44100:channel_layouts=stereo[v];` +
     `[1:a]volume=${cfg.musique.volumeAudio},aformat=sample_rates=44100:channel_layouts=stereo,afade=t=in:d=1.5[m];` +
     `[v][m]amix=inputs=2:duration=longest:normalize=0,afade=t=out:st=${(duree - 2.5).toFixed(2)}:d=2.5[a]`,
@@ -96,14 +175,14 @@ function audio(j, t, fichier) {
 
 const motsDores = (j) => new Set((j.or || '').split(/\s+/).map((w) => w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')).filter(Boolean));
 
-async function video(j, d, t, fichier) {
+async function video(j, d, voix, fichier) {
   const { largeur: W, hauteur: H, ips, crf } = cfg.video;
   const c = createCanvas(W, H), ctx = c.getContext('2d');
   const fond = createCanvas(W, H);
   dessinerFond(fond.getContext('2d'), W, H, d, { etoiles: false, filigrane: false });
   const debutVoix = 0.45;
   const dores = motsDores(j);
-  const mots = aligner(j.voix, JSON.parse(readFileSync(t.mots, 'utf8'))).map((m) => ({
+  const mots = voix.mots.map((m) => ({
     ...m, d: m.d + debutVoix, f: m.f + debutVoix,
     dore: dores.has(m.w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')),
   }));
@@ -112,7 +191,7 @@ async function video(j, d, t, fichier) {
   const duree = finVoix + 0.45 + 4.4;
   const v = { fond, etoiles: creerEtoiles(W, H, d, 260), jour: j, etiquette: etiquette(j), ...st, debutVoix, finVoix, duree };
   const p = spawn(FFMPEG, ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(ips), '-i', 'pipe:0',
-    '-i', t.mp3, '-stream_loop', '-1', '-i', musiqueDe(j), '-filter_complex',
+    '-i', voix.wav, '-stream_loop', '-1', '-i', musiqueDe(j), '-filter_complex',
     `[1:a]adelay=${debutVoix * 1000}:all=1,aformat=sample_rates=44100:channel_layouts=stereo[v];` +
     `[2:a]volume=${cfg.musique.volumeVideo},aformat=sample_rates=44100:channel_layouts=stereo,afade=t=in:d=1.2[m];` +
     `[v][m]amix=inputs=2:duration=longest:normalize=0,afade=t=out:st=${(duree - 2.2).toFixed(2)}:d=2.2[a]`,
@@ -131,20 +210,22 @@ async function video(j, d, t, fichier) {
 }
 
 for (const d of aFaire) {
-  const { j, genre, bonus } = elements.get(d);
+  const { j, v, bonus } = elements.get(d);
   const dos = path.join(SORTIE, d);
   mkdirSync(dos, { recursive: true });
   const t0 = Date.now();
   carte(j, d, 1080, 1350, path.join(dos, 'carre.jpg'));
   carte(j, d, 1080, 1920, path.join(dos, 'statut.jpg'));
-  const dureeAudio = audio(j, voixDuJour[d].audio, path.join(dos, 'audio.mp3'));
+  const dureeAudio = audio(j, assembler(morceaux[d].audio), path.join(dos, 'audio.mp3'));
   let dureeVideo = null;
-  if (!sansVideo) dureeVideo = await video(j, d, voixDuJour[d].video, path.join(dos, 'video.mp4'));
+  if (!sansVideo) dureeVideo = await video(j, d, assembler(morceaux[d].video), path.join(dos, 'video.mp4'));
   const fichiers = { carre: { nom: 'carre.jpg' }, statut: { nom: 'statut.jpg' }, audio: { nom: 'audio.mp3', duree: +dureeAudio.toFixed(1) } };
   if (dureeVideo) fichiers.video = { nom: 'video.mp4', duree: +dureeVideo.toFixed(1) };
   for (const f of Object.values(fichiers)) f.octets = octets(path.join(dos, f.nom));
   const pack = {
-    date: bonus ? null : d, id: bonus ? j.id : d, version: versionDe(d), voix: genre, theme: j.theme, titre: j.titre, etiquette: etiquette(j),
+    date: bonus ? null : d, id: bonus ? j.id : d, version: versionDe(d), theme: j.theme, titre: j.titre, etiquette: etiquette(j),
+    voix: { mode: DISTRIBUTION.mode, principale: TROUPE[v.a].libelle, seconde: v.duo ? TROUPE[v.b].libelle : null, libelle: libelleVoix(v) },
+    provisoire: !!elements.get(d).provisoire,
     jour: j,
     legendes: Object.fromEntries(['facebook', 'instagram', 'telegram', 'tiktok', 'youtube', 'threads', 'statut'].map((r) => [r, legende(j, r)])),
     texteAudio: texteAudio(j),

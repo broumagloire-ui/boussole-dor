@@ -4,7 +4,7 @@ name: Usine Boussole d'Or
 
 on:
   schedule:
-    - cron: '15 1 * * *'   # chaque nuit à 1 h 15 (heure d'Abidjan = UTC)
+    - cron: '30 8 * * *'   # chaque jour à 8 h 30 (heure d'Abidjan = UTC), juste après la remise à zéro du quota Gemini
   workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
   push:
     branches: [main]
@@ -38,9 +38,18 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Mémoire des voix déjà enregistrées et du modèle de calage (économise le quota Gemini)
+        uses: actions/cache@v4
+        with:
+          path: |
+            voix-cache
+            ~/.cache/huggingface
+          key: voix-${{ github.run_id }}
+          restore-keys: voix-
+
       - name: Installer les outils
         run: |
-          pip install edge-tts
+          pip install edge-tts faster-whisper
           npm ci
 
       - name: Vérifier la banque de contenu
@@ -49,6 +58,7 @@ jobs:
       - name: Fabriquer les packs (J-3 à J+7) et les bonus
         env:
           PYTHON: python
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node usine/fabriquer.mjs --fenetre --bonus --sortie site
 
       - name: Publier sur GitHub Pages

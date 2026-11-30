@@ -1,5 +1,6 @@
-# Jamais sur GitHub : la clé de signature de l'appli
+# Jamais sur GitHub : la clé de signature de l'appli et les clés d'accès (Gemini…)
 signature/
+secrets/
 
 # Fabriqués automatiquement
 node_modules/
