@@ -45,6 +45,9 @@ publier deux fois le même jour. À la main : onglet Actions → « Publication 
 node usine/publier.mjs --date 2026-12-01 --essai   # montre ce qui serait publié
 ```
 
+⚠️ Ne jamais mettre `[skip ci]` dans un message de commit sur `main` : GitHub ne lance alors plus les tâches
+programmées (usine de 8 h 30, publication de 6 h 30) tant que ce commit est le dernier.
+
 ## Règles du contenu
 
 - Versets : Louis Segond 1910 (domaine public), en toutes lettres dans la voix (« Josué, chapitre un, verset neuf »).
