@@ -27,16 +27,33 @@ def norme(s):
     return re.sub(r'[^a-z0-9]', '', ''.join(c for c in s if unicodedata.category(c) != 'Mn'))
 
 
-def caler(audio, texte):
-    """Renvoie [{w, d, f}] : un élément par mot du texte d'origine (ponctuation comprise)."""
-    segments, _ = modele().transcribe(lire_audio(audio), language='fr', word_timestamps=True, initial_prompt=texte,
+def reconnaitre(son, indice):
+    """Mots reconnus [(mot, début, fin)]. « indice » (le texte attendu) aide l'orthographe, mais avec certaines voix
+    la reconnaissance croit alors que le début est « déjà dit » et le saute : on essaie donc aussi sans."""
+    segments, _ = modele().transcribe(son, language='fr', word_timestamps=True, initial_prompt=indice,
                                       vad_filter=False, beam_size=5, condition_on_previous_text=False)
-    reconnus = [(w.word.strip(), w.start, w.end) for s in segments for w in s.words if norme(w.word)]
+    return [(w.word.strip(), w.start, w.end) for s in segments for w in s.words if norme(w.word)]
+
+
+def caler(audio, texte):
+    """Renvoie ([{w, d, f}], taux) : un élément par mot du texte d'origine (ponctuation comprise),
+    et la part des mots retrouvés tels quels dans l'enregistrement."""
+    son = lire_audio(audio)
     jetons = texte.split()
     a = [norme(j) for j in jetons]
-    b = [norme(r[0]) for r in reconnus]
+    nb_mots = sum(1 for x in a if x)  # la ponctuation isolée (« ? », « ! ») ne compte pas
+    meilleur = None
+    for indice in (texte, None):
+        reconnus = reconnaitre(son, indice)
+        blocs = difflib.SequenceMatcher(None, a, [norme(r[0]) for r in reconnus], autojunk=False).get_matching_blocks()
+        retrouves = sum(bl.size for bl in blocs)
+        if meilleur is None or retrouves > meilleur[0]:
+            meilleur = (retrouves, reconnus, blocs)
+        if retrouves >= 0.9 * nb_mots:
+            break
+    retrouves, reconnus, blocs = meilleur
     temps = [None] * len(jetons)
-    for bloc in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+    for bloc in blocs:
         for k in range(bloc.size):
             _, d, f = reconnus[bloc.b + k]
             temps[bloc.a + k] = [d, f]
@@ -59,8 +76,7 @@ def caler(audio, texte):
             temps[k] = [t, t + dt * 0.92]
             t += dt
         i = j
-    trouves = sum(1 for k in range(len(jetons)) if a[k] in set(b))
-    return [{'w': jetons[k], 'd': round(temps[k][0], 3), 'f': round(temps[k][1], 3)} for k in range(len(jetons))], trouves / max(1, len(jetons))
+    return [{'w': jetons[k], 'd': round(temps[k][0], 3), 'f': round(temps[k][1], 3)} for k in range(len(jetons))], retrouves / max(1, nb_mots)
 
 
 if __name__ == '__main__':

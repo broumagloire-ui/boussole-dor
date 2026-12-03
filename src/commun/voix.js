@@ -11,6 +11,9 @@ export const TROUPE = {
   algenib: { moteur: 'gemini', nom: 'Algenib', modele: GEMINI, style: COACH, genre: 'homme', libelle: 'Algenib' },
   algieba: { moteur: 'gemini', nom: 'Algieba', modele: GEMINI, style: COACH, genre: 'homme', libelle: 'Algieba' },
   iapetus: { moteur: 'gemini', nom: 'Iapetus', modele: GEMINI, style: COACH, genre: 'homme', libelle: 'Iapetus' },
+  despina: { moteur: 'gemini', nom: 'Despina', modele: GEMINI, style: COACH, genre: 'femme', libelle: 'Despina' },
+  gacrux: { moteur: 'gemini', nom: 'Gacrux', modele: GEMINI, style: COACH, genre: 'femme', libelle: 'Gacrux' },
+  aoede: { moteur: 'gemini', nom: 'Aoede', modele: GEMINI, style: COACH, genre: 'femme', libelle: 'Aoede' },
   remy: { moteur: 'edge', nom: 'fr-FR-RemyMultilingualNeural', vitesse: '-9%', hauteur: '-5Hz', genre: 'homme', libelle: 'Rémy' },
 };
 
@@ -22,11 +25,11 @@ export const TROUPE = {
 // secours : voix utilisée si Gemini ne répond pas (quota du jour, pas de clé), selon le genre de la voix prévue ;
 //           le pack est marqué provisoire et refait plus tard.
 // Voix d'homme choisies le 2026-11-30 : G3 Algenib, G4 Algieba, G5 Iapetus. Le 2026-12-03 : duo ET solo au hasard,
-// et plus de voix de femme que Vivienne (choix des voix Gemini féminines en cours).
+// et plus de voix de femme que Vivienne : GF2 Despina, GF3 Gacrux, GF7 Aoede choisies à l'écoute.
 export const DISTRIBUTION = {
   mode: 'mixte',
   depuis: '2026-12-11',
-  femmes: ['vivienne'],
+  femmes: ['vivienne', 'despina', 'gacrux', 'aoede'],
   hommes: ['algenib', 'algieba', 'iapetus'],
   secours: { femme: 'vivienne', homme: 'remy' },
 };
