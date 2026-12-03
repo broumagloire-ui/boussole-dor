@@ -6,7 +6,10 @@ name: Publication Boussole d'Or
 
 on:
   schedule:
-    - cron: '30 6 * * *'   # chaque jour vers 6 h 30, heure d'Abidjan (= UTC) ; GitHub peut avoir quelques minutes de retard
+    # GitHub lance ses tâches programmées avec du retard (souvent 2 h 30 début décembre 2026) : on vise 4 h pour
+    # publier vers 6 h 30 à Abidjan (= UTC), et 6 h 30 sert de secours. Le journal empêche toute double publication.
+    - cron: '0 4 * * *'
+    - cron: '30 6 * * *'
   workflow_dispatch:       # bouton « Run workflow » pour lancer à la main
     inputs:
       date:
