@@ -2,6 +2,7 @@
   "musique": { "volumeVideo": 0.14, "volumeAudio": 0.11, "parTheme": { "foi": "recueil", "demarrer": "elan", "business": "elan" }, "defaut": "aube" },
   "video": { "largeur": 1080, "hauteur": 1920, "ips": 30, "crf": 21 },
   "garderJoursPasses": 3,
+  "joursAvance": 30,
   "publication": {
     "adresse": "https://broumagloire-ui.github.io/boussole-dor/",
     "actifs": ["telegram"],

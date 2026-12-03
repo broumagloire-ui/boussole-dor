@@ -1,7 +1,8 @@
 // L'usine Boussole d'Or : fabrique le pack de chaque jour (images, voix, audio, vidéo, textes) dans packs/<date>/.
 // Usage :
 //   node usine/fabriquer.mjs --du 2026-12-01 --au 2026-12-07
-//   node usine/fabriquer.mjs --fenetre          (de J-3 à J+7 et nettoyage des vieux packs : utilisé chaque nuit)
+//   node usine/fabriquer.mjs --fenetre          (de J-3 à J+30 et nettoyage des vieux packs : utilisé chaque nuit ;
+//                                                durées dans config.json : garderJoursPasses, joursAvance)
 // Options : --sortie <dossier> (défaut : packs), --bonus (fabrique aussi les contenus bonus), --sans-video,
 //           --forcer (refait même si rien n'a changé)
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync, statSync } from 'node:fs';
@@ -36,7 +37,7 @@ const banque = chargerBanque();
 let dates = [];
 if (opt('fenetre', false)) {
   const auj = aujourdhui(new Date());
-  for (let k = -cfg.garderJoursPasses; k <= 7; k++) dates.push(ajouterJours(auj, k));
+  for (let k = -cfg.garderJoursPasses; k <= (cfg.joursAvance ?? 7); k++) dates.push(ajouterJours(auj, k));
 } else {
   const du = opt('du', aujourdhui()), au = opt('au', du);
   for (let d = du; d <= au; d = ajouterJours(d, 1)) dates.push(d);

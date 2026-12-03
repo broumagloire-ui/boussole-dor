@@ -16,7 +16,7 @@ vidéo 9:16 avec voix et musique, audio, légendes par réseau, défi du jour) +
 ```
 npm test                         # vérifie la banque (champs, longueurs, versets du dimanche…)
 npm run usine -- --du 2026-12-01 --au 2026-12-07   # fabrique des packs dans packs/
-npm run usine -- --fenetre --bonus                  # J-3 à J+7 + bonus (ce que fait GitHub chaque nuit)
+npm run usine -- --fenetre --bonus                  # J-3 à J+30 + bonus (ce que fait GitHub chaque nuit)
 npm run musique                  # recompose les 3 musiques (marque/musique/)
 npm run build                    # appli web dans www/
 npm run apk                      # APK signé → OneDrive\Environnement travail claude\Boussole d'Or\

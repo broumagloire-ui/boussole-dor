@@ -55,7 +55,7 @@ jobs:
       - name: Vérifier la banque de contenu
         run: node outils/verifier.mjs
 
-      - name: Fabriquer les packs (J-3 à J+7) et les bonus
+      - name: Fabriquer les packs (J-3 à J+30) et les bonus
         env:
           PYTHON: python
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
