@@ -14,7 +14,7 @@ import { chargerBanque, chargerBonus } from './banque.mjs';
 import { aligner } from './aligner.mjs';
 import { dessinerCarte, dessinerFond, creerEtoiles, preparerSousTitres, dessinerImageVideo } from '../src/commun/dessin.js';
 import { etiquette, legende, texteAudio, ajouterJours, aujourdhui, isoDe } from '../src/commun/calendrier.js';
-import { TROUPE, DISTRIBUTION, voixDuJour, segmentsVideo, segmentsAudio, libelleVoix } from '../src/commun/voix.js';
+import { TROUPE, voixDuJour, voixDeSecours, segmentsVideo, segmentsAudio, libelleVoix } from '../src/commun/voix.js';
 
 // Augmenter ce numéro quand le dessin ou le montage change : tous les packs seront refaits.
 const VERSION_RENDU = 2;
@@ -50,7 +50,8 @@ const elements = new Map(dates.map((d) => [d, { j: banque.get(d), v: voixDuJour(
 if (opt('bonus', false)) chargerBonus().forEach((b, i) => elements.set('bonus/' + b.id, { j: b, v: voixDuJour('bonus', i), bonus: true }));
 const versionDe = (k) => {
   const { j, v } = elements.get(k);
-  return sha(JSON.stringify([j, v, TROUPE[v.a], TROUPE[v.b], DISTRIBUTION.mode, cfg.musique, cfg.video, VERSION_RENDU, !!sansVideo])).slice(0, 12);
+  // (v.duo ? 'duo' : 'solo') : même empreinte qu'avant pour les packs en duo déjà fabriqués
+  return sha(JSON.stringify([j, v, TROUPE[v.a], TROUPE[v.b], v.duo ? 'duo' : 'solo', cfg.musique, cfg.video, VERSION_RENDU, !!sansVideo])).slice(0, 12);
 };
 const lirePack = (k) => { try { return JSON.parse(readFileSync(path.join(SORTIE, k, 'pack.json'), 'utf8')); } catch { return null; } };
 const avecGemini = Object.values(TROUPE).some((v) => v.moteur === 'gemini');
@@ -93,17 +94,20 @@ if (lancer('voix.py', uniques('edge'), 'edge')) throw new Error('Voix Microsoft 
 lancer('voix_gemini.py', uniques('gemini'), 'gemini');
 // Voix Gemini manquantes (quota du jour, pas de clé) : voix de secours, pack marqué provisoire (refait plus tard)
 let secours = 0;
+const voixSecours = new Set();
 for (const [d, m] of Object.entries(morceaux)) {
   for (const s of [...m.video, ...m.audio]) {
     if (s.t.moteur === 'gemini' && !(existsSync(s.t.audio) && existsSync(s.t.mots))) {
-      s.t = tacheDe(DISTRIBUTION.secours, s.texte);
+      const id = voixDeSecours(s.voix); // une voix de femme est remplacée par une femme, un homme par un homme
+      s.t = tacheDe(id, s.texte);
+      voixSecours.add(TROUPE[id].libelle);
       elements.get(d).provisoire = true;
       secours++;
     }
   }
 }
 if (secours) {
-  console.log(`⚠ ${secours} morceau(x) avec la voix de secours (${TROUPE[DISTRIBUTION.secours].libelle})`);
+  console.log(`⚠ ${secours} morceau(x) avec une voix de secours (${[...voixSecours].join(', ')})`);
   if (lancer('voix.py', uniques('edge'), 'edge')) throw new Error('Voix Microsoft : échec');
 }
 
@@ -224,7 +228,7 @@ for (const d of aFaire) {
   for (const f of Object.values(fichiers)) f.octets = octets(path.join(dos, f.nom));
   const pack = {
     date: bonus ? null : d, id: bonus ? j.id : d, version: versionDe(d), theme: j.theme, titre: j.titre, etiquette: etiquette(j),
-    voix: { mode: DISTRIBUTION.mode, principale: TROUPE[v.a].libelle, seconde: v.duo ? TROUPE[v.b].libelle : null, libelle: libelleVoix(v) },
+    voix: { mode: v.duo ? 'duo' : 'solo', principale: TROUPE[v.a].libelle, seconde: v.duo ? TROUPE[v.b].libelle : null, libelle: libelleVoix(v) },
     provisoire: !!elements.get(d).provisoire,
     jour: j,
     legendes: Object.fromEntries(['facebook', 'instagram', 'telegram', 'tiktok', 'youtube', 'threads', 'statut'].map((r) => [r, legende(j, r)])),

@@ -15,10 +15,22 @@ export const TROUPE = {
 };
 
 // mode 'duo' : deux voix (une femme, un homme) dans chaque vidéo et chaque audio ;
-// mode 'solo' : une seule voix par jour, homme et femme en alternance.
-// secours : voix utilisée si Gemini ne répond pas (quota du jour, pas de clé) ; le pack sera refait plus tard.
-// Choisies par l'utilisateur le 2026-11-30 : G3 Algenib, G4 Algieba, G5 Iapetus (+ Vivienne).
-export const DISTRIBUTION = { mode: 'duo', femmes: ['vivienne'], hommes: ['algenib', 'algieba', 'iapetus'], secours: 'remy' };
+// mode 'solo' : une seule voix par jour, homme ou femme au hasard ;
+// mode 'mixte' : chaque jour, duo ou solo tiré au sort (jamais plus de 2 jours de suite pareil).
+// depuis : premier jour concerné ; avant (et pour les bonus), l'ANCIENNE distribution reste, pour ne pas refaire
+//          les packs déjà fabriqués (et économiser le quota Gemini).
+// secours : voix utilisée si Gemini ne répond pas (quota du jour, pas de clé), selon le genre de la voix prévue ;
+//           le pack est marqué provisoire et refait plus tard.
+// Voix d'homme choisies le 2026-11-30 : G3 Algenib, G4 Algieba, G5 Iapetus. Le 2026-12-03 : duo ET solo au hasard,
+// et plus de voix de femme que Vivienne (choix des voix Gemini féminines en cours).
+export const DISTRIBUTION = {
+  mode: 'mixte',
+  depuis: '2026-12-11',
+  femmes: ['vivienne'],
+  hommes: ['algenib', 'algieba', 'iapetus'],
+  secours: { femme: 'vivienne', homme: 'remy' },
+};
+const ANCIENNE = { mode: 'duo', femmes: ['vivienne'], hommes: ['algenib', 'algieba', 'iapetus'] };
 
 // Tirage « au hasard » mais fixé par la clé : le même jour donne toujours le même résultat
 function tirage(cle) {
@@ -28,26 +40,32 @@ function tirage(cle) {
   return h >>> 0;
 }
 
-// Qui ouvre chaque jour (true = homme) : au hasard, mais jamais plus de 2 jours de suite pareil.
-// Calculé de proche en proche depuis le 1er novembre 2026 (mémorisé).
+// Pile ou face pour un jour : au hasard, mais jamais plus de 2 jours de suite pareil.
+// Calculé de proche en proche depuis le 1er novembre 2026 (mémorisé). « sel » sépare les tirages entre eux.
 const DEPART = '2026-11-01';
-const ouvreurs = new Map();
-function hommeOuvre(iso) {
-  if (iso < DEPART) return tirage(iso) % 2 === 0;
-  if (ouvreurs.has(iso)) return ouvreurs.get(iso);
+const tirages = new Map();
+function pileOuFace(sel, iso) {
+  if (iso < DEPART) return tirage(sel + iso) % 2 === 0;
+  if (!tirages.has(sel)) tirages.set(sel, new Map());
+  const memo = tirages.get(sel);
+  if (memo.has(iso)) return memo.get(iso);
   let d = DEPART, h1 = null, h2 = null;
   while (d <= iso) {
-    let h = ouvreurs.get(d);
+    let h = memo.get(d);
     if (h === undefined) {
-      h = tirage(d) % 2 === 0;
+      h = tirage(sel + d) % 2 === 0;
       if (h1 !== null && h1 === h2 && h === h1) h = !h;
-      ouvreurs.set(d, h);
+      memo.set(d, h);
     }
     h2 = h1; h1 = h;
     d = ajouterJours(d, 1);
   }
-  return ouvreurs.get(iso);
+  return memo.get(iso);
 }
+// Qui ouvre le duo (ou parle seul) ce jour-là : true = un homme
+const hommeOuvre = (iso) => pileOuFace('', iso);
+// Jour en solo (une seule voix) en mode mixte
+const jourSolo = (iso) => pileOuFace('solo|', iso);
 
 // Voix d'une liste pour un jour : au hasard, mais jamais la même que la veille (s'il y a le choix)
 const choisies = new Map();
@@ -72,16 +90,21 @@ function voixDuJourDans(liste, iso, sel) {
   return memo.get(iso);
 }
 
-// Voix du jour : a = voix principale (accroche et chute), b = deuxième voix (le cœur du message).
+// Voix du jour : a = voix principale (accroche et chute, ou tout le texte en solo), b = deuxième voix (le cœur du message).
 export function voixDuJour(cle, rang = 0) {
   const date = /^\d{4}-\d{2}-\d{2}$/.test(cle);
+  const D = date && cle >= DISTRIBUTION.depuis ? DISTRIBUTION : ANCIENNE;
   const r = tirage(date ? cle : `${cle}-${rang}`);
-  const f = date ? voixDuJourDans(DISTRIBUTION.femmes, cle, 'f') : DISTRIBUTION.femmes[(r >>> 4) % DISTRIBUTION.femmes.length];
-  const h = date ? voixDuJourDans(DISTRIBUTION.hommes, cle, 'h') : DISTRIBUTION.hommes[(r >>> 9) % DISTRIBUTION.hommes.length];
+  const f = date ? voixDuJourDans(D.femmes, cle, 'f') : D.femmes[(r >>> 4) % D.femmes.length];
+  const h = date ? voixDuJourDans(D.hommes, cle, 'h') : D.hommes[(r >>> 9) % D.hommes.length];
   const homme = date ? hommeOuvre(cle) : r % 2 === 0;
   const [a, b] = homme ? [h, f] : [f, h];
-  return { a, b, duo: DISTRIBUTION.mode === 'duo' };
+  const duo = D.mode === 'duo' || (D.mode === 'mixte' && !(date && jourSolo(cle)));
+  return { a, b, duo };
 }
+
+// Voix de secours (Microsoft, sans quota) pour une voix Gemini qui n'a pas pu être enregistrée : même genre
+export const voixDeSecours = (id) => DISTRIBUTION.secours[TROUPE[id]?.genre] || DISTRIBUTION.secours.homme;
 
 export const libelleVoix = (v) => (v.duo ? `${TROUPE[v.a].libelle} & ${TROUPE[v.b].libelle}` : TROUPE[v.a].libelle);
 

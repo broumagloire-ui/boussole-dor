@@ -27,6 +27,14 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
   const listeReseaux = reg.reseaux.filter((r) => RESEAUX[r]);
   let med = medias(cle);
   let enLigne;
+  // Nom des voix : celui du pack fabriqué s'il est connu (il suit les réglages de l'usine), sinon le calcul local
+  let voixPack = null;
+  infosEnLigne(cle).then((p) => {
+    if (enLigne === undefined) enLigne = p;
+    voixPack = p?.voix?.libelle || null;
+    const el = $('[data-voix]', racine);
+    if (el && voixPack) el.textContent = `🎙️ ${voixPack}`;
+  }).catch(() => {});
   const inst = await appsInstallees();
   const voirRappels = accueil && estNatif && !(await rappelsAutorises());
 
@@ -56,7 +64,7 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
       <div class="puces">
         <span class="puce">${esc(j.etiquette || th?.nom || '')}</span>
         ${accueil && s ? `<span class="puce vert">🔥 ${s} jour${s > 1 ? 's' : ''} de suite</span>` : ''}
-        ${!bonus ? `<span class="puce">🎙️ ${esc(libelleVoix(voixDuJour(cle)))}</span>` : ''}
+        ${!bonus ? `<span class="puce" data-voix>🎙️ ${esc(voixPack || libelleVoix(voixDuJour(cle)))}</span>` : ''}
       </div>
       <section class="carte">
         <h2>${esc(j.titre)}</h2>
