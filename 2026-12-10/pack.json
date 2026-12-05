@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-10",
+ "id": "2026-12-10",
+ "version": "fe814d7669cb",
+ "theme": "famille",
+ "titre": "Écouter vraiment",
+ "etiquette": "jeudi · Couple & famille",
+ "voix": {
+  "mode": "duo",
+  "principale": "Algenib",
+  "seconde": "Vivienne",
+  "libelle": "Algenib & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-10",
+  "titre": "Écouter vraiment",
+  "phrase": "Dans un couple, on veut souvent avoir raison. Mais ce que l'autre cherche, c'est d'être compris.",
+  "or": "être compris",
+  "legende": "Combien de disputes commencent par un petit malentendu et finissent en guerre ? 😔\n\nQuand ton partenaire parle, est-ce que tu écoutes pour comprendre… ou pour préparer ta réponse ?\n\nÉcouter vraiment, c'est poser le téléphone, regarder l'autre, et parfois juste dire : « Je comprends que ça t'ait fait mal. » Ça désamorce plus de conflits que mille arguments.\n\nSelon toi, quel est le secret d'un couple qui dure ? 👇",
+  "action": "Ce soir, demande à ton conjoint ou à un proche comment s'est passée sa journée, et écoute sans interrompre.",
+  "voix": "Dans un couple, on veut souvent avoir raison. Mais ce que l'autre cherche, c'est d'être compris. Quand ton partenaire parle, est-ce que tu écoutes pour comprendre, ou pour préparer ta réponse ? Pose le téléphone. Regarde-le. Et parfois, dis simplement : je comprends. Ça vaut mieux que mille arguments.",
+  "theme": "famille"
+ },
+ "legendes": {
+  "facebook": "Combien de disputes commencent par un petit malentendu et finissent en guerre ? 😔\n\nQuand ton partenaire parle, est-ce que tu écoutes pour comprendre… ou pour préparer ta réponse ?\n\nÉcouter vraiment, c'est poser le téléphone, regarder l'autre, et parfois juste dire : « Je comprends que ça t'ait fait mal. » Ça désamorce plus de conflits que mille arguments.\n\nSelon toi, quel est le secret d'un couple qui dure ? 👇\n\n👉 Défi du jour : Ce soir, demande à ton conjoint ou à un proche comment s'est passée sa journée, et écoute sans interrompre.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "instagram": "Combien de disputes commencent par un petit malentendu et finissent en guerre ? 😔\n\nQuand ton partenaire parle, est-ce que tu écoutes pour comprendre… ou pour préparer ta réponse ?\n\nÉcouter vraiment, c'est poser le téléphone, regarder l'autre, et parfois juste dire : « Je comprends que ça t'ait fait mal. » Ça désamorce plus de conflits que mille arguments.\n\nSelon toi, quel est le secret d'un couple qui dure ? 👇\n\n👉 Défi du jour : Ce soir, demande à ton conjoint ou à un proche comment s'est passée sa journée, et écoute sans interrompre.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "telegram": "Combien de disputes commencent par un petit malentendu et finissent en guerre ? 😔\n\nQuand ton partenaire parle, est-ce que tu écoutes pour comprendre… ou pour préparer ta réponse ?\n\nÉcouter vraiment, c'est poser le téléphone, regarder l'autre, et parfois juste dire : « Je comprends que ça t'ait fait mal. » Ça désamorce plus de conflits que mille arguments.\n\nSelon toi, quel est le secret d'un couple qui dure ? 👇\n\n👉 Défi du jour : Ce soir, demande à ton conjoint ou à un proche comment s'est passée sa journée, et écoute sans interrompre.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "tiktok": "Dans un couple, on veut souvent avoir raison.\n\n👉 Défi du jour : Ce soir, demande à ton conjoint ou à un proche comment s'est passée sa journée, et écoute sans interrompre.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "youtube": "Dans un couple, on veut souvent avoir raison.\n\n👉 Défi du jour : Ce soir, demande à ton conjoint ou à un proche comment s'est passée sa journée, et écoute sans interrompre.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "threads": "« Dans un couple, on veut souvent avoir raison. Mais ce que l'autre cherche, c'est d'être compris. »\n\nCombien de disputes commencent par un petit malentendu et finissent en guerre ? 😔\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Dans un couple, on veut souvent avoir raison. Mais ce que l'autre cherche, c'est d'être compris.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci. Dans un couple, on veut souvent avoir raison. Mais ce que l'autre cherche, c'est d'être compris. Quand ton partenaire parle, est-ce que tu écoutes pour comprendre, ou pour préparer ta réponse ? Pose le téléphone. Regarde-le. Et parfois, dis simplement : je comprends. Ça vaut mieux que mille arguments. Ton défi du jour : Ce soir, demande à ton conjoint ou à un proche comment s'est passée sa journée, et écoute sans interrompre. Ça va aller. Avance, doucement mais sûrement. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 168091
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 187986
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 47,
+   "octets": 565229
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 27.6,
+   "octets": 3060686
+  }
+ },
+ "fabrique": "2026-12-03T11:06:02.893Z"
+}

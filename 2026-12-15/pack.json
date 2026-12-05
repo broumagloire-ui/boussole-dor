@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-15",
+ "id": "2026-12-15",
+ "version": "a8366d47d43d",
+ "theme": "jeunes",
+ "titre": "Une note n'est pas ta valeur",
+ "etiquette": "mardi · Jeunes & études",
+ "voix": {
+  "mode": "solo",
+  "principale": "Aoede",
+  "seconde": null,
+  "libelle": "Aoede"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-15",
+  "titre": "Une note n'est pas ta valeur",
+  "phrase": "Une mauvaise note dit ce que tu dois revoir. Elle ne dit jamais qui tu es.",
+  "or": "jamais qui tu es",
+  "legende": "Les devoirs du trimestre sont rendus, et peut-être que la note n'est pas celle que tu espérais 😔\n\nRespire. Une note mesure une copie, un jour donné. Pas ton intelligence, pas ton avenir, pas ta valeur.\n\nRegarde tes erreurs comme une carte : elles t'indiquent exactement où travailler. Beaucoup de grands parcours ont commencé par des notes décevantes.\n\nQuelle matière veux-tu remonter au prochain trimestre ? 👇",
+  "action": "Reprends ta dernière copie ratée et corrige chaque erreur, calmement, une par une.",
+  "voix": "Ta note n'est pas celle que tu espérais ? Respire. Une mauvaise note dit ce que tu dois revoir. Elle ne dit jamais qui tu es. Elle mesure une copie, un jour donné. Pas ton intelligence. Pas ton avenir. Reprends tes erreurs une par une. Elles te montrent exactement où travailler.",
+  "theme": "jeunes"
+ },
+ "legendes": {
+  "facebook": "Les devoirs du trimestre sont rendus, et peut-être que la note n'est pas celle que tu espérais 😔\n\nRespire. Une note mesure une copie, un jour donné. Pas ton intelligence, pas ton avenir, pas ta valeur.\n\nRegarde tes erreurs comme une carte : elles t'indiquent exactement où travailler. Beaucoup de grands parcours ont commencé par des notes décevantes.\n\nQuelle matière veux-tu remonter au prochain trimestre ? 👇\n\n👉 Défi du jour : Reprends ta dernière copie ratée et corrige chaque erreur, calmement, une par une.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "instagram": "Les devoirs du trimestre sont rendus, et peut-être que la note n'est pas celle que tu espérais 😔\n\nRespire. Une note mesure une copie, un jour donné. Pas ton intelligence, pas ton avenir, pas ta valeur.\n\nRegarde tes erreurs comme une carte : elles t'indiquent exactement où travailler. Beaucoup de grands parcours ont commencé par des notes décevantes.\n\nQuelle matière veux-tu remonter au prochain trimestre ? 👇\n\n👉 Défi du jour : Reprends ta dernière copie ratée et corrige chaque erreur, calmement, une par une.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "telegram": "Les devoirs du trimestre sont rendus, et peut-être que la note n'est pas celle que tu espérais 😔\n\nRespire. Une note mesure une copie, un jour donné. Pas ton intelligence, pas ton avenir, pas ta valeur.\n\nRegarde tes erreurs comme une carte : elles t'indiquent exactement où travailler. Beaucoup de grands parcours ont commencé par des notes décevantes.\n\nQuelle matière veux-tu remonter au prochain trimestre ? 👇\n\n👉 Défi du jour : Reprends ta dernière copie ratée et corrige chaque erreur, calmement, une par une.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "tiktok": "Ta note n'est pas celle que tu espérais ?\n\n👉 Défi du jour : Reprends ta dernière copie ratée et corrige chaque erreur, calmement, une par une.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "youtube": "Ta note n'est pas celle que tu espérais ?\n\n👉 Défi du jour : Reprends ta dernière copie ratée et corrige chaque erreur, calmement, une par une.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "threads": "« Une mauvaise note dit ce que tu dois revoir. Elle ne dit jamais qui tu es. »\n\nLes devoirs du trimestre sont rendus, et peut-être que la note n'est pas celle que tu espérais 😔\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Une mauvaise note dit ce que tu dois revoir. Elle ne dit jamais qui tu es.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée. Ta note n'est pas celle que tu espérais ? Respire. Une mauvaise note dit ce que tu dois revoir. Elle ne dit jamais qui tu es. Elle mesure une copie, un jour donné. Pas ton intelligence. Pas ton avenir. Reprends tes erreurs une par une. Elles te montrent exactement où travailler. Ton défi du jour : Reprends ta dernière copie ratée et corrige chaque erreur, calmement, une par une. Prends soin de toi, et surtout, ne lâche rien. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 146459
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 164302
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 44.5,
+   "octets": 535136
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.4,
+   "octets": 2782235
+  }
+ },
+ "fabrique": "2026-12-04T09:52:21.553Z"
+}

@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-02",
+ "id": "2026-12-02",
+ "version": "69a539086578",
+ "theme": "business",
+ "titre": "Commencer petit",
+ "etiquette": "mercredi · Business & argent",
+ "voix": {
+  "mode": "duo",
+  "principale": "Iapetus",
+  "seconde": "Vivienne",
+  "libelle": "Iapetus & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-02",
+  "titre": "Commencer petit",
+  "phrase": "Le grand maquis d'aujourd'hui a commencé avec une seule marmite. Commence avec ce que tu as.",
+  "or": "ce que tu as",
+  "legende": "Beaucoup attendent d'avoir « assez » d'argent pour se lancer. Mais l'argent suit souvent le mouvement, pas l'attente.\n\nLa vendeuse de garba du quartier n'a pas commencé avec un restaurant. Elle a commencé avec une table, une marmite et beaucoup de courage.\n\nTon idée n'a pas besoin d'être parfaite. Elle a besoin d'exister.\n\nQuelle petite activité pourrais-tu tester ce mois-ci avec tes moyens actuels ?",
+  "action": "Liste trois choses que tu sais déjà faire et qui pourraient te rapporter un peu d'argent.",
+  "voix": "Tu attends d'avoir assez d'argent pour te lancer ? Écoute bien. Le grand maquis d'aujourd'hui a commencé avec une seule marmite. Pas avec un prêt, pas avec un local climatisé. Avec une table, et du courage. Ton idée n'a pas besoin d'être parfaite. Elle a besoin d'exister. Commence avec ce que tu as.",
+  "theme": "business"
+ },
+ "legendes": {
+  "facebook": "Beaucoup attendent d'avoir « assez » d'argent pour se lancer. Mais l'argent suit souvent le mouvement, pas l'attente.\n\nLa vendeuse de garba du quartier n'a pas commencé avec un restaurant. Elle a commencé avec une table, une marmite et beaucoup de courage.\n\nTon idée n'a pas besoin d'être parfaite. Elle a besoin d'exister.\n\nQuelle petite activité pourrais-tu tester ce mois-ci avec tes moyens actuels ?\n\n👉 Défi du jour : Liste trois choses que tu sais déjà faire et qui pourraient te rapporter un peu d'argent.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "instagram": "Beaucoup attendent d'avoir « assez » d'argent pour se lancer. Mais l'argent suit souvent le mouvement, pas l'attente.\n\nLa vendeuse de garba du quartier n'a pas commencé avec un restaurant. Elle a commencé avec une table, une marmite et beaucoup de courage.\n\nTon idée n'a pas besoin d'être parfaite. Elle a besoin d'exister.\n\nQuelle petite activité pourrais-tu tester ce mois-ci avec tes moyens actuels ?\n\n👉 Défi du jour : Liste trois choses que tu sais déjà faire et qui pourraient te rapporter un peu d'argent.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "telegram": "Beaucoup attendent d'avoir « assez » d'argent pour se lancer. Mais l'argent suit souvent le mouvement, pas l'attente.\n\nLa vendeuse de garba du quartier n'a pas commencé avec un restaurant. Elle a commencé avec une table, une marmite et beaucoup de courage.\n\nTon idée n'a pas besoin d'être parfaite. Elle a besoin d'exister.\n\nQuelle petite activité pourrais-tu tester ce mois-ci avec tes moyens actuels ?\n\n👉 Défi du jour : Liste trois choses que tu sais déjà faire et qui pourraient te rapporter un peu d'argent.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "tiktok": "Tu attends d'avoir assez d'argent pour te lancer ?\n\n👉 Défi du jour : Liste trois choses que tu sais déjà faire et qui pourraient te rapporter un peu d'argent.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "youtube": "Tu attends d'avoir assez d'argent pour te lancer ?\n\n👉 Défi du jour : Liste trois choses que tu sais déjà faire et qui pourraient te rapporter un peu d'argent.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "threads": "« Le grand maquis d'aujourd'hui a commencé avec une seule marmite. Commence avec ce que tu as. »\n\nBeaucoup attendent d'avoir « assez » d'argent pour se lancer. Mais l'argent suit souvent le mouvement, pas l'attente.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Le grand maquis d'aujourd'hui a commencé avec une seule marmite. Commence avec ce que tu as.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée. Tu attends d'avoir assez d'argent pour te lancer ? Écoute bien. Le grand maquis d'aujourd'hui a commencé avec une seule marmite. Pas avec un prêt, pas avec un local climatisé. Avec une table, et du courage. Ton idée n'a pas besoin d'être parfaite. Elle a besoin d'exister. Commence avec ce que tu as. Ton défi du jour : Liste trois choses que tu sais déjà faire et qui pourraient te rapporter un peu d'argent. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 171019
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 191229
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 40.3,
+   "octets": 484667
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 23,
+   "octets": 2525302
+  }
+ },
+ "fabrique": "2026-12-01T09:01:05.174Z"
+}

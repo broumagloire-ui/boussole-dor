@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-29",
+ "id": "2026-12-29",
+ "version": "65c2e5d399dc",
+ "theme": "jeunes",
+ "titre": "Choisis ton entourage",
+ "etiquette": "mardi · Jeunes & études",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Algenib",
+  "libelle": "Vivienne & Algenib"
+ },
+ "provisoire": true,
+ "jour": {
+  "date": "2026-12-29",
+  "titre": "Choisis ton entourage",
+  "phrase": "Dis-moi avec qui tu passes ton temps, et je te dirai qui tu deviens.",
+  "or": "qui tu deviens",
+  "legende": "Tes amis influencent tes habitudes, ton langage, tes ambitions… souvent plus que tu ne le crois.\n\nSi tes amis se moquent de ceux qui étudient, il devient difficile d'étudier. Si tes amis ont des projets, tu as envie d'en avoir aussi.\n\nTu n'as pas besoin de rejeter qui que ce soit. Mais choisis bien ceux à qui tu donnes le plus de ton temps.\n\nIdentifie un ami qui te tire vers le haut 👇",
+  "action": "Passe du temps cette semaine avec quelqu'un qui t'inspire et pose-lui des questions sur son parcours.",
+  "voix": "Dis-moi avec qui tu passes ton temps, et je te dirai qui tu deviens. Tes amis influencent tes habitudes, ton langage, tes ambitions. Si ton entourage se moque de ceux qui travaillent, avancer devient difficile. Tu n'as pas besoin de rejeter qui que ce soit. Mais choisis bien ceux qui te tirent vers le haut.",
+  "theme": "jeunes"
+ },
+ "legendes": {
+  "facebook": "Tes amis influencent tes habitudes, ton langage, tes ambitions… souvent plus que tu ne le crois.\n\nSi tes amis se moquent de ceux qui étudient, il devient difficile d'étudier. Si tes amis ont des projets, tu as envie d'en avoir aussi.\n\nTu n'as pas besoin de rejeter qui que ce soit. Mais choisis bien ceux à qui tu donnes le plus de ton temps.\n\nIdentifie un ami qui te tire vers le haut 👇\n\n👉 Défi du jour : Passe du temps cette semaine avec quelqu'un qui t'inspire et pose-lui des questions sur son parcours.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "instagram": "Tes amis influencent tes habitudes, ton langage, tes ambitions… souvent plus que tu ne le crois.\n\nSi tes amis se moquent de ceux qui étudient, il devient difficile d'étudier. Si tes amis ont des projets, tu as envie d'en avoir aussi.\n\nTu n'as pas besoin de rejeter qui que ce soit. Mais choisis bien ceux à qui tu donnes le plus de ton temps.\n\nIdentifie un ami qui te tire vers le haut 👇\n\n👉 Défi du jour : Passe du temps cette semaine avec quelqu'un qui t'inspire et pose-lui des questions sur son parcours.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "telegram": "Tes amis influencent tes habitudes, ton langage, tes ambitions… souvent plus que tu ne le crois.\n\nSi tes amis se moquent de ceux qui étudient, il devient difficile d'étudier. Si tes amis ont des projets, tu as envie d'en avoir aussi.\n\nTu n'as pas besoin de rejeter qui que ce soit. Mais choisis bien ceux à qui tu donnes le plus de ton temps.\n\nIdentifie un ami qui te tire vers le haut 👇\n\n👉 Défi du jour : Passe du temps cette semaine avec quelqu'un qui t'inspire et pose-lui des questions sur son parcours.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "tiktok": "Dis-moi avec qui tu passes ton temps, et je te dirai qui tu deviens.\n\n👉 Défi du jour : Passe du temps cette semaine avec quelqu'un qui t'inspire et pose-lui des questions sur son parcours.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "youtube": "Dis-moi avec qui tu passes ton temps, et je te dirai qui tu deviens.\n\n👉 Défi du jour : Passe du temps cette semaine avec quelqu'un qui t'inspire et pose-lui des questions sur son parcours.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "threads": "« Dis-moi avec qui tu passes ton temps, et je te dirai qui tu deviens. »\n\nTes amis influencent tes habitudes, ton langage, tes ambitions… souvent plus que tu ne le crois.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Dis-moi avec qui tu passes ton temps, et je te dirai qui tu deviens.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci. Dis-moi avec qui tu passes ton temps, et je te dirai qui tu deviens. Tes amis influencent tes habitudes, ton langage, tes ambitions. Si ton entourage se moque de ceux qui travaillent, avancer devient difficile. Tu n'as pas besoin de rejeter qui que ce soit. Mais choisis bien ceux qui te tirent vers le haut. Ton défi du jour : Passe du temps cette semaine avec quelqu'un qui t'inspire et pose-lui des questions sur son parcours. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 142244
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 159955
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 41.2,
+   "octets": 495012
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 26.4,
+   "octets": 2973323
+  }
+ },
+ "fabrique": "2026-12-05T09:36:40.030Z"
+}

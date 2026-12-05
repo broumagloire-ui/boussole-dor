@@ -1,0 +1,61 @@
+{
+ "date": null,
+ "id": "paques",
+ "version": "0e96cd84ef73",
+ "theme": "special",
+ "titre": "Joyeuses Pâques",
+ "etiquette": "Joyeuses Pâques",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Algenib",
+  "libelle": "Vivienne & Algenib"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "paques",
+  "theme": "special",
+  "etiquette": "Joyeuses Pâques",
+  "titre": "Joyeuses Pâques",
+  "phrase": "Il n'est point ici, mais il est ressuscité.",
+  "or": "il est ressuscité",
+  "source": "Luc 24:6",
+  "legende": "Joyeuses Pâques à toute la famille Boussole d'Or ! 🌅🙏\n\nLe vendredi, tout semblait fini. Le tombeau était fermé, les disciples découragés. Et puis, le dimanche matin, la pierre était roulée.\n\nPâques nous rappelle qu'aucune situation n'est trop morte pour Dieu. Ton échec, ton deuil, ton découragement ne sont pas la fin de l'histoire.\n\nPartage tes vœux de Pâques en commentaire 👇",
+  "action": "Pense à une situation que tu crois sans issue, et confie-la à Dieu avec espérance aujourd'hui.",
+  "voix": "Joyeuses Pâques, la famille ! Luc, chapitre vingt-quatre. Il n'est point ici, mais il est ressuscité. Le vendredi, tout semblait fini. Et le dimanche matin, la pierre était roulée. Aucune situation n'est trop morte pour Dieu. Ton découragement n'est pas la fin de l'histoire.",
+  "tags": [
+   "#Paques"
+  ]
+ },
+ "legendes": {
+  "facebook": "Joyeuses Pâques à toute la famille Boussole d'Or ! 🌅🙏\n\nLe vendredi, tout semblait fini. Le tombeau était fermé, les disciples découragés. Et puis, le dimanche matin, la pierre était roulée.\n\nPâques nous rappelle qu'aucune situation n'est trop morte pour Dieu. Ton échec, ton deuil, ton découragement ne sont pas la fin de l'histoire.\n\nPartage tes vœux de Pâques en commentaire 👇\n\n👉 Défi du jour : Pense à une situation que tu crois sans issue, et confie-la à Dieu avec espérance aujourd'hui.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Paques #CoteDIvoire #225",
+  "instagram": "Joyeuses Pâques à toute la famille Boussole d'Or ! 🌅🙏\n\nLe vendredi, tout semblait fini. Le tombeau était fermé, les disciples découragés. Et puis, le dimanche matin, la pierre était roulée.\n\nPâques nous rappelle qu'aucune situation n'est trop morte pour Dieu. Ton échec, ton deuil, ton découragement ne sont pas la fin de l'histoire.\n\nPartage tes vœux de Pâques en commentaire 👇\n\n👉 Défi du jour : Pense à une situation que tu crois sans issue, et confie-la à Dieu avec espérance aujourd'hui.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Paques #CoteDIvoire #225",
+  "telegram": "Joyeuses Pâques à toute la famille Boussole d'Or ! 🌅🙏\n\nLe vendredi, tout semblait fini. Le tombeau était fermé, les disciples découragés. Et puis, le dimanche matin, la pierre était roulée.\n\nPâques nous rappelle qu'aucune situation n'est trop morte pour Dieu. Ton échec, ton deuil, ton découragement ne sont pas la fin de l'histoire.\n\nPartage tes vœux de Pâques en commentaire 👇\n\n👉 Défi du jour : Pense à une situation que tu crois sans issue, et confie-la à Dieu avec espérance aujourd'hui.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Paques #CoteDIvoire #225",
+  "tiktok": "Joyeuses Pâques, la famille !\n\n👉 Défi du jour : Pense à une situation que tu crois sans issue, et confie-la à Dieu avec espérance aujourd'hui.\n\n#BoussoleDOr #Motivation #Paques #CoteDIvoire #225",
+  "youtube": "Joyeuses Pâques, la famille !\n\n👉 Défi du jour : Pense à une situation que tu crois sans issue, et confie-la à Dieu avec espérance aujourd'hui.\n\n#BoussoleDOr #Motivation #Paques #CoteDIvoire #225",
+  "threads": "« Il n'est point ici, mais il est ressuscité. » (Luc 24:6)\n\nJoyeuses Pâques à toute la famille Boussole d'Or ! 🌅🙏\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Il n'est point ici, mais il est ressuscité. (Luc 24:6)\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! C'est l'heure de ta dose de courage, avec Boussole d'Or. Joyeuses Pâques, la famille ! Luc, chapitre vingt-quatre. Il n'est point ici, mais il est ressuscité. Le vendredi, tout semblait fini. Et le dimanche matin, la pierre était roulée. Aucune situation n'est trop morte pour Dieu. Ton découragement n'est pas la fin de l'histoire. Ton défi du jour : Pense à une situation que tu crois sans issue, et confie-la à Dieu avec espérance aujourd'hui. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 119462
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 136062
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 36.7,
+   "octets": 441095
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 26.5,
+   "octets": 2846044
+  }
+ },
+ "fabrique": "2026-12-02T11:03:34.568Z"
+}

@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-12",
+ "id": "2026-12-12",
+ "version": "2c731b056d81",
+ "theme": "bienetre",
+ "titre": "Bois, bouge, respire",
+ "etiquette": "samedi · Bien-être",
+ "voix": {
+  "mode": "solo",
+  "principale": "Aoede",
+  "seconde": null,
+  "libelle": "Aoede"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-12",
+  "titre": "Bois, bouge, respire",
+  "phrase": "Ton corps te porte toute la journée. Prends-en soin comme de ton bien le plus précieux.",
+  "or": "ton bien le plus précieux",
+  "legende": "L'harmattan est là : air sec, poussière, gorge qui gratte… C'est le moment de faire attention à toi 🌬️\n\nTrois gestes simples pour ce week-end :\n💧 Bois de l'eau régulièrement, même sans soif\n🚶 Marche au moins 20 minutes\n😮‍💨 Respire profondément, cinq fois, quand le stress monte\n\nTon rêve a besoin d'un corps en bonne santé pour se réaliser.\n\nTu fais quoi pour rester en forme ? 👇",
+  "action": "Bois huit verres d'eau aujourd'hui et marche au moins 20 minutes.",
+  "voix": "L'harmattan est là. Air sec, poussière, fatigue… Prends soin de toi. Bois de l'eau, même sans soif. Marche au moins vingt minutes. Et quand le stress monte, respire profondément. Ton corps te porte toute la journée. Ton rêve a besoin de lui pour se réaliser. Traite-le comme ton bien le plus précieux.",
+  "theme": "bienetre"
+ },
+ "legendes": {
+  "facebook": "L'harmattan est là : air sec, poussière, gorge qui gratte… C'est le moment de faire attention à toi 🌬️\n\nTrois gestes simples pour ce week-end :\n💧 Bois de l'eau régulièrement, même sans soif\n🚶 Marche au moins 20 minutes\n😮‍💨 Respire profondément, cinq fois, quand le stress monte\n\nTon rêve a besoin d'un corps en bonne santé pour se réaliser.\n\nTu fais quoi pour rester en forme ? 👇\n\n👉 Défi du jour : Bois huit verres d'eau aujourd'hui et marche au moins 20 minutes.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "instagram": "L'harmattan est là : air sec, poussière, gorge qui gratte… C'est le moment de faire attention à toi 🌬️\n\nTrois gestes simples pour ce week-end :\n💧 Bois de l'eau régulièrement, même sans soif\n🚶 Marche au moins 20 minutes\n😮‍💨 Respire profondément, cinq fois, quand le stress monte\n\nTon rêve a besoin d'un corps en bonne santé pour se réaliser.\n\nTu fais quoi pour rester en forme ? 👇\n\n👉 Défi du jour : Bois huit verres d'eau aujourd'hui et marche au moins 20 minutes.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "telegram": "L'harmattan est là : air sec, poussière, gorge qui gratte… C'est le moment de faire attention à toi 🌬️\n\nTrois gestes simples pour ce week-end :\n💧 Bois de l'eau régulièrement, même sans soif\n🚶 Marche au moins 20 minutes\n😮‍💨 Respire profondément, cinq fois, quand le stress monte\n\nTon rêve a besoin d'un corps en bonne santé pour se réaliser.\n\nTu fais quoi pour rester en forme ? 👇\n\n👉 Défi du jour : Bois huit verres d'eau aujourd'hui et marche au moins 20 minutes.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "tiktok": "L'harmattan est là.\n\n👉 Défi du jour : Bois huit verres d'eau aujourd'hui et marche au moins 20 minutes.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "youtube": "L'harmattan est là.\n\n👉 Défi du jour : Bois huit verres d'eau aujourd'hui et marche au moins 20 minutes.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "threads": "« Ton corps te porte toute la journée. Prends-en soin comme de ton bien le plus précieux. »\n\nL'harmattan est là : air sec, poussière, gorge qui gratte… C'est le moment de faire attention à toi 🌬️\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Ton corps te porte toute la journée. Prends-en soin comme de ton bien le plus précieux.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! C'est l'heure de ta dose de courage, avec Boussole d'Or. L'harmattan est là. Air sec, poussière, fatigue… Prends soin de toi. Bois de l'eau, même sans soif. Marche au moins vingt minutes. Et quand le stress monte, respire profondément. Ton corps te porte toute la journée. Ton rêve a besoin de lui pour se réaliser. Traite-le comme ton bien le plus précieux. Ton défi du jour : Bois huit verres d'eau aujourd'hui et marche au moins 20 minutes. Ça va aller. Avance, doucement mais sûrement. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 162562
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 181632
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.3,
+   "octets": 472755
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.9,
+   "octets": 2914577
+  }
+ },
+ "fabrique": "2026-12-03T19:21:58.983Z"
+}

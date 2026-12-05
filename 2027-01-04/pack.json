@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-04",
+ "id": "2027-01-04",
+ "version": "9f081d2bb75b",
+ "theme": "demarrer",
+ "titre": "Un horaire, pas un vœu",
+ "etiquette": "lundi · Démarre fort",
+ "voix": {
+  "mode": "solo",
+  "principale": "Despina",
+  "seconde": null,
+  "libelle": "Despina"
+ },
+ "provisoire": true,
+ "jour": {
+  "date": "2027-01-04",
+  "titre": "Un horaire, pas un vœu",
+  "phrase": "Un objectif dit où tu veux aller. Ton emploi du temps montre si tu y vas vraiment.",
+  "or": "Ton emploi du temps",
+  "legende": "Première vraie semaine de l'année. Tes objectifs sont écrits ? Très bien. Maintenant, la question qui fâche : quand, exactement, vas-tu travailler dessus ?\n\nSi tu veux lire, à quelle heure ? Si tu veux épargner, quel jour ? Si tu veux faire du sport, où et avec qui ?\n\nUn objectif sans heure ni jour reste un rêve. Donne-lui une place dans ta semaine.\n\nQuel créneau réserves-tu pour ton objectif principal ? 👇",
+  "action": "Ouvre ton agenda (ou une feuille) et bloque trois créneaux cette semaine pour ton objectif principal.",
+  "voix": "Première vraie semaine de l'année. Tes objectifs sont écrits ? Très bien. Mais quand, exactement, vas-tu travailler dessus ? Un objectif dit où tu veux aller. Ton emploi du temps montre si tu y vas vraiment. Alors donne-lui une heure, un jour, un lieu. Sinon, ça reste un rêve.",
+  "theme": "demarrer"
+ },
+ "legendes": {
+  "facebook": "Première vraie semaine de l'année. Tes objectifs sont écrits ? Très bien. Maintenant, la question qui fâche : quand, exactement, vas-tu travailler dessus ?\n\nSi tu veux lire, à quelle heure ? Si tu veux épargner, quel jour ? Si tu veux faire du sport, où et avec qui ?\n\nUn objectif sans heure ni jour reste un rêve. Donne-lui une place dans ta semaine.\n\nQuel créneau réserves-tu pour ton objectif principal ? 👇\n\n👉 Défi du jour : Ouvre ton agenda (ou une feuille) et bloque trois créneaux cette semaine pour ton objectif principal.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "instagram": "Première vraie semaine de l'année. Tes objectifs sont écrits ? Très bien. Maintenant, la question qui fâche : quand, exactement, vas-tu travailler dessus ?\n\nSi tu veux lire, à quelle heure ? Si tu veux épargner, quel jour ? Si tu veux faire du sport, où et avec qui ?\n\nUn objectif sans heure ni jour reste un rêve. Donne-lui une place dans ta semaine.\n\nQuel créneau réserves-tu pour ton objectif principal ? 👇\n\n👉 Défi du jour : Ouvre ton agenda (ou une feuille) et bloque trois créneaux cette semaine pour ton objectif principal.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "telegram": "Première vraie semaine de l'année. Tes objectifs sont écrits ? Très bien. Maintenant, la question qui fâche : quand, exactement, vas-tu travailler dessus ?\n\nSi tu veux lire, à quelle heure ? Si tu veux épargner, quel jour ? Si tu veux faire du sport, où et avec qui ?\n\nUn objectif sans heure ni jour reste un rêve. Donne-lui une place dans ta semaine.\n\nQuel créneau réserves-tu pour ton objectif principal ? 👇\n\n👉 Défi du jour : Ouvre ton agenda (ou une feuille) et bloque trois créneaux cette semaine pour ton objectif principal.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "tiktok": "Première vraie semaine de l'année.\n\n👉 Défi du jour : Ouvre ton agenda (ou une feuille) et bloque trois créneaux cette semaine pour ton objectif principal.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "youtube": "Première vraie semaine de l'année.\n\n👉 Défi du jour : Ouvre ton agenda (ou une feuille) et bloque trois créneaux cette semaine pour ton objectif principal.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "threads": "« Un objectif dit où tu veux aller. Ton emploi du temps montre si tu y vas vraiment. »\n\nPremière vraie semaine de l'année. Tes objectifs sont écrits ? Très bien. Maintenant, la question qui fâche : quand, exactement, vas-tu travailler dessus ?\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Un objectif dit où tu veux aller. Ton emploi du temps montre si tu y vas vraiment.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Première vraie semaine de l'année. Tes objectifs sont écrits ? Très bien. Mais quand, exactement, vas-tu travailler dessus ? Un objectif dit où tu veux aller. Ton emploi du temps montre si tu y vas vraiment. Alors donne-lui une heure, un jour, un lieu. Sinon, ça reste un rêve. Ton défi du jour : Ouvre ton agenda (ou une feuille) et bloque trois créneaux cette semaine pour ton objectif principal. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 154869
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 173851
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 50.2,
+   "octets": 603159
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 27.8,
+   "octets": 2993524
+  }
+ },
+ "fabrique": "2026-12-05T09:38:07.136Z"
+}

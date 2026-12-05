@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-26",
+ "id": "2026-12-26",
+ "version": "df91908943d6",
+ "theme": "bienetre",
+ "titre": "Lendemain de fête",
+ "etiquette": "samedi · Bien-être",
+ "voix": {
+  "mode": "duo",
+  "principale": "Iapetus",
+  "seconde": "Gacrux",
+  "libelle": "Iapetus & Gacrux"
+ },
+ "provisoire": true,
+ "jour": {
+  "date": "2026-12-26",
+  "titre": "Lendemain de fête",
+  "phrase": "Après la fête, ne te juge pas. Reprends doucement tes bonnes habitudes, un verre d'eau à la fois.",
+  "or": "un verre d'eau à la fois",
+  "legende": "Hier, on a bien mangé, bien bu, peu dormi… 😄 Pas de panique !\n\nPas besoin de te punir ni de faire un régime sévère. Le corps aime la douceur : de l'eau, des fruits, une petite marche, une bonne nuit de sommeil.\n\nLa santé, ce n'est pas la perfection. C'est revenir, encore et encore, vers ce qui te fait du bien.\n\nC'est quoi ton plat de fête préféré ? 👇",
+  "action": "Aujourd'hui : beaucoup d'eau, un fruit, une marche de 20 minutes et au lit avant 23 heures.",
+  "voix": "Hier, on a bien mangé, bien bu, peu dormi ? Pas de panique. Après la fête, ne te juge pas. Le corps aime la douceur. De l'eau, des fruits, une petite marche, une bonne nuit. La santé, ce n'est pas la perfection. C'est revenir, encore et encore, vers ce qui te fait du bien.",
+  "theme": "bienetre"
+ },
+ "legendes": {
+  "facebook": "Hier, on a bien mangé, bien bu, peu dormi… 😄 Pas de panique !\n\nPas besoin de te punir ni de faire un régime sévère. Le corps aime la douceur : de l'eau, des fruits, une petite marche, une bonne nuit de sommeil.\n\nLa santé, ce n'est pas la perfection. C'est revenir, encore et encore, vers ce qui te fait du bien.\n\nC'est quoi ton plat de fête préféré ? 👇\n\n👉 Défi du jour : Aujourd'hui : beaucoup d'eau, un fruit, une marche de 20 minutes et au lit avant 23 heures.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "instagram": "Hier, on a bien mangé, bien bu, peu dormi… 😄 Pas de panique !\n\nPas besoin de te punir ni de faire un régime sévère. Le corps aime la douceur : de l'eau, des fruits, une petite marche, une bonne nuit de sommeil.\n\nLa santé, ce n'est pas la perfection. C'est revenir, encore et encore, vers ce qui te fait du bien.\n\nC'est quoi ton plat de fête préféré ? 👇\n\n👉 Défi du jour : Aujourd'hui : beaucoup d'eau, un fruit, une marche de 20 minutes et au lit avant 23 heures.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "telegram": "Hier, on a bien mangé, bien bu, peu dormi… 😄 Pas de panique !\n\nPas besoin de te punir ni de faire un régime sévère. Le corps aime la douceur : de l'eau, des fruits, une petite marche, une bonne nuit de sommeil.\n\nLa santé, ce n'est pas la perfection. C'est revenir, encore et encore, vers ce qui te fait du bien.\n\nC'est quoi ton plat de fête préféré ? 👇\n\n👉 Défi du jour : Aujourd'hui : beaucoup d'eau, un fruit, une marche de 20 minutes et au lit avant 23 heures.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "tiktok": "Hier, on a bien mangé, bien bu, peu dormi ?\n\n👉 Défi du jour : Aujourd'hui : beaucoup d'eau, un fruit, une marche de 20 minutes et au lit avant 23 heures.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "youtube": "Hier, on a bien mangé, bien bu, peu dormi ?\n\n👉 Défi du jour : Aujourd'hui : beaucoup d'eau, un fruit, une marche de 20 minutes et au lit avant 23 heures.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "threads": "« Après la fête, ne te juge pas. Reprends doucement tes bonnes habitudes, un verre d'eau à la fois. »\n\nHier, on a bien mangé, bien bu, peu dormi… 😄 Pas de panique !\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Après la fête, ne te juge pas. Reprends doucement tes bonnes habitudes, un verre d'eau à la fois.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Ici Boussole d'Or, ton rendez-vous du jour. Hier, on a bien mangé, bien bu, peu dormi ? Pas de panique. Après la fête, ne te juge pas. Le corps aime la douceur. De l'eau, des fruits, une petite marche, une bonne nuit. La santé, ce n'est pas la perfection. C'est revenir, encore et encore, vers ce qui te fait du bien. Ton défi du jour : Aujourd'hui : beaucoup d'eau, un fruit, une marche de 20 minutes et au lit avant 23 heures. Prends soin de toi, et surtout, ne lâche rien. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 172312
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 191638
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 47.3,
+   "octets": 568677
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 29.2,
+   "octets": 3074297
+  }
+ },
+ "fabrique": "2026-12-05T09:35:56.047Z"
+}

@@ -1,0 +1,60 @@
+{
+ "date": null,
+ "id": "aid-el-fitr",
+ "version": "7fe2a78588d9",
+ "theme": "special",
+ "titre": "Aïd Moubarak",
+ "etiquette": "Aïd el-Fitr",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Algieba",
+  "libelle": "Vivienne & Algieba"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "aid-el-fitr",
+  "theme": "special",
+  "etiquette": "Aïd el-Fitr",
+  "titre": "Aïd Moubarak",
+  "phrase": "Après un mois d'efforts et de prières, que la joie de l'Aïd remplisse vos maisons. Aïd Moubarak !",
+  "or": "la joie de l'Aïd",
+  "legende": "Aïd Moubarak à toute la communauté musulmane ! 🌙✨\n\nUn mois de jeûne, de patience et de discipline s'achève. Quelle belle leçon pour nous tous : la maîtrise de soi, la générosité envers les plus pauvres, la prière fidèle.\n\nQue cette fête soit pleine de joie, de pardon et de partage dans vos familles.\n\nBonne fête à tous ! 👇",
+  "action": "Partage aujourd'hui un repas, un geste ou un message de paix avec un voisin ou un ami.",
+  "voix": "Aïd Moubarak à toute la communauté musulmane ! Un mois de jeûne, de patience et de discipline s'achève. Quelle belle leçon pour nous tous : la maîtrise de soi, la générosité, la fidélité. Que la joie de l'Aïd remplisse vos maisons. Bonne fête, et que la paix soit sur vos familles.",
+  "tags": [
+   "#AidMoubarak"
+  ]
+ },
+ "legendes": {
+  "facebook": "Aïd Moubarak à toute la communauté musulmane ! 🌙✨\n\nUn mois de jeûne, de patience et de discipline s'achève. Quelle belle leçon pour nous tous : la maîtrise de soi, la générosité envers les plus pauvres, la prière fidèle.\n\nQue cette fête soit pleine de joie, de pardon et de partage dans vos familles.\n\nBonne fête à tous ! 👇\n\n👉 Défi du jour : Partage aujourd'hui un repas, un geste ou un message de paix avec un voisin ou un ami.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #AidMoubarak #CoteDIvoire #225",
+  "instagram": "Aïd Moubarak à toute la communauté musulmane ! 🌙✨\n\nUn mois de jeûne, de patience et de discipline s'achève. Quelle belle leçon pour nous tous : la maîtrise de soi, la générosité envers les plus pauvres, la prière fidèle.\n\nQue cette fête soit pleine de joie, de pardon et de partage dans vos familles.\n\nBonne fête à tous ! 👇\n\n👉 Défi du jour : Partage aujourd'hui un repas, un geste ou un message de paix avec un voisin ou un ami.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #AidMoubarak #CoteDIvoire #225",
+  "telegram": "Aïd Moubarak à toute la communauté musulmane ! 🌙✨\n\nUn mois de jeûne, de patience et de discipline s'achève. Quelle belle leçon pour nous tous : la maîtrise de soi, la générosité envers les plus pauvres, la prière fidèle.\n\nQue cette fête soit pleine de joie, de pardon et de partage dans vos familles.\n\nBonne fête à tous ! 👇\n\n👉 Défi du jour : Partage aujourd'hui un repas, un geste ou un message de paix avec un voisin ou un ami.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #AidMoubarak #CoteDIvoire #225",
+  "tiktok": "Aïd Moubarak à toute la communauté musulmane !\n\n👉 Défi du jour : Partage aujourd'hui un repas, un geste ou un message de paix avec un voisin ou un ami.\n\n#BoussoleDOr #Motivation #AidMoubarak #CoteDIvoire #225",
+  "youtube": "Aïd Moubarak à toute la communauté musulmane !\n\n👉 Défi du jour : Partage aujourd'hui un repas, un geste ou un message de paix avec un voisin ou un ami.\n\n#BoussoleDOr #Motivation #AidMoubarak #CoteDIvoire #225",
+  "threads": "« Après un mois d'efforts et de prières, que la joie de l'Aïd remplisse vos maisons. Aïd Moubarak ! »\n\nAïd Moubarak à toute la communauté musulmane ! 🌙✨\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Après un mois d'efforts et de prières, que la joie de l'Aïd remplisse vos maisons. Aïd Moubarak !\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Aïd Moubarak à toute la communauté musulmane ! Un mois de jeûne, de patience et de discipline s'achève. Quelle belle leçon pour nous tous : la maîtrise de soi, la générosité, la fidélité. Que la joie de l'Aïd remplisse vos maisons. Bonne fête, et que la paix soit sur vos familles. Ton défi du jour : Partage aujourd'hui un repas, un geste ou un message de paix avec un voisin ou un ami. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 168566
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 188560
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 40.1,
+   "octets": 482159
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.9,
+   "octets": 2863129
+  }
+ },
+ "fabrique": "2026-12-01T11:04:06.346Z"
+}

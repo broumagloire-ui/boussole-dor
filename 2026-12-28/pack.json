@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-28",
+ "id": "2026-12-28",
+ "version": "ea784ac72850",
+ "theme": "demarrer",
+ "titre": "Écris ton cap",
+ "etiquette": "lundi · Démarre fort",
+ "voix": {
+  "mode": "solo",
+  "principale": "Iapetus",
+  "seconde": null,
+  "libelle": "Iapetus"
+ },
+ "provisoire": true,
+ "jour": {
+  "date": "2026-12-28",
+  "titre": "Écris ton cap",
+  "phrase": "Un objectif qui n'est pas écrit n'est qu'un souhait. Prends un stylo, et donne un cap à ton année.",
+  "or": "donne un cap",
+  "legende": "La nouvelle année approche. C'est le moment de passer des souhaits aux objectifs 📝\n\nUn bon objectif est précis : pas « gagner plus d'argent », mais « mettre 100 000 francs de côté d'ici juin ». Pas « réussir », mais « avoir 12 de moyenne au deuxième trimestre ».\n\nÉcris trois objectifs maximum : un pour ta vie personnelle, un pour ton travail ou tes études, un pour ta santé ou ta foi.\n\nPartage un de tes objectifs 2027 en commentaire, on t'encourage ! 👇",
+  "action": "Écris trois objectifs précis pour 2027, avec une date et un chiffre pour chacun.",
+  "voix": "La nouvelle année approche. Un objectif qui n'est pas écrit n'est qu'un souhait. Alors prends un stylo. Pas gagner plus d'argent, mais mettre cent mille francs de côté d'ici juin. Sois précis. Trois objectifs, pas plus. Un pour ta vie, un pour ton travail, un pour ta santé. Donne un cap à ton année.",
+  "theme": "demarrer"
+ },
+ "legendes": {
+  "facebook": "La nouvelle année approche. C'est le moment de passer des souhaits aux objectifs 📝\n\nUn bon objectif est précis : pas « gagner plus d'argent », mais « mettre 100 000 francs de côté d'ici juin ». Pas « réussir », mais « avoir 12 de moyenne au deuxième trimestre ».\n\nÉcris trois objectifs maximum : un pour ta vie personnelle, un pour ton travail ou tes études, un pour ta santé ou ta foi.\n\nPartage un de tes objectifs 2027 en commentaire, on t'encourage ! 👇\n\n👉 Défi du jour : Écris trois objectifs précis pour 2027, avec une date et un chiffre pour chacun.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "instagram": "La nouvelle année approche. C'est le moment de passer des souhaits aux objectifs 📝\n\nUn bon objectif est précis : pas « gagner plus d'argent », mais « mettre 100 000 francs de côté d'ici juin ». Pas « réussir », mais « avoir 12 de moyenne au deuxième trimestre ».\n\nÉcris trois objectifs maximum : un pour ta vie personnelle, un pour ton travail ou tes études, un pour ta santé ou ta foi.\n\nPartage un de tes objectifs 2027 en commentaire, on t'encourage ! 👇\n\n👉 Défi du jour : Écris trois objectifs précis pour 2027, avec une date et un chiffre pour chacun.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "telegram": "La nouvelle année approche. C'est le moment de passer des souhaits aux objectifs 📝\n\nUn bon objectif est précis : pas « gagner plus d'argent », mais « mettre 100 000 francs de côté d'ici juin ». Pas « réussir », mais « avoir 12 de moyenne au deuxième trimestre ».\n\nÉcris trois objectifs maximum : un pour ta vie personnelle, un pour ton travail ou tes études, un pour ta santé ou ta foi.\n\nPartage un de tes objectifs 2027 en commentaire, on t'encourage ! 👇\n\n👉 Défi du jour : Écris trois objectifs précis pour 2027, avec une date et un chiffre pour chacun.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "tiktok": "La nouvelle année approche.\n\n👉 Défi du jour : Écris trois objectifs précis pour 2027, avec une date et un chiffre pour chacun.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "youtube": "La nouvelle année approche.\n\n👉 Défi du jour : Écris trois objectifs précis pour 2027, avec une date et un chiffre pour chacun.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "threads": "« Un objectif qui n'est pas écrit n'est qu'un souhait. Prends un stylo, et donne un cap à ton année. »\n\nLa nouvelle année approche. C'est le moment de passer des souhaits aux objectifs 📝\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Un objectif qui n'est pas écrit n'est qu'un souhait. Prends un stylo, et donne un cap à ton année.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour à toi qui te bats chaque jour. Ici Boussole d'Or. La nouvelle année approche. Un objectif qui n'est pas écrit n'est qu'un souhait. Alors prends un stylo. Pas gagner plus d'argent, mais mettre cent mille francs de côté d'ici juin. Sois précis. Trois objectifs, pas plus. Un pour ta vie, un pour ton travail, un pour ta santé. Donne un cap à ton année. Ton défi du jour : Écris trois objectifs précis pour 2027, avec une date et un chiffre pour chacun. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 167068
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 187239
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 49.1,
+   "octets": 589679
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 28.8,
+   "octets": 3141574
+  }
+ },
+ "fabrique": "2026-12-05T09:36:26.119Z"
+}

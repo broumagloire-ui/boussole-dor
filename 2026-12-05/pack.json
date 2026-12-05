@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-05",
+ "id": "2026-12-05",
+ "version": "cf0b3f5f1052",
+ "theme": "bienetre",
+ "titre": "Le repos n'est pas une faiblesse",
+ "etiquette": "samedi · Bien-être",
+ "voix": {
+  "mode": "duo",
+  "principale": "Algenib",
+  "seconde": "Vivienne",
+  "libelle": "Algenib & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-05",
+  "titre": "Le repos n'est pas une faiblesse",
+  "phrase": "Même la meilleure machine s'arrête pour refroidir. Te reposer, ce n'est pas abandonner.",
+  "or": "pas abandonner",
+  "legende": "Tu cours toute la semaine : travail, cours, enfants, petits business, factures… Et quand tu t'arrêtes, tu te sens coupable.\n\nPourtant, un corps fatigué prend de mauvaises décisions. Une tête fatiguée voit tout en noir.\n\nAujourd'hui, accorde-toi une vraie pause. Dors un peu plus, marche sans but, ris avec tes proches. Tu repartiras plus fort lundi.\n\nC'est quoi, ta façon préférée de te reposer ? 👇",
+  "action": "Offre-toi une heure sans téléphone aujourd'hui, juste pour toi.",
+  "voix": "Tu cours toute la semaine. Et quand tu t'arrêtes, tu te sens coupable ? Écoute. Même la meilleure machine s'arrête pour refroidir. Un corps fatigué prend de mauvaises décisions. Une tête fatiguée voit tout en noir. Te reposer, ce n'est pas abandonner. C'est recharger pour mieux repartir.",
+  "theme": "bienetre"
+ },
+ "legendes": {
+  "facebook": "Tu cours toute la semaine : travail, cours, enfants, petits business, factures… Et quand tu t'arrêtes, tu te sens coupable.\n\nPourtant, un corps fatigué prend de mauvaises décisions. Une tête fatiguée voit tout en noir.\n\nAujourd'hui, accorde-toi une vraie pause. Dors un peu plus, marche sans but, ris avec tes proches. Tu repartiras plus fort lundi.\n\nC'est quoi, ta façon préférée de te reposer ? 👇\n\n👉 Défi du jour : Offre-toi une heure sans téléphone aujourd'hui, juste pour toi.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "instagram": "Tu cours toute la semaine : travail, cours, enfants, petits business, factures… Et quand tu t'arrêtes, tu te sens coupable.\n\nPourtant, un corps fatigué prend de mauvaises décisions. Une tête fatiguée voit tout en noir.\n\nAujourd'hui, accorde-toi une vraie pause. Dors un peu plus, marche sans but, ris avec tes proches. Tu repartiras plus fort lundi.\n\nC'est quoi, ta façon préférée de te reposer ? 👇\n\n👉 Défi du jour : Offre-toi une heure sans téléphone aujourd'hui, juste pour toi.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "telegram": "Tu cours toute la semaine : travail, cours, enfants, petits business, factures… Et quand tu t'arrêtes, tu te sens coupable.\n\nPourtant, un corps fatigué prend de mauvaises décisions. Une tête fatiguée voit tout en noir.\n\nAujourd'hui, accorde-toi une vraie pause. Dors un peu plus, marche sans but, ris avec tes proches. Tu repartiras plus fort lundi.\n\nC'est quoi, ta façon préférée de te reposer ? 👇\n\n👉 Défi du jour : Offre-toi une heure sans téléphone aujourd'hui, juste pour toi.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "tiktok": "Tu cours toute la semaine.\n\n👉 Défi du jour : Offre-toi une heure sans téléphone aujourd'hui, juste pour toi.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "youtube": "Tu cours toute la semaine.\n\n👉 Défi du jour : Offre-toi une heure sans téléphone aujourd'hui, juste pour toi.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "threads": "« Même la meilleure machine s'arrête pour refroidir. Te reposer, ce n'est pas abandonner. »\n\nTu cours toute la semaine : travail, cours, enfants, petits business, factures… Et quand tu t'arrêtes, tu te sens coupable.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Même la meilleure machine s'arrête pour refroidir. Te reposer, ce n'est pas abandonner.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Tu cours toute la semaine. Et quand tu t'arrêtes, tu te sens coupable ? Écoute. Même la meilleure machine s'arrête pour refroidir. Un corps fatigué prend de mauvaises décisions. Une tête fatiguée voit tout en noir. Te reposer, ce n'est pas abandonner. C'est recharger pour mieux repartir. Ton défi du jour : Offre-toi une heure sans téléphone aujourd'hui, juste pour toi. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 163133
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 182925
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 36.7,
+   "octets": 441095
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 24.3,
+   "octets": 2618611
+  }
+ },
+ "fabrique": "2026-12-01T09:01:42.699Z"
+}

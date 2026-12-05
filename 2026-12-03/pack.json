@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-03",
+ "id": "2026-12-03",
+ "version": "c2623ba8a748",
+ "theme": "famille",
+ "titre": "Dire merci à la maison",
+ "etiquette": "jeudi · Couple & famille",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Algieba",
+  "libelle": "Vivienne & Algieba"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-03",
+  "titre": "Dire merci à la maison",
+  "phrase": "On dit merci au vendeur, au chauffeur, au collègue… Et à la personne qui partage ta vie, tu le dis quand ?",
+  "or": "tu le dis quand",
+  "legende": "Dans la rue, on est polis. À la maison, on oublie.\n\nPourtant, ceux qui nous aiment le plus sont souvent ceux qu'on remercie le moins : le repas préparé, les enfants récupérés à l'école, le soutien quand tout allait mal…\n\nUn simple « merci » peut réchauffer une maison entière.\n\nÀ qui vas-tu dire merci aujourd'hui ? Identifie cette personne en commentaire 👇",
+  "action": "Dis merci à un membre de ta famille pour une chose précise qu'il fait pour toi, en le regardant dans les yeux.",
+  "voix": "On dit merci au vendeur, au chauffeur, au collègue. Mais à la maison ? Ceux qui nous aiment le plus sont souvent ceux qu'on remercie le moins. Le repas préparé, le soutien quand tout allait mal… Aujourd'hui, dis merci à quelqu'un chez toi. Un vrai merci. Tu verras, ça réchauffe toute une maison.",
+  "theme": "famille"
+ },
+ "legendes": {
+  "facebook": "Dans la rue, on est polis. À la maison, on oublie.\n\nPourtant, ceux qui nous aiment le plus sont souvent ceux qu'on remercie le moins : le repas préparé, les enfants récupérés à l'école, le soutien quand tout allait mal…\n\nUn simple « merci » peut réchauffer une maison entière.\n\nÀ qui vas-tu dire merci aujourd'hui ? Identifie cette personne en commentaire 👇\n\n👉 Défi du jour : Dis merci à un membre de ta famille pour une chose précise qu'il fait pour toi, en le regardant dans les yeux.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "instagram": "Dans la rue, on est polis. À la maison, on oublie.\n\nPourtant, ceux qui nous aiment le plus sont souvent ceux qu'on remercie le moins : le repas préparé, les enfants récupérés à l'école, le soutien quand tout allait mal…\n\nUn simple « merci » peut réchauffer une maison entière.\n\nÀ qui vas-tu dire merci aujourd'hui ? Identifie cette personne en commentaire 👇\n\n👉 Défi du jour : Dis merci à un membre de ta famille pour une chose précise qu'il fait pour toi, en le regardant dans les yeux.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "telegram": "Dans la rue, on est polis. À la maison, on oublie.\n\nPourtant, ceux qui nous aiment le plus sont souvent ceux qu'on remercie le moins : le repas préparé, les enfants récupérés à l'école, le soutien quand tout allait mal…\n\nUn simple « merci » peut réchauffer une maison entière.\n\nÀ qui vas-tu dire merci aujourd'hui ? Identifie cette personne en commentaire 👇\n\n👉 Défi du jour : Dis merci à un membre de ta famille pour une chose précise qu'il fait pour toi, en le regardant dans les yeux.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "tiktok": "On dit merci au vendeur, au chauffeur, au collègue.\n\n👉 Défi du jour : Dis merci à un membre de ta famille pour une chose précise qu'il fait pour toi, en le regardant dans les yeux.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "youtube": "On dit merci au vendeur, au chauffeur, au collègue.\n\n👉 Défi du jour : Dis merci à un membre de ta famille pour une chose précise qu'il fait pour toi, en le regardant dans les yeux.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "threads": "« On dit merci au vendeur, au chauffeur, au collègue… Et à la personne qui partage ta vie, tu le dis quand ? »\n\nDans la rue, on est polis. À la maison, on oublie.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "On dit merci au vendeur, au chauffeur, au collègue… Et à la personne qui partage ta vie, tu le dis quand ?\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. On dit merci au vendeur, au chauffeur, au collègue. Mais à la maison ? Ceux qui nous aiment le plus sont souvent ceux qu'on remercie le moins. Le repas préparé, le soutien quand tout allait mal… Aujourd'hui, dis merci à quelqu'un chez toi. Un vrai merci. Tu verras, ça réchauffe toute une maison. Ton défi du jour : Dis merci à un membre de ta famille pour une chose précise qu'il fait pour toi, en le regardant dans les yeux. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 170880
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 195377
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.1,
+   "octets": 470561
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 26.1,
+   "octets": 2696885
+  }
+ },
+ "fabrique": "2026-12-01T09:01:17.780Z"
+}

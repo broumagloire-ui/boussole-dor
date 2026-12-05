@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-07",
+ "id": "2026-12-07",
+ "version": "d11596d27a19",
+ "theme": "demarrer",
+ "titre": "La discipline d'abord",
+ "etiquette": "lundi · Démarre fort",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Iapetus",
+  "libelle": "Vivienne & Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-07",
+  "titre": "La discipline d'abord",
+  "phrase": "La motivation te fait commencer. La discipline te fait continuer, même les jours sans envie.",
+  "or": "La discipline",
+  "legende": "Lundi matin. L'envie n'est pas toujours là, et c'est normal.\n\nSi tu attends d'être motivé pour agir, tu agiras rarement. Les gens qui réussissent ne sont pas plus motivés que toi : ils ont simplement décidé de faire ce qu'il faut, même quand ils n'ont pas envie.\n\nCette semaine, ne compte pas sur ton humeur. Compte sur tes décisions.\n\nQuelle est la tâche que tu repousses depuis trop longtemps ? 👇",
+  "action": "Choisis UNE tâche importante et fais-la avant midi, avec ou sans envie.",
+  "voix": "Lundi matin, et pas trop d'envie ? C'est normal. La motivation te fait commencer. Mais c'est la discipline qui te fait continuer, même les jours sans envie. Les gens qui réussissent ne sont pas plus motivés que toi. Ils font simplement ce qu'il faut. Cette semaine, compte sur tes décisions, pas sur ton humeur.",
+  "theme": "demarrer"
+ },
+ "legendes": {
+  "facebook": "Lundi matin. L'envie n'est pas toujours là, et c'est normal.\n\nSi tu attends d'être motivé pour agir, tu agiras rarement. Les gens qui réussissent ne sont pas plus motivés que toi : ils ont simplement décidé de faire ce qu'il faut, même quand ils n'ont pas envie.\n\nCette semaine, ne compte pas sur ton humeur. Compte sur tes décisions.\n\nQuelle est la tâche que tu repousses depuis trop longtemps ? 👇\n\n👉 Défi du jour : Choisis UNE tâche importante et fais-la avant midi, avec ou sans envie.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "instagram": "Lundi matin. L'envie n'est pas toujours là, et c'est normal.\n\nSi tu attends d'être motivé pour agir, tu agiras rarement. Les gens qui réussissent ne sont pas plus motivés que toi : ils ont simplement décidé de faire ce qu'il faut, même quand ils n'ont pas envie.\n\nCette semaine, ne compte pas sur ton humeur. Compte sur tes décisions.\n\nQuelle est la tâche que tu repousses depuis trop longtemps ? 👇\n\n👉 Défi du jour : Choisis UNE tâche importante et fais-la avant midi, avec ou sans envie.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "telegram": "Lundi matin. L'envie n'est pas toujours là, et c'est normal.\n\nSi tu attends d'être motivé pour agir, tu agiras rarement. Les gens qui réussissent ne sont pas plus motivés que toi : ils ont simplement décidé de faire ce qu'il faut, même quand ils n'ont pas envie.\n\nCette semaine, ne compte pas sur ton humeur. Compte sur tes décisions.\n\nQuelle est la tâche que tu repousses depuis trop longtemps ? 👇\n\n👉 Défi du jour : Choisis UNE tâche importante et fais-la avant midi, avec ou sans envie.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "tiktok": "Lundi matin, et pas trop d'envie ?\n\n👉 Défi du jour : Choisis UNE tâche importante et fais-la avant midi, avec ou sans envie.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "youtube": "Lundi matin, et pas trop d'envie ?\n\n👉 Défi du jour : Choisis UNE tâche importante et fais-la avant midi, avec ou sans envie.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "threads": "« La motivation te fait commencer. La discipline te fait continuer, même les jours sans envie. »\n\nLundi matin. L'envie n'est pas toujours là, et c'est normal.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "La motivation te fait commencer. La discipline te fait continuer, même les jours sans envie.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! C'est l'heure de ta dose de courage, avec Boussole d'Or. Lundi matin, et pas trop d'envie ? C'est normal. La motivation te fait commencer. Mais c'est la discipline qui te fait continuer, même les jours sans envie. Les gens qui réussissent ne sont pas plus motivés que toi. Ils font simplement ce qu'il faut. Cette semaine, compte sur tes décisions, pas sur ton humeur. Ton défi du jour : Choisis UNE tâche importante et fais-la avant midi, avec ou sans envie. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 164632
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 184919
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 40.1,
+   "octets": 481533
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.7,
+   "octets": 2897178
+  }
+ },
+ "fabrique": "2026-12-01T09:02:09.910Z"
+}

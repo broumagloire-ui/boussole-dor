@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-02",
+ "id": "2027-01-02",
+ "version": "0ce1692dc407",
+ "theme": "bienetre",
+ "titre": "Petit mais chaque jour",
+ "etiquette": "samedi · Bien-être",
+ "voix": {
+  "mode": "solo",
+  "principale": "Algieba",
+  "seconde": null,
+  "libelle": "Algieba"
+ },
+ "provisoire": true,
+ "jour": {
+  "date": "2027-01-02",
+  "titre": "Petit mais chaque jour",
+  "phrase": "Ne cherche pas à tout changer en janvier. Une petite habitude tenue toute l'année vaut mieux que dix résolutions abandonnées.",
+  "or": "Une petite habitude",
+  "legende": "Le 2 janvier, beaucoup veulent tout changer : sport tous les jours, zéro sucre, lever à 5 h, un livre par semaine… Et à la fin du mois, plus rien 😅\n\nLe secret : commence tout petit. Cinq pompes. Une page. Un verre d'eau au réveil. Si c'est facile, tu le feras encore demain. Et après-demain.\n\nLes grandes transformations sont faites de petites choses répétées.\n\nQuelle petite habitude vas-tu tenir toute l'année ? 👇",
+  "action": "Choisis une habitude si petite que tu ne peux pas échouer, et fais-la aujourd'hui.",
+  "voix": "Le deux janvier, tout le monde veut tout changer. Et à la fin du mois, plus rien. Le secret ? Commence tout petit. Cinq pompes. Une page. Un verre d'eau au réveil. Si c'est facile, tu le referas demain. Une petite habitude tenue toute l'année vaut mieux que dix résolutions abandonnées.",
+  "theme": "bienetre"
+ },
+ "legendes": {
+  "facebook": "Le 2 janvier, beaucoup veulent tout changer : sport tous les jours, zéro sucre, lever à 5 h, un livre par semaine… Et à la fin du mois, plus rien 😅\n\nLe secret : commence tout petit. Cinq pompes. Une page. Un verre d'eau au réveil. Si c'est facile, tu le feras encore demain. Et après-demain.\n\nLes grandes transformations sont faites de petites choses répétées.\n\nQuelle petite habitude vas-tu tenir toute l'année ? 👇\n\n👉 Défi du jour : Choisis une habitude si petite que tu ne peux pas échouer, et fais-la aujourd'hui.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "instagram": "Le 2 janvier, beaucoup veulent tout changer : sport tous les jours, zéro sucre, lever à 5 h, un livre par semaine… Et à la fin du mois, plus rien 😅\n\nLe secret : commence tout petit. Cinq pompes. Une page. Un verre d'eau au réveil. Si c'est facile, tu le feras encore demain. Et après-demain.\n\nLes grandes transformations sont faites de petites choses répétées.\n\nQuelle petite habitude vas-tu tenir toute l'année ? 👇\n\n👉 Défi du jour : Choisis une habitude si petite que tu ne peux pas échouer, et fais-la aujourd'hui.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "telegram": "Le 2 janvier, beaucoup veulent tout changer : sport tous les jours, zéro sucre, lever à 5 h, un livre par semaine… Et à la fin du mois, plus rien 😅\n\nLe secret : commence tout petit. Cinq pompes. Une page. Un verre d'eau au réveil. Si c'est facile, tu le feras encore demain. Et après-demain.\n\nLes grandes transformations sont faites de petites choses répétées.\n\nQuelle petite habitude vas-tu tenir toute l'année ? 👇\n\n👉 Défi du jour : Choisis une habitude si petite que tu ne peux pas échouer, et fais-la aujourd'hui.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "tiktok": "Le deux janvier, tout le monde veut tout changer.\n\n👉 Défi du jour : Choisis une habitude si petite que tu ne peux pas échouer, et fais-la aujourd'hui.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "youtube": "Le deux janvier, tout le monde veut tout changer.\n\n👉 Défi du jour : Choisis une habitude si petite que tu ne peux pas échouer, et fais-la aujourd'hui.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "threads": "« Ne cherche pas à tout changer en janvier. Une petite habitude tenue toute l'année vaut mieux que dix résolutions abandonnées. »\n\nLe 2 janvier, beaucoup veulent tout changer : sport tous les jours, zéro sucre, lever à 5 h, un livre par semaine… Et à la fin du mois, plus rien 😅\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Ne cherche pas à tout changer en janvier. Une petite habitude tenue toute l'année vaut mieux que dix résolutions abandonnées.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci. Le deux janvier, tout le monde veut tout changer. Et à la fin du mois, plus rien. Le secret ? Commence tout petit. Cinq pompes. Une page. Un verre d'eau au réveil. Si c'est facile, tu le referas demain. Une petite habitude tenue toute l'année vaut mieux que dix résolutions abandonnées. Ton défi du jour : Choisis une habitude si petite que tu ne peux pas échouer, et fais-la aujourd'hui. Ça va aller. Avance, doucement mais sûrement. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 191905
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 219865
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 48,
+   "octets": 576827
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 28.4,
+   "octets": 3103797
+  }
+ },
+ "fabrique": "2026-12-05T09:37:36.769Z"
+}

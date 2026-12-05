@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-08",
+ "id": "2026-12-08",
+ "version": "5b327e9346d1",
+ "theme": "jeunes",
+ "titre": "Le téléphone ou le cahier",
+ "etiquette": "mardi · Jeunes & études",
+ "voix": {
+  "mode": "duo",
+  "principale": "Algenib",
+  "seconde": "Vivienne",
+  "libelle": "Algenib & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-08",
+  "titre": "Le téléphone ou le cahier",
+  "phrase": "Une heure de révision sans téléphone vaut plus que trois heures avec des notifications.",
+  "or": "sans téléphone",
+  "legende": "Tu ouvres ton cahier. Une notification. Tu réponds « juste deux secondes ». Quarante minutes plus tard, tu es sur TikTok et ton cahier est toujours ouvert à la même page 😅\n\nTon cerveau a besoin de calme pour apprendre. Chaque interruption, c'est comme recommencer à zéro.\n\nTon téléphone peut attendre. Ton avenir, lui, se construit maintenant.\n\nC'est quoi ta technique pour te concentrer ? Partage-la aux autres 👇",
+  "action": "Révise 45 minutes avec ton téléphone dans une autre pièce, puis offre-toi 10 minutes de pause.",
+  "voix": "Tu ouvres ton cahier. Une notification. Juste deux secondes… et quarante minutes plus tard, tu es encore sur ton téléphone. Ça te parle ? Une heure de révision sans téléphone vaut plus que trois heures avec des notifications. Ton téléphone peut attendre. Ton avenir, lui, se construit maintenant.",
+  "theme": "jeunes"
+ },
+ "legendes": {
+  "facebook": "Tu ouvres ton cahier. Une notification. Tu réponds « juste deux secondes ». Quarante minutes plus tard, tu es sur TikTok et ton cahier est toujours ouvert à la même page 😅\n\nTon cerveau a besoin de calme pour apprendre. Chaque interruption, c'est comme recommencer à zéro.\n\nTon téléphone peut attendre. Ton avenir, lui, se construit maintenant.\n\nC'est quoi ta technique pour te concentrer ? Partage-la aux autres 👇\n\n👉 Défi du jour : Révise 45 minutes avec ton téléphone dans une autre pièce, puis offre-toi 10 minutes de pause.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "instagram": "Tu ouvres ton cahier. Une notification. Tu réponds « juste deux secondes ». Quarante minutes plus tard, tu es sur TikTok et ton cahier est toujours ouvert à la même page 😅\n\nTon cerveau a besoin de calme pour apprendre. Chaque interruption, c'est comme recommencer à zéro.\n\nTon téléphone peut attendre. Ton avenir, lui, se construit maintenant.\n\nC'est quoi ta technique pour te concentrer ? Partage-la aux autres 👇\n\n👉 Défi du jour : Révise 45 minutes avec ton téléphone dans une autre pièce, puis offre-toi 10 minutes de pause.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "telegram": "Tu ouvres ton cahier. Une notification. Tu réponds « juste deux secondes ». Quarante minutes plus tard, tu es sur TikTok et ton cahier est toujours ouvert à la même page 😅\n\nTon cerveau a besoin de calme pour apprendre. Chaque interruption, c'est comme recommencer à zéro.\n\nTon téléphone peut attendre. Ton avenir, lui, se construit maintenant.\n\nC'est quoi ta technique pour te concentrer ? Partage-la aux autres 👇\n\n👉 Défi du jour : Révise 45 minutes avec ton téléphone dans une autre pièce, puis offre-toi 10 minutes de pause.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "tiktok": "Tu ouvres ton cahier.\n\n👉 Défi du jour : Révise 45 minutes avec ton téléphone dans une autre pièce, puis offre-toi 10 minutes de pause.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "youtube": "Tu ouvres ton cahier.\n\n👉 Défi du jour : Révise 45 minutes avec ton téléphone dans une autre pièce, puis offre-toi 10 minutes de pause.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "threads": "« Une heure de révision sans téléphone vaut plus que trois heures avec des notifications. »\n\nTu ouvres ton cahier. Une notification. Tu réponds « juste deux secondes ». Quarante minutes plus tard, tu es sur TikTok et ton cahier est toujours ouvert à la même page 😅\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Une heure de révision sans téléphone vaut plus que trois heures avec des notifications.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée. Tu ouvres ton cahier. Une notification. Juste deux secondes… et quarante minutes plus tard, tu es encore sur ton téléphone. Ça te parle ? Une heure de révision sans téléphone vaut plus que trois heures avec des notifications. Ton téléphone peut attendre. Ton avenir, lui, se construit maintenant. Ton défi du jour : Révise 45 minutes avec ton téléphone dans une autre pièce, puis offre-toi 10 minutes de pause. Prends soin de toi, et surtout, ne lâche rien. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 163094
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 182535
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 40.9,
+   "octets": 491564
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 24.1,
+   "octets": 2608924
+  }
+ },
+ "fabrique": "2026-12-01T11:03:37.550Z"
+}

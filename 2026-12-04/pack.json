@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-04",
+ "id": "2026-12-04",
+ "version": "48c9fcce8db9",
+ "theme": "sagesse",
+ "titre": "Aller loin ensemble",
+ "etiquette": "vendredi · Sagesse & proverbes",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Iapetus",
+  "libelle": "Vivienne & Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-04",
+  "titre": "Aller loin ensemble",
+  "phrase": "Si tu veux aller vite, marche seul. Si tu veux aller loin, marchons ensemble.",
+  "or": "aller loin",
+  "source": "Proverbe africain",
+  "legende": "Ce proverbe, nos anciens le répètent depuis des générations, et il n'a pas pris une ride.\n\nSeul, tu décides vite, tu avances vite… mais au premier obstacle, personne pour te relever. Ensemble, c'est plus lent : il faut écouter, attendre, partager. Mais on arrive plus loin.\n\nDans tes études, ton business, ta famille : qui marche avec toi ?\n\nIdentifie en commentaire la personne avec qui tu veux aller loin 👇",
+  "action": "Envoie un message d'encouragement à quelqu'un qui marche à tes côtés en ce moment.",
+  "voix": "Nos anciens disaient : si tu veux aller vite, marche seul. Si tu veux aller loin, marchons ensemble. Seul, tu avances vite… jusqu'au premier obstacle. Ensemble, c'est plus lent. Il faut écouter, attendre, partager. Mais on arrive plus loin. Alors aujourd'hui, demande-toi : qui marche avec moi ?",
+  "theme": "sagesse"
+ },
+ "legendes": {
+  "facebook": "Ce proverbe, nos anciens le répètent depuis des générations, et il n'a pas pris une ride.\n\nSeul, tu décides vite, tu avances vite… mais au premier obstacle, personne pour te relever. Ensemble, c'est plus lent : il faut écouter, attendre, partager. Mais on arrive plus loin.\n\nDans tes études, ton business, ta famille : qui marche avec toi ?\n\nIdentifie en commentaire la personne avec qui tu veux aller loin 👇\n\n👉 Défi du jour : Envoie un message d'encouragement à quelqu'un qui marche à tes côtés en ce moment.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "instagram": "Ce proverbe, nos anciens le répètent depuis des générations, et il n'a pas pris une ride.\n\nSeul, tu décides vite, tu avances vite… mais au premier obstacle, personne pour te relever. Ensemble, c'est plus lent : il faut écouter, attendre, partager. Mais on arrive plus loin.\n\nDans tes études, ton business, ta famille : qui marche avec toi ?\n\nIdentifie en commentaire la personne avec qui tu veux aller loin 👇\n\n👉 Défi du jour : Envoie un message d'encouragement à quelqu'un qui marche à tes côtés en ce moment.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "telegram": "Ce proverbe, nos anciens le répètent depuis des générations, et il n'a pas pris une ride.\n\nSeul, tu décides vite, tu avances vite… mais au premier obstacle, personne pour te relever. Ensemble, c'est plus lent : il faut écouter, attendre, partager. Mais on arrive plus loin.\n\nDans tes études, ton business, ta famille : qui marche avec toi ?\n\nIdentifie en commentaire la personne avec qui tu veux aller loin 👇\n\n👉 Défi du jour : Envoie un message d'encouragement à quelqu'un qui marche à tes côtés en ce moment.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "tiktok": "Nos anciens disaient : si tu veux aller vite, marche seul.\n\n👉 Défi du jour : Envoie un message d'encouragement à quelqu'un qui marche à tes côtés en ce moment.\n\n#BoussoleDOr #Motivation #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "youtube": "Nos anciens disaient : si tu veux aller vite, marche seul.\n\n👉 Défi du jour : Envoie un message d'encouragement à quelqu'un qui marche à tes côtés en ce moment.\n\n#BoussoleDOr #Motivation #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "threads": "« Si tu veux aller vite, marche seul. Si tu veux aller loin, marchons ensemble. » (Proverbe africain)\n\nCe proverbe, nos anciens le répètent depuis des générations, et il n'a pas pris une ride.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Si tu veux aller vite, marche seul. Si tu veux aller loin, marchons ensemble. (Proverbe africain)\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée. Nos anciens disaient : si tu veux aller vite, marche seul. Si tu veux aller loin, marchons ensemble. Seul, tu avances vite… jusqu'au premier obstacle. Ensemble, c'est plus lent. Il faut écouter, attendre, partager. Mais on arrive plus loin. Alors aujourd'hui, demande-toi : qui marche avec moi ? Ton défi du jour : Envoie un message d'encouragement à quelqu'un qui marche à tes côtés en ce moment. Ça va aller. Avance, doucement mais sûrement. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 156146
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 173688
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.8,
+   "octets": 478084
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 26.5,
+   "octets": 2968842
+  }
+ },
+ "fabrique": "2026-12-01T09:01:30.914Z"
+}

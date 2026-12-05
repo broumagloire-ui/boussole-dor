@@ -1,0 +1,60 @@
+{
+ "date": null,
+ "id": "fete-des-meres",
+ "version": "4ff6e78b5442",
+ "theme": "special",
+ "titre": "Bonne fête maman",
+ "etiquette": "Fête des mères",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Iapetus",
+  "libelle": "Vivienne & Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "fete-des-meres",
+  "theme": "special",
+  "etiquette": "Fête des mères",
+  "titre": "Bonne fête maman",
+  "phrase": "Elle a sacrifié son sommeil, ses rêves et parfois son repas pour toi. Aujourd'hui, dis-lui merci.",
+  "or": "dis-lui merci",
+  "legende": "Bonne fête à toutes les mamans ! 💐❤️\n\nÀ celles qui se lèvent avant tout le monde, qui portent la maison sur leurs épaules, qui vendent au marché sous le soleil pour payer l'école, qui prient pour leurs enfants chaque soir.\n\nAux mamans de cœur aussi : tantes, grand-mères, grandes sœurs, femmes qui élèvent des enfants qui ne sont pas les leurs.\n\nÉcris un mot pour ta maman en commentaire 👇",
+  "action": "Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.",
+  "voix": "Bonne fête à toutes les mamans ! À celles qui se lèvent avant tout le monde. À celles qui portent la maison sur leurs épaules. Elle a sacrifié son sommeil, ses rêves, et parfois son repas pour toi. Aujourd'hui, dis-lui merci. Et à toutes les mamans de cœur : merci aussi.",
+  "tags": [
+   "#FeteDesMeres"
+  ]
+ },
+ "legendes": {
+  "facebook": "Bonne fête à toutes les mamans ! 💐❤️\n\nÀ celles qui se lèvent avant tout le monde, qui portent la maison sur leurs épaules, qui vendent au marché sous le soleil pour payer l'école, qui prient pour leurs enfants chaque soir.\n\nAux mamans de cœur aussi : tantes, grand-mères, grandes sœurs, femmes qui élèvent des enfants qui ne sont pas les leurs.\n\nÉcris un mot pour ta maman en commentaire 👇\n\n👉 Défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #FeteDesMeres #CoteDIvoire #225",
+  "instagram": "Bonne fête à toutes les mamans ! 💐❤️\n\nÀ celles qui se lèvent avant tout le monde, qui portent la maison sur leurs épaules, qui vendent au marché sous le soleil pour payer l'école, qui prient pour leurs enfants chaque soir.\n\nAux mamans de cœur aussi : tantes, grand-mères, grandes sœurs, femmes qui élèvent des enfants qui ne sont pas les leurs.\n\nÉcris un mot pour ta maman en commentaire 👇\n\n👉 Défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #FeteDesMeres #CoteDIvoire #225",
+  "telegram": "Bonne fête à toutes les mamans ! 💐❤️\n\nÀ celles qui se lèvent avant tout le monde, qui portent la maison sur leurs épaules, qui vendent au marché sous le soleil pour payer l'école, qui prient pour leurs enfants chaque soir.\n\nAux mamans de cœur aussi : tantes, grand-mères, grandes sœurs, femmes qui élèvent des enfants qui ne sont pas les leurs.\n\nÉcris un mot pour ta maman en commentaire 👇\n\n👉 Défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #FeteDesMeres #CoteDIvoire #225",
+  "tiktok": "Bonne fête à toutes les mamans !\n\n👉 Défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.\n\n#BoussoleDOr #Motivation #FeteDesMeres #CoteDIvoire #225",
+  "youtube": "Bonne fête à toutes les mamans !\n\n👉 Défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.\n\n#BoussoleDOr #Motivation #FeteDesMeres #CoteDIvoire #225",
+  "threads": "« Elle a sacrifié son sommeil, ses rêves et parfois son repas pour toi. Aujourd'hui, dis-lui merci. »\n\nBonne fête à toutes les mamans ! 💐❤️\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Elle a sacrifié son sommeil, ses rêves et parfois son repas pour toi. Aujourd'hui, dis-lui merci.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci. Bonne fête à toutes les mamans ! À celles qui se lèvent avant tout le monde. À celles qui portent la maison sur leurs épaules. Elle a sacrifié son sommeil, ses rêves, et parfois son repas pour toi. Aujourd'hui, dis-lui merci. Et à toutes les mamans de cœur : merci aussi. Ton défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 166350
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 186408
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 38.6,
+   "octets": 464292
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 23.4,
+   "octets": 2448513
+  }
+ },
+ "fabrique": "2026-12-02T11:03:49.574Z"
+}
