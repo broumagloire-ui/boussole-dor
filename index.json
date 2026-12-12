@@ -1,0 +1,238 @@
+{
+ "maj": "2026-12-12",
+ "fabrique": "2026-12-12T09:55:00.903Z",
+ "jours": {
+  "2026-12-09": {
+   "version": "0f54db83af91",
+   "titre": "Paie-toi d'abord",
+   "octets": 3729918
+  },
+  "2026-12-10": {
+   "version": "fe814d7669cb",
+   "titre": "Écouter vraiment",
+   "octets": 3981992
+  },
+  "2026-12-11": {
+   "version": "a9d257c1a0d9",
+   "titre": "La forêt qui pousse",
+   "octets": 3298726
+  },
+  "2026-12-12": {
+   "version": "2c731b056d81",
+   "titre": "Bois, bouge, respire",
+   "octets": 3731526
+  },
+  "2026-12-13": {
+   "version": "5224df4be6f3",
+   "titre": "Je puis tout",
+   "octets": 3738016
+  },
+  "2026-12-14": {
+   "version": "e0c79c3efb47",
+   "titre": "Même avec la peur",
+   "octets": 3642857
+  },
+  "2026-12-15": {
+   "version": "a8366d47d43d",
+   "titre": "Une note n'est pas ta valeur",
+   "octets": 3628132
+  },
+  "2026-12-16": {
+   "version": "38c88373539a",
+   "titre": "La parole donnée",
+   "octets": 3507304
+  },
+  "2026-12-17": {
+   "version": "e372ae500f99",
+   "titre": "Du temps, pas seulement des cadeaux",
+   "octets": 3272846
+  },
+  "2026-12-18": {
+   "version": "971f15813cb9",
+   "titre": "L'histoire du bambou",
+   "octets": 3941940
+  },
+  "2026-12-19": {
+   "version": "35a7071d8821",
+   "titre": "Dire non avec le sourire",
+   "octets": 3356860
+  },
+  "2026-12-20": {
+   "version": "cfcd2c857634",
+   "titre": "Mon berger",
+   "octets": 3452148
+  },
+  "2026-12-21": {
+   "version": "3bdd7a2f0186",
+   "titre": "Dix jours, c'est beaucoup",
+   "octets": 3742147
+  },
+  "2026-12-22": {
+   "version": "8f768dd21507",
+   "titre": "Des vacances intelligentes",
+   "octets": 3604441
+  },
+  "2026-12-23": {
+   "version": "85f90d547020",
+   "titre": "Les fêtes sans les dettes",
+   "octets": 3831349
+  },
+  "2026-12-24": {
+   "version": "e5cce936da94",
+   "titre": "Une place à table",
+   "octets": 4013310
+  },
+  "2026-12-25": {
+   "version": "4620e7bb2c77",
+   "titre": "Joyeux Noël",
+   "octets": 3848533
+  },
+  "2026-12-26": {
+   "version": "df91908943d6",
+   "titre": "Lendemain de fête",
+   "octets": 3940317
+  },
+  "2026-12-27": {
+   "version": "49274da0b1e8",
+   "titre": "Chaque matin",
+   "octets": 3802297
+  },
+  "2026-12-28": {
+   "version": "ea784ac72850",
+   "titre": "Écris ton cap",
+   "octets": 3842109
+  },
+  "2026-12-29": {
+   "version": "65c2e5d399dc",
+   "titre": "Choisis ton entourage",
+   "octets": 3593806
+  },
+  "2026-12-30": {
+   "version": "df921b15d851",
+   "titre": "Investis dans ta tête",
+   "octets": 3441675
+  },
+  "2026-12-31": {
+   "version": "de3efeaea4c0",
+   "titre": "Tu es encore debout",
+   "octets": 3815370
+  },
+  "2027-01-01": {
+   "version": "7327c0d1d18e",
+   "titre": "Une page blanche",
+   "octets": 3911166
+  },
+  "2027-01-02": {
+   "version": "0ce1692dc407",
+   "titre": "Petit mais chaque jour",
+   "octets": 3972656
+  },
+  "2027-01-03": {
+   "version": "9c6a3344d3ce",
+   "titre": "Une chose nouvelle",
+   "octets": 4128066
+  },
+  "2027-01-04": {
+   "version": "9f081d2bb75b",
+   "titre": "Un horaire, pas un vœu",
+   "octets": 3431086
+  },
+  "2027-01-05": {
+   "version": "9ec13aa61384",
+   "titre": "Le deuxième trimestre",
+   "octets": 3357236
+  },
+  "2027-01-06": {
+   "version": "e1e3e9e43b89",
+   "titre": "Compte ton argent",
+   "octets": 3385041
+  },
+  "2027-01-07": {
+   "version": "476473a760a4",
+   "titre": "Un rêve à deux",
+   "octets": 3890090
+  },
+  "2027-01-08": {
+   "version": "e0a3665bda94",
+   "titre": "Un seul doigt",
+   "octets": 3306846
+  },
+  "2027-01-09": {
+   "version": "9381b76aa9c4",
+   "titre": "Ta santé n'attend pas",
+   "octets": 3378817
+  },
+  "2027-01-10": {
+   "version": "fca997acd76b",
+   "titre": "Confie-toi",
+   "octets": 3384701
+  },
+  "2027-01-11": {
+   "version": "89ea095815a3",
+   "titre": "La première heure",
+   "octets": 3934887
+  }
+ },
+ "bonus": {
+  "aid-el-fitr": {
+   "version": "7fe2a78588d9",
+   "titre": "Aïd Moubarak",
+   "octets": 3702414
+  },
+  "anniversaire": {
+   "version": "a734d9955f9f",
+   "titre": "Joyeux anniversaire",
+   "octets": 3351427
+  },
+  "fete-des-meres": {
+   "version": "4ff6e78b5442",
+   "titre": "Bonne fête maman",
+   "octets": 3265563
+  },
+  "fete-des-peres": {
+   "version": "e9dd0870924b",
+   "titre": "Bonne fête papa",
+   "octets": 3220384
+  },
+  "independance": {
+   "version": "f4304a242561",
+   "titre": "Bonne fête Côte d'Ivoire",
+   "octets": 3784211
+  },
+  "paix": {
+   "version": "5b7dc4c0d860",
+   "titre": "La paix commence chez toi",
+   "octets": 3383096
+  },
+  "paques": {
+   "version": "0e96cd84ef73",
+   "titre": "Joyeuses Pâques",
+   "octets": 3542663
+  },
+  "ramadan": {
+   "version": "e1d2782c947d",
+   "titre": "Bon Ramadan",
+   "octets": 3512088
+  },
+  "resultats": {
+   "version": "a22f03b09f2a",
+   "titre": "Félicitations",
+   "octets": 3387537
+  },
+  "soutien": {
+   "version": "6b8d3dcbb3a6",
+   "titre": "Tu n'es pas seul",
+   "octets": 3350121
+  },
+  "tabaski": {
+   "version": "f5077ce286de",
+   "titre": "Bonne fête de Tabaski",
+   "octets": 3533063
+  },
+  "veille-examen": {
+   "version": "0c8a0162cc8c",
+   "titre": "Courage aux candidats",
+   "octets": 3690380
+  }
+ }
+}

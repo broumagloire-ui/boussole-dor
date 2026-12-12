@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-06",
+ "id": "2027-01-06",
+ "version": "e1e3e9e43b89",
+ "theme": "business",
+ "titre": "Compte ton argent",
+ "etiquette": "mercredi · Business & argent",
+ "voix": {
+  "mode": "solo",
+  "principale": "Algenib",
+  "seconde": null,
+  "libelle": "Algenib"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-06",
+  "titre": "Compte ton argent",
+  "phrase": "Ce que tu ne comptes pas, tu ne peux pas le faire grandir. Note chaque franc qui entre et qui sort.",
+  "or": "Note chaque franc",
+  "legende": "Beaucoup de petits commerces ferment non pas parce qu'ils ne vendent pas, mais parce que personne ne sait où passe l'argent 💸\n\nLe vendeur prend dans la caisse pour le transport, pour le repas, pour dépanner un cousin… et à la fin du mois, il ne sait pas s'il a gagné ou perdu.\n\nUn simple cahier suffit : à gauche ce qui entre, à droite ce qui sort. Chaque jour. C'est la base de tout business qui dure.\n\nSais-tu exactement combien tu as dépensé la semaine dernière ? 👇",
+  "action": "Commence aujourd'hui un cahier de comptes : note tout ce qui entre et tout ce qui sort, même 100 francs.",
+  "voix": "Beaucoup de petits commerces ne ferment pas parce qu'ils ne vendent pas. Ils ferment parce que personne ne sait où passe l'argent. Ce que tu ne comptes pas, tu ne peux pas le faire grandir. Un simple cahier suffit. À gauche, ce qui entre. À droite, ce qui sort. Chaque jour. C'est la base.",
+  "theme": "business"
+ },
+ "legendes": {
+  "facebook": "Beaucoup de petits commerces ferment non pas parce qu'ils ne vendent pas, mais parce que personne ne sait où passe l'argent 💸\n\nLe vendeur prend dans la caisse pour le transport, pour le repas, pour dépanner un cousin… et à la fin du mois, il ne sait pas s'il a gagné ou perdu.\n\nUn simple cahier suffit : à gauche ce qui entre, à droite ce qui sort. Chaque jour. C'est la base de tout business qui dure.\n\nSais-tu exactement combien tu as dépensé la semaine dernière ? 👇\n\n👉 Défi du jour : Commence aujourd'hui un cahier de comptes : note tout ce qui entre et tout ce qui sort, même 100 francs.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "instagram": "Beaucoup de petits commerces ferment non pas parce qu'ils ne vendent pas, mais parce que personne ne sait où passe l'argent 💸\n\nLe vendeur prend dans la caisse pour le transport, pour le repas, pour dépanner un cousin… et à la fin du mois, il ne sait pas s'il a gagné ou perdu.\n\nUn simple cahier suffit : à gauche ce qui entre, à droite ce qui sort. Chaque jour. C'est la base de tout business qui dure.\n\nSais-tu exactement combien tu as dépensé la semaine dernière ? 👇\n\n👉 Défi du jour : Commence aujourd'hui un cahier de comptes : note tout ce qui entre et tout ce qui sort, même 100 francs.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "telegram": "Beaucoup de petits commerces ferment non pas parce qu'ils ne vendent pas, mais parce que personne ne sait où passe l'argent 💸\n\nLe vendeur prend dans la caisse pour le transport, pour le repas, pour dépanner un cousin… et à la fin du mois, il ne sait pas s'il a gagné ou perdu.\n\nUn simple cahier suffit : à gauche ce qui entre, à droite ce qui sort. Chaque jour. C'est la base de tout business qui dure.\n\nSais-tu exactement combien tu as dépensé la semaine dernière ? 👇\n\n👉 Défi du jour : Commence aujourd'hui un cahier de comptes : note tout ce qui entre et tout ce qui sort, même 100 francs.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "tiktok": "Beaucoup de petits commerces ne ferment pas parce qu'ils ne vendent pas.\n\n👉 Défi du jour : Commence aujourd'hui un cahier de comptes : note tout ce qui entre et tout ce qui sort, même 100 francs.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "youtube": "Beaucoup de petits commerces ne ferment pas parce qu'ils ne vendent pas.\n\n👉 Défi du jour : Commence aujourd'hui un cahier de comptes : note tout ce qui entre et tout ce qui sort, même 100 francs.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "threads": "« Ce que tu ne comptes pas, tu ne peux pas le faire grandir. Note chaque franc qui entre et qui sort. »\n\nBeaucoup de petits commerces ferment non pas parce qu'ils ne vendent pas, mais parce que personne ne sait où passe l'argent 💸\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Ce que tu ne comptes pas, tu ne peux pas le faire grandir. Note chaque franc qui entre et qui sort.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! C'est l'heure de ta dose de courage, avec Boussole d'Or. Beaucoup de petits commerces ne ferment pas parce qu'ils ne vendent pas. Ils ferment parce que personne ne sait où passe l'argent. Ce que tu ne comptes pas, tu ne peux pas le faire grandir. Un simple cahier suffit. À gauche, ce qui entre. À droite, ce qui sort. Chaque jour. C'est la base. Ton défi du jour : Commence aujourd'hui un cahier de comptes : note tout ce qui entre et tout ce qui sort, même 100 francs. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 171500
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 191012
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 42.7,
+   "octets": 512879
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 23,
+   "octets": 2509650
+  }
+ },
+ "fabrique": "2026-12-07T09:59:09.694Z"
+}

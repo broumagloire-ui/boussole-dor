@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-14",
+ "id": "2026-12-14",
+ "version": "e0c79c3efb47",
+ "theme": "demarrer",
+ "titre": "Même avec la peur",
+ "etiquette": "lundi · Démarre fort",
+ "voix": {
+  "mode": "duo",
+  "principale": "Algieba",
+  "seconde": "Despina",
+  "libelle": "Algieba & Despina"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-14",
+  "titre": "Même avec la peur",
+  "phrase": "Le courage, ce n'est pas l'absence de peur. C'est avancer avec la peur dans le ventre.",
+  "or": "avancer avec la peur",
+  "legende": "Tu attends de ne plus avoir peur pour te lancer ? Tu risques d'attendre toute ta vie.\n\nPeur de rater, peur du regard des autres, peur de perdre ton argent, peur qu'on se moque… Tout le monde a peur. Ceux qui avancent ont juste décidé que leur rêve était plus grand que leur peur.\n\nCette semaine, fais une chose qui te fait un peu peur. Juste une.\n\nC'est quoi, la chose que tu n'oses pas encore faire ? 👇",
+  "action": "Fais aujourd'hui un petit pas vers ce qui te fait peur : un appel, un message, une inscription.",
+  "voix": "Tu attends de ne plus avoir peur pour te lancer ? Tu risques d'attendre longtemps. Le courage, ce n'est pas l'absence de peur. C'est avancer avec la peur dans le ventre. Tout le monde a peur. Ceux qui réussissent ont juste décidé que leur rêve était plus grand que leur peur. Cette semaine, ose un petit pas.",
+  "theme": "demarrer"
+ },
+ "legendes": {
+  "facebook": "Tu attends de ne plus avoir peur pour te lancer ? Tu risques d'attendre toute ta vie.\n\nPeur de rater, peur du regard des autres, peur de perdre ton argent, peur qu'on se moque… Tout le monde a peur. Ceux qui avancent ont juste décidé que leur rêve était plus grand que leur peur.\n\nCette semaine, fais une chose qui te fait un peu peur. Juste une.\n\nC'est quoi, la chose que tu n'oses pas encore faire ? 👇\n\n👉 Défi du jour : Fais aujourd'hui un petit pas vers ce qui te fait peur : un appel, un message, une inscription.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "instagram": "Tu attends de ne plus avoir peur pour te lancer ? Tu risques d'attendre toute ta vie.\n\nPeur de rater, peur du regard des autres, peur de perdre ton argent, peur qu'on se moque… Tout le monde a peur. Ceux qui avancent ont juste décidé que leur rêve était plus grand que leur peur.\n\nCette semaine, fais une chose qui te fait un peu peur. Juste une.\n\nC'est quoi, la chose que tu n'oses pas encore faire ? 👇\n\n👉 Défi du jour : Fais aujourd'hui un petit pas vers ce qui te fait peur : un appel, un message, une inscription.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "telegram": "Tu attends de ne plus avoir peur pour te lancer ? Tu risques d'attendre toute ta vie.\n\nPeur de rater, peur du regard des autres, peur de perdre ton argent, peur qu'on se moque… Tout le monde a peur. Ceux qui avancent ont juste décidé que leur rêve était plus grand que leur peur.\n\nCette semaine, fais une chose qui te fait un peu peur. Juste une.\n\nC'est quoi, la chose que tu n'oses pas encore faire ? 👇\n\n👉 Défi du jour : Fais aujourd'hui un petit pas vers ce qui te fait peur : un appel, un message, une inscription.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "tiktok": "Tu attends de ne plus avoir peur pour te lancer ?\n\n👉 Défi du jour : Fais aujourd'hui un petit pas vers ce qui te fait peur : un appel, un message, une inscription.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "youtube": "Tu attends de ne plus avoir peur pour te lancer ?\n\n👉 Défi du jour : Fais aujourd'hui un petit pas vers ce qui te fait peur : un appel, un message, une inscription.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "threads": "« Le courage, ce n'est pas l'absence de peur. C'est avancer avec la peur dans le ventre. »\n\nTu attends de ne plus avoir peur pour te lancer ? Tu risques d'attendre toute ta vie.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Le courage, ce n'est pas l'absence de peur. C'est avancer avec la peur dans le ventre.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Tu attends de ne plus avoir peur pour te lancer ? Tu risques d'attendre longtemps. Le courage, ce n'est pas l'absence de peur. C'est avancer avec la peur dans le ventre. Tout le monde a peur. Ceux qui réussissent ont juste décidé que leur rêve était plus grand que leur peur. Cette semaine, ose un petit pas. Ton défi du jour : Fais aujourd'hui un petit pas vers ce qui te fait peur : un appel, un message, une inscription. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 159294
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 178976
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 40.3,
+   "octets": 484981
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.2,
+   "octets": 2819606
+  }
+ },
+ "fabrique": "2026-12-04T09:52:01.977Z"
+}

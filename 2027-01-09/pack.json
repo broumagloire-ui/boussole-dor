@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-09",
+ "id": "2027-01-09",
+ "version": "9381b76aa9c4",
+ "theme": "bienetre",
+ "titre": "Ta santé n'attend pas",
+ "etiquette": "samedi · Bien-être",
+ "voix": {
+  "mode": "solo",
+  "principale": "Iapetus",
+  "seconde": null,
+  "libelle": "Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-09",
+  "titre": "Ta santé n'attend pas",
+  "phrase": "On fait la vidange de la moto tous les trois mois. Et ton corps, tu l'as fait contrôler quand ?",
+  "or": "Et ton corps",
+  "legende": "On s'occupe bien de nos motos, de nos voitures, de nos téléphones… Mais notre propre corps, on attend qu'il tombe en panne 😔\n\nTension, diabète, vue, dents : beaucoup de maladies se soignent facilement quand on les découvre tôt. Une simple prise de tension à la pharmacie ou au centre de santé peut te sauver la vie.\n\nCommencer l'année en prenant soin de toi, c'est aussi un objectif.\n\nÀ quand remonte ton dernier contrôle ? 👇",
+  "action": "Fais prendre ta tension ce mois-ci (pharmacie ou centre de santé) et consulte si tu as un doute.",
+  "voix": "On fait la vidange de la moto tous les trois mois. Et ton corps, tu l'as fait contrôler quand ? Tension, diabète, vue, dents : beaucoup de problèmes se soignent facilement quand on les découvre tôt. Une simple prise de tension peut te sauver la vie. Prendre soin de toi, c'est aussi un objectif.",
+  "theme": "bienetre"
+ },
+ "legendes": {
+  "facebook": "On s'occupe bien de nos motos, de nos voitures, de nos téléphones… Mais notre propre corps, on attend qu'il tombe en panne 😔\n\nTension, diabète, vue, dents : beaucoup de maladies se soignent facilement quand on les découvre tôt. Une simple prise de tension à la pharmacie ou au centre de santé peut te sauver la vie.\n\nCommencer l'année en prenant soin de toi, c'est aussi un objectif.\n\nÀ quand remonte ton dernier contrôle ? 👇\n\n👉 Défi du jour : Fais prendre ta tension ce mois-ci (pharmacie ou centre de santé) et consulte si tu as un doute.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "instagram": "On s'occupe bien de nos motos, de nos voitures, de nos téléphones… Mais notre propre corps, on attend qu'il tombe en panne 😔\n\nTension, diabète, vue, dents : beaucoup de maladies se soignent facilement quand on les découvre tôt. Une simple prise de tension à la pharmacie ou au centre de santé peut te sauver la vie.\n\nCommencer l'année en prenant soin de toi, c'est aussi un objectif.\n\nÀ quand remonte ton dernier contrôle ? 👇\n\n👉 Défi du jour : Fais prendre ta tension ce mois-ci (pharmacie ou centre de santé) et consulte si tu as un doute.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "telegram": "On s'occupe bien de nos motos, de nos voitures, de nos téléphones… Mais notre propre corps, on attend qu'il tombe en panne 😔\n\nTension, diabète, vue, dents : beaucoup de maladies se soignent facilement quand on les découvre tôt. Une simple prise de tension à la pharmacie ou au centre de santé peut te sauver la vie.\n\nCommencer l'année en prenant soin de toi, c'est aussi un objectif.\n\nÀ quand remonte ton dernier contrôle ? 👇\n\n👉 Défi du jour : Fais prendre ta tension ce mois-ci (pharmacie ou centre de santé) et consulte si tu as un doute.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "tiktok": "On fait la vidange de la moto tous les trois mois.\n\n👉 Défi du jour : Fais prendre ta tension ce mois-ci (pharmacie ou centre de santé) et consulte si tu as un doute.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "youtube": "On fait la vidange de la moto tous les trois mois.\n\n👉 Défi du jour : Fais prendre ta tension ce mois-ci (pharmacie ou centre de santé) et consulte si tu as un doute.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "threads": "« On fait la vidange de la moto tous les trois mois. Et ton corps, tu l'as fait contrôler quand ? »\n\nOn s'occupe bien de nos motos, de nos voitures, de nos téléphones… Mais notre propre corps, on attend qu'il tombe en panne 😔\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "On fait la vidange de la moto tous les trois mois. Et ton corps, tu l'as fait contrôler quand ?\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée. On fait la vidange de la moto tous les trois mois. Et ton corps, tu l'as fait contrôler quand ? Tension, diabète, vue, dents : beaucoup de problèmes se soignent facilement quand on les découvre tôt. Une simple prise de tension peut te sauver la vie. Prendre soin de toi, c'est aussi un objectif. Ton défi du jour : Fais prendre ta tension ce mois-ci (pharmacie ou centre de santé) et consulte si tu as un doute. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 161230
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 180081
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.5,
+   "octets": 474950
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 23.6,
+   "octets": 2562556
+  }
+ },
+ "fabrique": "2026-12-10T10:26:41.804Z"
+}

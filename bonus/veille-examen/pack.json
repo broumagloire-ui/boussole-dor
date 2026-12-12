@@ -1,0 +1,62 @@
+{
+ "date": null,
+ "id": "veille-examen",
+ "version": "0c8a0162cc8c",
+ "theme": "special",
+ "titre": "Courage aux candidats",
+ "etiquette": "Courage pour l'examen",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Algieba",
+  "libelle": "Vivienne & Algieba"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "veille-examen",
+  "theme": "special",
+  "etiquette": "Courage pour l'examen",
+  "titre": "Courage aux candidats",
+  "phrase": "Tu as travaillé, tu as préparé, tu es prêt. Respire, fais confiance à ce que tu sais, et donne le meilleur de toi.",
+  "or": "donne le meilleur de toi",
+  "legende": "Courage à tous les candidats ! 📚✏️\n\nLa veille de l'examen, pas de révision jusqu'à 3 h du matin : ton cerveau a besoin de sommeil pour bien fonctionner.\n\n✔️ Prépare tes affaires ce soir (convocation, stylos, calculatrice)\n✔️ Mange bien et bois de l'eau\n✔️ Le jour J, lis bien chaque consigne, commence par ce que tu sais\n✔️ Et si tu bloques : respire, passe à la question suivante, reviens plus tard\n\nIdentifie un candidat pour l'encourager 👇",
+  "action": "Prépare ton sac ce soir, couche-toi tôt, et répète-toi : j'ai travaillé, je suis prêt.",
+  "voix": "Courage à tous les candidats ! Tu as travaillé, tu as préparé. Ce soir, pas de révision jusqu'au milieu de la nuit. Prépare tes affaires, mange bien, et dors. Demain, lis bien chaque consigne. Si tu bloques, respire, et passe à la suite. Fais confiance à ce que tu sais. Tu es prêt.",
+  "tags": [
+   "#Examens",
+   "#BAC",
+   "#BEPC"
+  ]
+ },
+ "legendes": {
+  "facebook": "Courage à tous les candidats ! 📚✏️\n\nLa veille de l'examen, pas de révision jusqu'à 3 h du matin : ton cerveau a besoin de sommeil pour bien fonctionner.\n\n✔️ Prépare tes affaires ce soir (convocation, stylos, calculatrice)\n✔️ Mange bien et bois de l'eau\n✔️ Le jour J, lis bien chaque consigne, commence par ce que tu sais\n✔️ Et si tu bloques : respire, passe à la question suivante, reviens plus tard\n\nIdentifie un candidat pour l'encourager 👇\n\n👉 Défi du jour : Prépare ton sac ce soir, couche-toi tôt, et répète-toi : j'ai travaillé, je suis prêt.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Examens #BAC #BEPC #CoteDIvoire #225",
+  "instagram": "Courage à tous les candidats ! 📚✏️\n\nLa veille de l'examen, pas de révision jusqu'à 3 h du matin : ton cerveau a besoin de sommeil pour bien fonctionner.\n\n✔️ Prépare tes affaires ce soir (convocation, stylos, calculatrice)\n✔️ Mange bien et bois de l'eau\n✔️ Le jour J, lis bien chaque consigne, commence par ce que tu sais\n✔️ Et si tu bloques : respire, passe à la question suivante, reviens plus tard\n\nIdentifie un candidat pour l'encourager 👇\n\n👉 Défi du jour : Prépare ton sac ce soir, couche-toi tôt, et répète-toi : j'ai travaillé, je suis prêt.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Examens #BAC #BEPC #CoteDIvoire #225",
+  "telegram": "Courage à tous les candidats ! 📚✏️\n\nLa veille de l'examen, pas de révision jusqu'à 3 h du matin : ton cerveau a besoin de sommeil pour bien fonctionner.\n\n✔️ Prépare tes affaires ce soir (convocation, stylos, calculatrice)\n✔️ Mange bien et bois de l'eau\n✔️ Le jour J, lis bien chaque consigne, commence par ce que tu sais\n✔️ Et si tu bloques : respire, passe à la question suivante, reviens plus tard\n\nIdentifie un candidat pour l'encourager 👇\n\n👉 Défi du jour : Prépare ton sac ce soir, couche-toi tôt, et répète-toi : j'ai travaillé, je suis prêt.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Examens #BAC #BEPC #CoteDIvoire #225",
+  "tiktok": "Courage à tous les candidats !\n\n👉 Défi du jour : Prépare ton sac ce soir, couche-toi tôt, et répète-toi : j'ai travaillé, je suis prêt.\n\n#BoussoleDOr #Motivation #Examens #BAC #BEPC #CoteDIvoire #225",
+  "youtube": "Courage à tous les candidats !\n\n👉 Défi du jour : Prépare ton sac ce soir, couche-toi tôt, et répète-toi : j'ai travaillé, je suis prêt.\n\n#BoussoleDOr #Motivation #Examens #BAC #BEPC #CoteDIvoire #225",
+  "threads": "« Tu as travaillé, tu as préparé, tu es prêt. Respire, fais confiance à ce que tu sais, et donne le meilleur de toi. »\n\nCourage à tous les candidats ! 📚✏️\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Tu as travaillé, tu as préparé, tu es prêt. Respire, fais confiance à ce que tu sais, et donne le meilleur de toi.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Ici Boussole d'Or, ton rendez-vous du jour. Courage à tous les candidats ! Tu as travaillé, tu as préparé. Ce soir, pas de révision jusqu'au milieu de la nuit. Prépare tes affaires, mange bien, et dors. Demain, lis bien chaque consigne. Si tu bloques, respire, et passe à la suite. Fais confiance à ce que tu sais. Tu es prêt. Ton défi du jour : Prépare ton sac ce soir, couche-toi tôt, et répète-toi : j'ai travaillé, je suis prêt. Prends soin de toi, et surtout, ne lâche rien. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 183004
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 203064
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 40.1,
+   "octets": 482159
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.6,
+   "octets": 2822153
+  }
+ },
+ "fabrique": "2026-12-02T11:04:20.258Z"
+}

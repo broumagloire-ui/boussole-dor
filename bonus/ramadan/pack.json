@@ -1,0 +1,61 @@
+{
+ "date": null,
+ "id": "ramadan",
+ "version": "e1d2782c947d",
+ "theme": "special",
+ "titre": "Bon Ramadan",
+ "etiquette": "Bon Ramadan",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Iapetus",
+  "libelle": "Vivienne & Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "ramadan",
+  "theme": "special",
+  "etiquette": "Bon Ramadan",
+  "titre": "Bon Ramadan",
+  "phrase": "À nos frères et sœurs musulmans : que ce mois de Ramadan vous apporte paix, patience et bénédictions.",
+  "or": "paix, patience et bénédictions",
+  "legende": "Ramadan Moubarak à tous nos frères et sœurs musulmans ! 🌙\n\nQue ce mois de jeûne, de prière et de partage soit rempli de paix pour vos familles, de force pour vos corps et de lumière pour vos cœurs.\n\nEn Côte d'Ivoire, nous vivons ensemble, chrétiens, musulmans et autres croyances. Ce respect mutuel est une richesse. On est ensemble !\n\nPartagez vos vœux en commentaire 👇",
+  "action": "Envoie un message de vœux sincère à un ami, un voisin ou un collègue musulman.",
+  "voix": "À nos frères et sœurs musulmans : Ramadan Moubarak ! Que ce mois de jeûne, de prière et de partage vous apporte la paix, la patience et beaucoup de bénédictions. Chez nous, on vit ensemble, dans le respect de chacun. C'est une richesse. Bon Ramadan à tous. On est ensemble !",
+  "tags": [
+   "#Ramadan",
+   "#RamadanMoubarak"
+  ]
+ },
+ "legendes": {
+  "facebook": "Ramadan Moubarak à tous nos frères et sœurs musulmans ! 🌙\n\nQue ce mois de jeûne, de prière et de partage soit rempli de paix pour vos familles, de force pour vos corps et de lumière pour vos cœurs.\n\nEn Côte d'Ivoire, nous vivons ensemble, chrétiens, musulmans et autres croyances. Ce respect mutuel est une richesse. On est ensemble !\n\nPartagez vos vœux en commentaire 👇\n\n👉 Défi du jour : Envoie un message de vœux sincère à un ami, un voisin ou un collègue musulman.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Ramadan #RamadanMoubarak #CoteDIvoire #225",
+  "instagram": "Ramadan Moubarak à tous nos frères et sœurs musulmans ! 🌙\n\nQue ce mois de jeûne, de prière et de partage soit rempli de paix pour vos familles, de force pour vos corps et de lumière pour vos cœurs.\n\nEn Côte d'Ivoire, nous vivons ensemble, chrétiens, musulmans et autres croyances. Ce respect mutuel est une richesse. On est ensemble !\n\nPartagez vos vœux en commentaire 👇\n\n👉 Défi du jour : Envoie un message de vœux sincère à un ami, un voisin ou un collègue musulman.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Ramadan #RamadanMoubarak #CoteDIvoire #225",
+  "telegram": "Ramadan Moubarak à tous nos frères et sœurs musulmans ! 🌙\n\nQue ce mois de jeûne, de prière et de partage soit rempli de paix pour vos familles, de force pour vos corps et de lumière pour vos cœurs.\n\nEn Côte d'Ivoire, nous vivons ensemble, chrétiens, musulmans et autres croyances. Ce respect mutuel est une richesse. On est ensemble !\n\nPartagez vos vœux en commentaire 👇\n\n👉 Défi du jour : Envoie un message de vœux sincère à un ami, un voisin ou un collègue musulman.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Ramadan #RamadanMoubarak #CoteDIvoire #225",
+  "tiktok": "À nos frères et sœurs musulmans : Ramadan Moubarak !\n\n👉 Défi du jour : Envoie un message de vœux sincère à un ami, un voisin ou un collègue musulman.\n\n#BoussoleDOr #Motivation #Ramadan #RamadanMoubarak #CoteDIvoire #225",
+  "youtube": "À nos frères et sœurs musulmans : Ramadan Moubarak !\n\n👉 Défi du jour : Envoie un message de vœux sincère à un ami, un voisin ou un collègue musulman.\n\n#BoussoleDOr #Motivation #Ramadan #RamadanMoubarak #CoteDIvoire #225",
+  "threads": "« À nos frères et sœurs musulmans : que ce mois de Ramadan vous apporte paix, patience et bénédictions. »\n\nRamadan Moubarak à tous nos frères et sœurs musulmans ! 🌙\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "À nos frères et sœurs musulmans : que ce mois de Ramadan vous apporte paix, patience et bénédictions.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Ici Boussole d'Or, ton rendez-vous du jour. À nos frères et sœurs musulmans : Ramadan Moubarak ! Que ce mois de jeûne, de prière et de partage vous apporte la paix, la patience et beaucoup de bénédictions. Chez nous, on vit ensemble, dans le respect de chacun. C'est une richesse. Bon Ramadan à tous. On est ensemble ! Ton défi du jour : Envoie un message de vœux sincère à un ami, un voisin ou un collègue musulman. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 173570
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 200444
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 37.7,
+   "octets": 453634
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 24.9,
+   "octets": 2684440
+  }
+ },
+ "fabrique": "2026-12-01T11:03:51.745Z"
+}
