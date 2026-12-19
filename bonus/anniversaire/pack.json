@@ -1,0 +1,60 @@
+{
+ "date": null,
+ "id": "anniversaire",
+ "version": "a734d9955f9f",
+ "theme": "special",
+ "titre": "Joyeux anniversaire",
+ "etiquette": "Joyeux anniversaire",
+ "voix": {
+  "mode": "duo",
+  "principale": "Iapetus",
+  "seconde": "Vivienne",
+  "libelle": "Iapetus & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "anniversaire",
+  "theme": "special",
+  "etiquette": "Joyeux anniversaire",
+  "titre": "Joyeux anniversaire",
+  "phrase": "Une année de plus, c'est une année de leçons, de courage et de grâce. Que la nouvelle soit encore plus belle !",
+  "or": "encore plus belle",
+  "legende": "Joyeux anniversaire ! 🎂🎉\n\nAujourd'hui, on célèbre une personne précieuse. Une année de plus de vie, de combats gagnés, de rires partagés et de leçons apprises.\n\nQue cette nouvelle année t'apporte la santé, la paix, la réussite dans tes projets et beaucoup d'amour autour de toi.\n\nAjoute tes vœux en commentaire 👇",
+  "action": "Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.",
+  "voix": "Joyeux anniversaire ! Une année de plus, c'est une année de leçons, de courage et de grâce. Que cette nouvelle année t'apporte la santé, la paix, la réussite et beaucoup d'amour. Et qu'elle soit encore plus belle que la précédente. Bonne fête, de la part de toute la famille Boussole d'Or !",
+  "tags": [
+   "#JoyeuxAnniversaire"
+  ]
+ },
+ "legendes": {
+  "facebook": "Joyeux anniversaire ! 🎂🎉\n\nAujourd'hui, on célèbre une personne précieuse. Une année de plus de vie, de combats gagnés, de rires partagés et de leçons apprises.\n\nQue cette nouvelle année t'apporte la santé, la paix, la réussite dans tes projets et beaucoup d'amour autour de toi.\n\nAjoute tes vœux en commentaire 👇\n\n👉 Défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #JoyeuxAnniversaire #CoteDIvoire #225",
+  "instagram": "Joyeux anniversaire ! 🎂🎉\n\nAujourd'hui, on célèbre une personne précieuse. Une année de plus de vie, de combats gagnés, de rires partagés et de leçons apprises.\n\nQue cette nouvelle année t'apporte la santé, la paix, la réussite dans tes projets et beaucoup d'amour autour de toi.\n\nAjoute tes vœux en commentaire 👇\n\n👉 Défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #JoyeuxAnniversaire #CoteDIvoire #225",
+  "telegram": "Joyeux anniversaire ! 🎂🎉\n\nAujourd'hui, on célèbre une personne précieuse. Une année de plus de vie, de combats gagnés, de rires partagés et de leçons apprises.\n\nQue cette nouvelle année t'apporte la santé, la paix, la réussite dans tes projets et beaucoup d'amour autour de toi.\n\nAjoute tes vœux en commentaire 👇\n\n👉 Défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #JoyeuxAnniversaire #CoteDIvoire #225",
+  "tiktok": "Joyeux anniversaire !\n\n👉 Défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.\n\n#BoussoleDOr #Motivation #JoyeuxAnniversaire #CoteDIvoire #225",
+  "youtube": "Joyeux anniversaire !\n\n👉 Défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.\n\n#BoussoleDOr #Motivation #JoyeuxAnniversaire #CoteDIvoire #225",
+  "threads": "« Une année de plus, c'est une année de leçons, de courage et de grâce. Que la nouvelle soit encore plus belle ! »\n\nJoyeux anniversaire ! 🎂🎉\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Une année de plus, c'est une année de leçons, de courage et de grâce. Que la nouvelle soit encore plus belle !\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Joyeux anniversaire ! Une année de plus, c'est une année de leçons, de courage et de grâce. Que cette nouvelle année t'apporte la santé, la paix, la réussite et beaucoup d'amour. Et qu'elle soit encore plus belle que la précédente. Bonne fête, de la part de toute la famille Boussole d'Or ! Ton défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 181358
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 201086
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39,
+   "octets": 468994
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 22.9,
+   "octets": 2499989
+  }
+ },
+ "fabrique": "2026-12-02T11:04:49.627Z"
+}

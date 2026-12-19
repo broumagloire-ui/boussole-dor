@@ -1,0 +1,61 @@
+{
+ "date": null,
+ "id": "paix",
+ "version": "5b7dc4c0d860",
+ "theme": "special",
+ "titre": "La paix commence chez toi",
+ "etiquette": "Journée nationale de la paix",
+ "voix": {
+  "mode": "duo",
+  "principale": "Algenib",
+  "seconde": "Vivienne",
+  "libelle": "Algenib & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "paix",
+  "theme": "special",
+  "etiquette": "Journée nationale de la paix",
+  "titre": "La paix commence chez toi",
+  "phrase": "La paix d'un pays commence dans les maisons, dans les quartiers, dans les cœurs. Elle commence par toi.",
+  "or": "Elle commence par toi",
+  "legende": "En cette Journée nationale de la paix, prenons un moment pour mesurer la valeur de ce trésor 🕊️\n\nLa paix ne se décrète pas seulement d'en haut. Elle se construit au quotidien : quand on refuse les paroles de haine, quand on respecte celui qui n'a pas la même ethnie, la même religion ou les mêmes idées que nous, quand on choisit le dialogue plutôt que la violence.\n\nQue Dieu garde notre pays dans la paix.\n\nQue représente la paix pour toi ? 👇",
+  "action": "Aujourd'hui, choisis le dialogue et la douceur dans une situation où tu aurais pu t'énerver.",
+  "voix": "En cette Journée nationale de la paix, souvenons-nous de la valeur de ce trésor. La paix d'un pays commence dans les maisons, dans les quartiers, dans les cœurs. Refuse les paroles de haine. Respecte celui qui ne pense pas comme toi. Choisis le dialogue. La paix commence par toi.",
+  "tags": [
+   "#Paix",
+   "#CIV"
+  ]
+ },
+ "legendes": {
+  "facebook": "En cette Journée nationale de la paix, prenons un moment pour mesurer la valeur de ce trésor 🕊️\n\nLa paix ne se décrète pas seulement d'en haut. Elle se construit au quotidien : quand on refuse les paroles de haine, quand on respecte celui qui n'a pas la même ethnie, la même religion ou les mêmes idées que nous, quand on choisit le dialogue plutôt que la violence.\n\nQue Dieu garde notre pays dans la paix.\n\nQue représente la paix pour toi ? 👇\n\n👉 Défi du jour : Aujourd'hui, choisis le dialogue et la douceur dans une situation où tu aurais pu t'énerver.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Paix #CIV #CoteDIvoire #225",
+  "instagram": "En cette Journée nationale de la paix, prenons un moment pour mesurer la valeur de ce trésor 🕊️\n\nLa paix ne se décrète pas seulement d'en haut. Elle se construit au quotidien : quand on refuse les paroles de haine, quand on respecte celui qui n'a pas la même ethnie, la même religion ou les mêmes idées que nous, quand on choisit le dialogue plutôt que la violence.\n\nQue Dieu garde notre pays dans la paix.\n\nQue représente la paix pour toi ? 👇\n\n👉 Défi du jour : Aujourd'hui, choisis le dialogue et la douceur dans une situation où tu aurais pu t'énerver.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Paix #CIV #CoteDIvoire #225",
+  "telegram": "En cette Journée nationale de la paix, prenons un moment pour mesurer la valeur de ce trésor 🕊️\n\nLa paix ne se décrète pas seulement d'en haut. Elle se construit au quotidien : quand on refuse les paroles de haine, quand on respecte celui qui n'a pas la même ethnie, la même religion ou les mêmes idées que nous, quand on choisit le dialogue plutôt que la violence.\n\nQue Dieu garde notre pays dans la paix.\n\nQue représente la paix pour toi ? 👇\n\n👉 Défi du jour : Aujourd'hui, choisis le dialogue et la douceur dans une situation où tu aurais pu t'énerver.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Paix #CIV #CoteDIvoire #225",
+  "tiktok": "En cette Journée nationale de la paix, souvenons-nous de la valeur de ce trésor.\n\n👉 Défi du jour : Aujourd'hui, choisis le dialogue et la douceur dans une situation où tu aurais pu t'énerver.\n\n#BoussoleDOr #Motivation #Paix #CIV #CoteDIvoire #225",
+  "youtube": "En cette Journée nationale de la paix, souvenons-nous de la valeur de ce trésor.\n\n👉 Défi du jour : Aujourd'hui, choisis le dialogue et la douceur dans une situation où tu aurais pu t'énerver.\n\n#BoussoleDOr #Motivation #Paix #CIV #CoteDIvoire #225",
+  "threads": "« La paix d'un pays commence dans les maisons, dans les quartiers, dans les cœurs. Elle commence par toi. »\n\nEn cette Journée nationale de la paix, prenons un moment pour mesurer la valeur de ce trésor 🕊️\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "La paix d'un pays commence dans les maisons, dans les quartiers, dans les cœurs. Elle commence par toi.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée. En cette Journée nationale de la paix, souvenons-nous de la valeur de ce trésor. La paix d'un pays commence dans les maisons, dans les quartiers, dans les cœurs. Refuse les paroles de haine. Respecte celui qui ne pense pas comme toi. Choisis le dialogue. La paix commence par toi. Ton défi du jour : Aujourd'hui, choisis le dialogue et la douceur dans une situation où tu aurais pu t'énerver. Ça va aller. Avance, doucement mais sûrement. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 182157
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 202502
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.6,
+   "octets": 475577
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 22.5,
+   "octets": 2522860
+  }
+ },
+ "fabrique": "2026-12-03T11:06:16.163Z"
+}

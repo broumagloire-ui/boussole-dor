@@ -1,0 +1,61 @@
+{
+ "date": null,
+ "id": "independance",
+ "version": "f4304a242561",
+ "theme": "special",
+ "titre": "Bonne fête Côte d'Ivoire",
+ "etiquette": "Fête de l'Indépendance",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Algenib",
+  "libelle": "Vivienne & Algenib"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "independance",
+  "theme": "special",
+  "etiquette": "Fête de l'Indépendance",
+  "titre": "Bonne fête Côte d'Ivoire",
+  "phrase": "Aimer son pays, ce n'est pas seulement chanter l'hymne. C'est faire, chaque jour, sa part pour le construire.",
+  "or": "faire, chaque jour, sa part",
+  "legende": "Bonne fête de l'Indépendance à toute la Côte d'Ivoire ! 🇨🇮🎉\n\nAujourd'hui, on célèbre notre pays, notre histoire et tous ceux qui ont travaillé pour notre liberté.\n\nMais le pays se construit aussi chaque jour, par chacun de nous : l'élève qui étudie, le cultivateur qui travaille sa terre, le commerçant honnête, le fonctionnaire ponctuel, le citoyen qui respecte les autres.\n\nQuelle est ta part pour la Côte d'Ivoire de demain ? 👇",
+  "action": "Fais aujourd'hui un geste concret pour ton quartier ou ta communauté : nettoyer, aider, encourager.",
+  "voix": "Bonne fête de l'Indépendance, Côte d'Ivoire ! Aujourd'hui, on célèbre notre pays et ceux qui ont travaillé pour notre liberté. Mais aimer son pays, ce n'est pas seulement chanter l'hymne. C'est faire, chaque jour, sa part pour le construire. L'élève, le cultivateur, le commerçant : chacun compte.",
+  "tags": [
+   "#CIV",
+   "#7Aout"
+  ]
+ },
+ "legendes": {
+  "facebook": "Bonne fête de l'Indépendance à toute la Côte d'Ivoire ! 🇨🇮🎉\n\nAujourd'hui, on célèbre notre pays, notre histoire et tous ceux qui ont travaillé pour notre liberté.\n\nMais le pays se construit aussi chaque jour, par chacun de nous : l'élève qui étudie, le cultivateur qui travaille sa terre, le commerçant honnête, le fonctionnaire ponctuel, le citoyen qui respecte les autres.\n\nQuelle est ta part pour la Côte d'Ivoire de demain ? 👇\n\n👉 Défi du jour : Fais aujourd'hui un geste concret pour ton quartier ou ta communauté : nettoyer, aider, encourager.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #CIV #7Aout #CoteDIvoire #225",
+  "instagram": "Bonne fête de l'Indépendance à toute la Côte d'Ivoire ! 🇨🇮🎉\n\nAujourd'hui, on célèbre notre pays, notre histoire et tous ceux qui ont travaillé pour notre liberté.\n\nMais le pays se construit aussi chaque jour, par chacun de nous : l'élève qui étudie, le cultivateur qui travaille sa terre, le commerçant honnête, le fonctionnaire ponctuel, le citoyen qui respecte les autres.\n\nQuelle est ta part pour la Côte d'Ivoire de demain ? 👇\n\n👉 Défi du jour : Fais aujourd'hui un geste concret pour ton quartier ou ta communauté : nettoyer, aider, encourager.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #CIV #7Aout #CoteDIvoire #225",
+  "telegram": "Bonne fête de l'Indépendance à toute la Côte d'Ivoire ! 🇨🇮🎉\n\nAujourd'hui, on célèbre notre pays, notre histoire et tous ceux qui ont travaillé pour notre liberté.\n\nMais le pays se construit aussi chaque jour, par chacun de nous : l'élève qui étudie, le cultivateur qui travaille sa terre, le commerçant honnête, le fonctionnaire ponctuel, le citoyen qui respecte les autres.\n\nQuelle est ta part pour la Côte d'Ivoire de demain ? 👇\n\n👉 Défi du jour : Fais aujourd'hui un geste concret pour ton quartier ou ta communauté : nettoyer, aider, encourager.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #CIV #7Aout #CoteDIvoire #225",
+  "tiktok": "Bonne fête de l'Indépendance, Côte d'Ivoire !\n\n👉 Défi du jour : Fais aujourd'hui un geste concret pour ton quartier ou ta communauté : nettoyer, aider, encourager.\n\n#BoussoleDOr #Motivation #CIV #7Aout #CoteDIvoire #225",
+  "youtube": "Bonne fête de l'Indépendance, Côte d'Ivoire !\n\n👉 Défi du jour : Fais aujourd'hui un geste concret pour ton quartier ou ta communauté : nettoyer, aider, encourager.\n\n#BoussoleDOr #Motivation #CIV #7Aout #CoteDIvoire #225",
+  "threads": "« Aimer son pays, ce n'est pas seulement chanter l'hymne. C'est faire, chaque jour, sa part pour le construire. »\n\nBonne fête de l'Indépendance à toute la Côte d'Ivoire ! 🇨🇮🎉\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Aimer son pays, ce n'est pas seulement chanter l'hymne. C'est faire, chaque jour, sa part pour le construire.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour à toi qui te bats chaque jour. Ici Boussole d'Or. Bonne fête de l'Indépendance, Côte d'Ivoire ! Aujourd'hui, on célèbre notre pays et ceux qui ont travaillé pour notre liberté. Mais aimer son pays, ce n'est pas seulement chanter l'hymne. C'est faire, chaque jour, sa part pour le construire. L'élève, le cultivateur, le commerçant : chacun compte. Ton défi du jour : Fais aujourd'hui un geste concret pour ton quartier ou ta communauté : nettoyer, aider, encourager. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 176530
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 203288
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 40,
+   "octets": 481219
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 26,
+   "octets": 2923174
+  }
+ },
+ "fabrique": "2026-12-02T11:05:21.334Z"
+}

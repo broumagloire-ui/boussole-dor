@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-01",
+ "id": "2027-01-01",
+ "version": "7327c0d1d18e",
+ "theme": "special",
+ "titre": "Une page blanche",
+ "etiquette": "1er janvier · Bonne année 2027",
+ "voix": {
+  "mode": "duo",
+  "principale": "Despina",
+  "seconde": "Iapetus",
+  "libelle": "Despina & Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-01",
+  "theme": "special",
+  "etiquette": "Bonne année 2027",
+  "titre": "Une page blanche",
+  "phrase": "Bonne année ! Tu as devant toi 365 pages blanches. Écris une histoire dont tu seras fier.",
+  "or": "dont tu seras fier",
+  "legende": "Bonne et heureuse année 2027 à toute la famille Boussole d'Or ! 🎉🧭\n\nQue cette année t'apporte la santé, la paix dans ton foyer, la réussite dans tes projets et la force de ne jamais abandonner.\n\nLe passé est écrit, on ne peut plus le changer. Mais chaque page de cette année est encore blanche, et c'est toi qui tiens le stylo.\n\nÉcris ton vœu pour 2027 en commentaire, on le porte ensemble 👇",
+  "action": "Écris ce soir la première phrase de ton année : une décision que tu prends pour 2027.",
+  "voix": "Bonne année, la famille ! Que cette année t'apporte la santé, la paix et la réussite. Le passé est écrit, on ne peut plus le changer. Mais devant toi, il y a trois cent soixante-cinq pages blanches. Et c'est toi qui tiens le stylo. Écris une histoire dont tu seras fier. On est ensemble !",
+  "tags": [
+   "#BonneAnnee",
+   "#2027"
+  ]
+ },
+ "legendes": {
+  "facebook": "Bonne et heureuse année 2027 à toute la famille Boussole d'Or ! 🎉🧭\n\nQue cette année t'apporte la santé, la paix dans ton foyer, la réussite dans tes projets et la force de ne jamais abandonner.\n\nLe passé est écrit, on ne peut plus le changer. Mais chaque page de cette année est encore blanche, et c'est toi qui tiens le stylo.\n\nÉcris ton vœu pour 2027 en commentaire, on le porte ensemble 👇\n\n👉 Défi du jour : Écris ce soir la première phrase de ton année : une décision que tu prends pour 2027.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BonneAnnee #2027 #CoteDIvoire #225",
+  "instagram": "Bonne et heureuse année 2027 à toute la famille Boussole d'Or ! 🎉🧭\n\nQue cette année t'apporte la santé, la paix dans ton foyer, la réussite dans tes projets et la force de ne jamais abandonner.\n\nLe passé est écrit, on ne peut plus le changer. Mais chaque page de cette année est encore blanche, et c'est toi qui tiens le stylo.\n\nÉcris ton vœu pour 2027 en commentaire, on le porte ensemble 👇\n\n👉 Défi du jour : Écris ce soir la première phrase de ton année : une décision que tu prends pour 2027.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BonneAnnee #2027 #CoteDIvoire #225",
+  "telegram": "Bonne et heureuse année 2027 à toute la famille Boussole d'Or ! 🎉🧭\n\nQue cette année t'apporte la santé, la paix dans ton foyer, la réussite dans tes projets et la force de ne jamais abandonner.\n\nLe passé est écrit, on ne peut plus le changer. Mais chaque page de cette année est encore blanche, et c'est toi qui tiens le stylo.\n\nÉcris ton vœu pour 2027 en commentaire, on le porte ensemble 👇\n\n👉 Défi du jour : Écris ce soir la première phrase de ton année : une décision que tu prends pour 2027.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BonneAnnee #2027 #CoteDIvoire #225",
+  "tiktok": "Bonne année, la famille !\n\n👉 Défi du jour : Écris ce soir la première phrase de ton année : une décision que tu prends pour 2027.\n\n#BoussoleDOr #Motivation #BonneAnnee #2027 #CoteDIvoire #225",
+  "youtube": "Bonne année, la famille !\n\n👉 Défi du jour : Écris ce soir la première phrase de ton année : une décision que tu prends pour 2027.\n\n#BoussoleDOr #Motivation #BonneAnnee #2027 #CoteDIvoire #225",
+  "threads": "« Bonne année ! Tu as devant toi 365 pages blanches. Écris une histoire dont tu seras fier. »\n\nBonne et heureuse année 2027 à toute la famille Boussole d'Or ! 🎉🧭\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Bonne année ! Tu as devant toi 365 pages blanches. Écris une histoire dont tu seras fier.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Ici Boussole d'Or, ton rendez-vous du jour. Bonne année, la famille ! Que cette année t'apporte la santé, la paix et la réussite. Le passé est écrit, on ne peut plus le changer. Mais devant toi, il y a trois cent soixante-cinq pages blanches. Et c'est toi qui tiens le stylo. Écris une histoire dont tu seras fier. On est ensemble ! Ton défi du jour : Écris ce soir la première phrase de ton année : une décision que tu prends pour 2027. Prends soin de toi, et surtout, ne lâche rien. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 166058
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 185793
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 44.7,
+   "octets": 537330
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 26.8,
+   "octets": 3021985
+  }
+ },
+ "fabrique": "2026-12-07T09:58:10.260Z"
+}

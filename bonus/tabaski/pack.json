@@ -1,0 +1,60 @@
+{
+ "date": null,
+ "id": "tabaski",
+ "version": "f5077ce286de",
+ "theme": "special",
+ "titre": "Bonne fête de Tabaski",
+ "etiquette": "Tabaski",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Algieba",
+  "libelle": "Vivienne & Algieba"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "tabaski",
+  "theme": "special",
+  "etiquette": "Tabaski",
+  "titre": "Bonne fête de Tabaski",
+  "phrase": "Que cette fête de Tabaski renforce la foi, la générosité et l'unité dans chaque famille.",
+  "or": "la générosité et l'unité",
+  "legende": "Bonne fête de Tabaski à tous nos frères et sœurs musulmans ! 🌙\n\nCette fête rappelle la foi et l'obéissance d'Abraham, et elle est aussi un grand moment de partage : la viande partagée avec la famille, les voisins et ceux qui ont moins.\n\nQue ce jour apporte paix, santé et prospérité à vos foyers.\n\nBonne fête ! 👇",
+  "action": "Pense aujourd'hui à une famille dans le besoin et partage quelque chose avec elle.",
+  "voix": "Bonne fête de Tabaski à tous nos frères et sœurs musulmans ! Cette fête rappelle la foi d'Abraham, et c'est aussi un grand moment de partage, avec la famille, les voisins et ceux qui ont moins. Que ce jour renforce la foi, la générosité et l'unité dans chaque famille. Bonne fête !",
+  "tags": [
+   "#Tabaski"
+  ]
+ },
+ "legendes": {
+  "facebook": "Bonne fête de Tabaski à tous nos frères et sœurs musulmans ! 🌙\n\nCette fête rappelle la foi et l'obéissance d'Abraham, et elle est aussi un grand moment de partage : la viande partagée avec la famille, les voisins et ceux qui ont moins.\n\nQue ce jour apporte paix, santé et prospérité à vos foyers.\n\nBonne fête ! 👇\n\n👉 Défi du jour : Pense aujourd'hui à une famille dans le besoin et partage quelque chose avec elle.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Tabaski #CoteDIvoire #225",
+  "instagram": "Bonne fête de Tabaski à tous nos frères et sœurs musulmans ! 🌙\n\nCette fête rappelle la foi et l'obéissance d'Abraham, et elle est aussi un grand moment de partage : la viande partagée avec la famille, les voisins et ceux qui ont moins.\n\nQue ce jour apporte paix, santé et prospérité à vos foyers.\n\nBonne fête ! 👇\n\n👉 Défi du jour : Pense aujourd'hui à une famille dans le besoin et partage quelque chose avec elle.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Tabaski #CoteDIvoire #225",
+  "telegram": "Bonne fête de Tabaski à tous nos frères et sœurs musulmans ! 🌙\n\nCette fête rappelle la foi et l'obéissance d'Abraham, et elle est aussi un grand moment de partage : la viande partagée avec la famille, les voisins et ceux qui ont moins.\n\nQue ce jour apporte paix, santé et prospérité à vos foyers.\n\nBonne fête ! 👇\n\n👉 Défi du jour : Pense aujourd'hui à une famille dans le besoin et partage quelque chose avec elle.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Tabaski #CoteDIvoire #225",
+  "tiktok": "Bonne fête de Tabaski à tous nos frères et sœurs musulmans !\n\n👉 Défi du jour : Pense aujourd'hui à une famille dans le besoin et partage quelque chose avec elle.\n\n#BoussoleDOr #Motivation #Tabaski #CoteDIvoire #225",
+  "youtube": "Bonne fête de Tabaski à tous nos frères et sœurs musulmans !\n\n👉 Défi du jour : Pense aujourd'hui à une famille dans le besoin et partage quelque chose avec elle.\n\n#BoussoleDOr #Motivation #Tabaski #CoteDIvoire #225",
+  "threads": "« Que cette fête de Tabaski renforce la foi, la générosité et l'unité dans chaque famille. »\n\nBonne fête de Tabaski à tous nos frères et sœurs musulmans ! 🌙\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Que cette fête de Tabaski renforce la foi, la générosité et l'unité dans chaque famille.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! C'est l'heure de ta dose de courage, avec Boussole d'Or. Bonne fête de Tabaski à tous nos frères et sœurs musulmans ! Cette fête rappelle la foi d'Abraham, et c'est aussi un grand moment de partage, avec la famille, les voisins et ceux qui ont moins. Que ce jour renforce la foi, la générosité et l'unité dans chaque famille. Bonne fête ! Ton défi du jour : Pense aujourd'hui à une famille dans le besoin et partage quelque chose avec elle. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 161698
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 180501
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.8,
+   "octets": 478398
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25,
+   "octets": 2712466
+  }
+ },
+ "fabrique": "2026-12-02T11:03:17.919Z"
+}

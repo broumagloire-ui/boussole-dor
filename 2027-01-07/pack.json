@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-07",
+ "id": "2027-01-07",
+ "version": "476473a760a4",
+ "theme": "famille",
+ "titre": "Un rêve à deux",
+ "etiquette": "jeudi · Couple & famille",
+ "voix": {
+  "mode": "solo",
+  "principale": "Iapetus",
+  "seconde": null,
+  "libelle": "Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-07",
+  "titre": "Un rêve à deux",
+  "phrase": "Un couple solide ne fait pas que s'aimer. Il construit quelque chose ensemble.",
+  "or": "construit quelque chose ensemble",
+  "legende": "Nouvelle année, nouveaux projets… mais est-ce que ce sont VOS projets, ou chacun les siens ? 💑\n\nLes couples qui tiennent dans la durée ont souvent un rêve commun : une maison, une affaire familiale, les études des enfants, un voyage, une épargne…\n\nPrenez un moment cette semaine pour en parler. Qu'est-ce que vous voulez construire ensemble en 2027 ?\n\nC'est quoi votre projet de couple ou de famille cette année ? 👇",
+  "action": "Propose à ton conjoint (ou à ta famille) un moment cette semaine pour choisir un projet commun pour 2027.",
+  "voix": "Nouvelle année, nouveaux projets. Mais est-ce que ce sont vos projets, ou chacun les siens ? Un couple solide ne fait pas que s'aimer. Il construit quelque chose ensemble. Une maison, une affaire, les études des enfants, une épargne. Prenez un moment pour en parler. Qu'allez-vous bâtir à deux cette année ?",
+  "theme": "famille"
+ },
+ "legendes": {
+  "facebook": "Nouvelle année, nouveaux projets… mais est-ce que ce sont VOS projets, ou chacun les siens ? 💑\n\nLes couples qui tiennent dans la durée ont souvent un rêve commun : une maison, une affaire familiale, les études des enfants, un voyage, une épargne…\n\nPrenez un moment cette semaine pour en parler. Qu'est-ce que vous voulez construire ensemble en 2027 ?\n\nC'est quoi votre projet de couple ou de famille cette année ? 👇\n\n👉 Défi du jour : Propose à ton conjoint (ou à ta famille) un moment cette semaine pour choisir un projet commun pour 2027.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "instagram": "Nouvelle année, nouveaux projets… mais est-ce que ce sont VOS projets, ou chacun les siens ? 💑\n\nLes couples qui tiennent dans la durée ont souvent un rêve commun : une maison, une affaire familiale, les études des enfants, un voyage, une épargne…\n\nPrenez un moment cette semaine pour en parler. Qu'est-ce que vous voulez construire ensemble en 2027 ?\n\nC'est quoi votre projet de couple ou de famille cette année ? 👇\n\n👉 Défi du jour : Propose à ton conjoint (ou à ta famille) un moment cette semaine pour choisir un projet commun pour 2027.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "telegram": "Nouvelle année, nouveaux projets… mais est-ce que ce sont VOS projets, ou chacun les siens ? 💑\n\nLes couples qui tiennent dans la durée ont souvent un rêve commun : une maison, une affaire familiale, les études des enfants, un voyage, une épargne…\n\nPrenez un moment cette semaine pour en parler. Qu'est-ce que vous voulez construire ensemble en 2027 ?\n\nC'est quoi votre projet de couple ou de famille cette année ? 👇\n\n👉 Défi du jour : Propose à ton conjoint (ou à ta famille) un moment cette semaine pour choisir un projet commun pour 2027.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "tiktok": "Nouvelle année, nouveaux projets.\n\n👉 Défi du jour : Propose à ton conjoint (ou à ta famille) un moment cette semaine pour choisir un projet commun pour 2027.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "youtube": "Nouvelle année, nouveaux projets.\n\n👉 Défi du jour : Propose à ton conjoint (ou à ta famille) un moment cette semaine pour choisir un projet commun pour 2027.\n\n#BoussoleDOr #Motivation #Famille #Couple #CoteDIvoire #225",
+  "threads": "« Un couple solide ne fait pas que s'aimer. Il construit quelque chose ensemble. »\n\nNouvelle année, nouveaux projets… mais est-ce que ce sont VOS projets, ou chacun les siens ? 💑\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Un couple solide ne fait pas que s'aimer. Il construit quelque chose ensemble.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Ici Boussole d'Or, ton rendez-vous du jour. Nouvelle année, nouveaux projets. Mais est-ce que ce sont vos projets, ou chacun les siens ? Un couple solide ne fait pas que s'aimer. Il construit quelque chose ensemble. Une maison, une affaire, les études des enfants, une épargne. Prenez un moment pour en parler. Qu'allez-vous bâtir à deux cette année ? Ton défi du jour : Propose à ton conjoint (ou à ta famille) un moment cette semaine pour choisir un projet commun pour 2027. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 157930
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 177216
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 41.5,
+   "octets": 499087
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 27.4,
+   "octets": 3055857
+  }
+ },
+ "fabrique": "2026-12-08T09:46:30.851Z"
+}

@@ -1,0 +1,60 @@
+{
+ "date": null,
+ "id": "soutien",
+ "version": "6b8d3dcbb3a6",
+ "theme": "special",
+ "titre": "Tu n'es pas seul",
+ "etiquette": "Soutien",
+ "voix": {
+  "mode": "duo",
+  "principale": "Iapetus",
+  "seconde": "Vivienne",
+  "libelle": "Iapetus & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "soutien",
+  "theme": "special",
+  "etiquette": "Soutien",
+  "titre": "Tu n'es pas seul",
+  "phrase": "Il n'y a pas de mots pour effacer la douleur. Mais sache que tu n'es pas seul dans cette épreuve.",
+  "or": "tu n'es pas seul",
+  "legende": "À tous ceux qui traversent un deuil ou une épreuve en ce moment 🕊️\n\nIl n'y a pas de bonne façon de vivre la douleur. Tu as le droit de pleurer, d'être en colère, d'être fatigué. Prends le temps qu'il faut.\n\nEntoure-toi de ceux qui t'aiment, accepte l'aide qu'on te propose, et parle si tu en as besoin.\n\nNos pensées et nos prières sont avec toi. On est ensemble.",
+  "action": "Si tu connais une personne en deuil, envoie-lui simplement un message pour lui dire que tu penses à elle et que tu es là.",
+  "voix": "À toi qui traverses un deuil ou une épreuve. Il n'y a pas de mots pour effacer la douleur. Tu as le droit de pleurer, d'être fatigué, de prendre ton temps. Entoure-toi de ceux qui t'aiment. Accepte l'aide qu'on te propose. Et sache que tu n'es pas seul. Nos pensées sont avec toi.",
+  "tags": [
+   "#Soutien"
+  ]
+ },
+ "legendes": {
+  "facebook": "À tous ceux qui traversent un deuil ou une épreuve en ce moment 🕊️\n\nIl n'y a pas de bonne façon de vivre la douleur. Tu as le droit de pleurer, d'être en colère, d'être fatigué. Prends le temps qu'il faut.\n\nEntoure-toi de ceux qui t'aiment, accepte l'aide qu'on te propose, et parle si tu en as besoin.\n\nNos pensées et nos prières sont avec toi. On est ensemble.\n\n👉 Défi du jour : Si tu connais une personne en deuil, envoie-lui simplement un message pour lui dire que tu penses à elle et que tu es là.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Soutien #CoteDIvoire #225",
+  "instagram": "À tous ceux qui traversent un deuil ou une épreuve en ce moment 🕊️\n\nIl n'y a pas de bonne façon de vivre la douleur. Tu as le droit de pleurer, d'être en colère, d'être fatigué. Prends le temps qu'il faut.\n\nEntoure-toi de ceux qui t'aiment, accepte l'aide qu'on te propose, et parle si tu en as besoin.\n\nNos pensées et nos prières sont avec toi. On est ensemble.\n\n👉 Défi du jour : Si tu connais une personne en deuil, envoie-lui simplement un message pour lui dire que tu penses à elle et que tu es là.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Soutien #CoteDIvoire #225",
+  "telegram": "À tous ceux qui traversent un deuil ou une épreuve en ce moment 🕊️\n\nIl n'y a pas de bonne façon de vivre la douleur. Tu as le droit de pleurer, d'être en colère, d'être fatigué. Prends le temps qu'il faut.\n\nEntoure-toi de ceux qui t'aiment, accepte l'aide qu'on te propose, et parle si tu en as besoin.\n\nNos pensées et nos prières sont avec toi. On est ensemble.\n\n👉 Défi du jour : Si tu connais une personne en deuil, envoie-lui simplement un message pour lui dire que tu penses à elle et que tu es là.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Soutien #CoteDIvoire #225",
+  "tiktok": "À toi qui traverses un deuil ou une épreuve.\n\n👉 Défi du jour : Si tu connais une personne en deuil, envoie-lui simplement un message pour lui dire que tu penses à elle et que tu es là.\n\n#BoussoleDOr #Motivation #Soutien #CoteDIvoire #225",
+  "youtube": "À toi qui traverses un deuil ou une épreuve.\n\n👉 Défi du jour : Si tu connais une personne en deuil, envoie-lui simplement un message pour lui dire que tu penses à elle et que tu es là.\n\n#BoussoleDOr #Motivation #Soutien #CoteDIvoire #225",
+  "threads": "« Il n'y a pas de mots pour effacer la douleur. Mais sache que tu n'es pas seul dans cette épreuve. »\n\nÀ tous ceux qui traversent un deuil ou une épreuve en ce moment 🕊️\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Il n'y a pas de mots pour effacer la douleur. Mais sache que tu n'es pas seul dans cette épreuve.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci. À toi qui traverses un deuil ou une épreuve. Il n'y a pas de mots pour effacer la douleur. Tu as le droit de pleurer, d'être fatigué, de prendre ton temps. Entoure-toi de ceux qui t'aiment. Accepte l'aide qu'on te propose. Et sache que tu n'es pas seul. Nos pensées sont avec toi. Ton défi du jour : Si tu connais une personne en deuil, envoie-lui simplement un message pour lui dire que tu penses à elle et que tu es là. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 162910
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 183514
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 41.4,
+   "octets": 497519
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 23.1,
+   "octets": 2506178
+  }
+ },
+ "fabrique": "2026-12-02T11:05:04.498Z"
+}

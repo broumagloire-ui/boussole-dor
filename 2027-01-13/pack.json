@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-13",
+ "id": "2027-01-13",
+ "version": "ec0a4752dd2c",
+ "theme": "business",
+ "titre": "Ton réseau, ta richesse",
+ "etiquette": "mercredi · Business & argent",
+ "voix": {
+  "mode": "solo",
+  "principale": "Algenib",
+  "seconde": null,
+  "libelle": "Algenib"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-13",
+  "titre": "Ton réseau, ta richesse",
+  "phrase": "Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais.",
+  "or": "une personne que tu connais",
+  "legende": "Un marché, un emploi, un bon fournisseur, un conseil qui change tout : très souvent, tout commence par une relation 🤝\n\nTon réseau, ce n'est pas seulement les gens importants. C'est ton ancien camarade de classe, ta voisine commerçante, le pasteur, l'imam, le chef de quartier, le client fidèle…\n\nSois quelqu'un sur qui on peut compter, reste en contact, rends service sans calculer. Les portes s'ouvriront.\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇",
+  "action": "Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.",
+  "voix": "Un marché, un emploi, un bon conseil… Très souvent, tout commence par une relation. Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais. Sois quelqu'un sur qui on peut compter. Reste en contact. Rends service sans calculer. Les portes finiront par s'ouvrir.",
+  "theme": "business"
+ },
+ "legendes": {
+  "facebook": "Un marché, un emploi, un bon fournisseur, un conseil qui change tout : très souvent, tout commence par une relation 🤝\n\nTon réseau, ce n'est pas seulement les gens importants. C'est ton ancien camarade de classe, ta voisine commerçante, le pasteur, l'imam, le chef de quartier, le client fidèle…\n\nSois quelqu'un sur qui on peut compter, reste en contact, rends service sans calculer. Les portes s'ouvriront.\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇\n\n👉 Défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "instagram": "Un marché, un emploi, un bon fournisseur, un conseil qui change tout : très souvent, tout commence par une relation 🤝\n\nTon réseau, ce n'est pas seulement les gens importants. C'est ton ancien camarade de classe, ta voisine commerçante, le pasteur, l'imam, le chef de quartier, le client fidèle…\n\nSois quelqu'un sur qui on peut compter, reste en contact, rends service sans calculer. Les portes s'ouvriront.\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇\n\n👉 Défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "telegram": "Un marché, un emploi, un bon fournisseur, un conseil qui change tout : très souvent, tout commence par une relation 🤝\n\nTon réseau, ce n'est pas seulement les gens importants. C'est ton ancien camarade de classe, ta voisine commerçante, le pasteur, l'imam, le chef de quartier, le client fidèle…\n\nSois quelqu'un sur qui on peut compter, reste en contact, rends service sans calculer. Les portes s'ouvriront.\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇\n\n👉 Défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "tiktok": "Un marché, un emploi, un bon conseil…\n\n👉 Défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "youtube": "Un marché, un emploi, un bon conseil…\n\n👉 Défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "threads": "« Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais. »\n\nUn marché, un emploi, un bon fournisseur, un conseil qui change tout : très souvent, tout commence par une relation 🤝\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Un marché, un emploi, un bon conseil… Très souvent, tout commence par une relation. Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais. Sois quelqu'un sur qui on peut compter. Reste en contact. Rends service sans calculer. Les portes finiront par s'ouvrir. Ton défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 176076
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 195796
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 37.9,
+   "octets": 455515
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 24.6,
+   "octets": 2702543
+  }
+ },
+ "fabrique": "2026-12-14T10:38:20.308Z"
+}

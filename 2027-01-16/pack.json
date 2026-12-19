@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-16",
+ "id": "2027-01-16",
+ "version": "5c9b2b65cb6a",
+ "theme": "bienetre",
+ "titre": "Trois mercis",
+ "etiquette": "samedi · Bien-être",
+ "voix": {
+  "mode": "solo",
+  "principale": "Algieba",
+  "seconde": null,
+  "libelle": "Algieba"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-16",
+  "titre": "Trois mercis",
+  "phrase": "Avant de dormir, cherche trois raisons de dire merci. Avec le temps, ta tête apprendra à chercher le beau toute seule.",
+  "or": "trois raisons de dire merci",
+  "legende": "Notre cerveau a tendance à retenir ce qui ne va pas : le problème au travail, la remarque blessante, la facture… et il oublie le reste 🌙\n\nUn exercice simple : chaque soir, écris trois choses pour lesquelles tu dis merci. Un bon repas, un fou rire, une pluie qui rafraîchit, un client gentil…\n\nAu bout de quelques semaines, tu remarqueras plus facilement le beau dans tes journées.\n\nCite une chose pour laquelle tu dis merci aujourd'hui 👇",
+  "action": "Ce soir, écris trois choses pour lesquelles tu dis merci, même toutes petites.",
+  "voix": "Notre cerveau retient surtout ce qui ne va pas. Le problème, la remarque blessante, la facture. Alors voici un exercice. Avant de dormir, cherche trois raisons de dire merci. Un bon repas, un fou rire, un client gentil. Tu verras : avec le temps, ta tête apprendra à chercher le beau toute seule.",
+  "theme": "bienetre"
+ },
+ "legendes": {
+  "facebook": "Notre cerveau a tendance à retenir ce qui ne va pas : le problème au travail, la remarque blessante, la facture… et il oublie le reste 🌙\n\nUn exercice simple : chaque soir, écris trois choses pour lesquelles tu dis merci. Un bon repas, un fou rire, une pluie qui rafraîchit, un client gentil…\n\nAu bout de quelques semaines, tu remarqueras plus facilement le beau dans tes journées.\n\nCite une chose pour laquelle tu dis merci aujourd'hui 👇\n\n👉 Défi du jour : Ce soir, écris trois choses pour lesquelles tu dis merci, même toutes petites.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "instagram": "Notre cerveau a tendance à retenir ce qui ne va pas : le problème au travail, la remarque blessante, la facture… et il oublie le reste 🌙\n\nUn exercice simple : chaque soir, écris trois choses pour lesquelles tu dis merci. Un bon repas, un fou rire, une pluie qui rafraîchit, un client gentil…\n\nAu bout de quelques semaines, tu remarqueras plus facilement le beau dans tes journées.\n\nCite une chose pour laquelle tu dis merci aujourd'hui 👇\n\n👉 Défi du jour : Ce soir, écris trois choses pour lesquelles tu dis merci, même toutes petites.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "telegram": "Notre cerveau a tendance à retenir ce qui ne va pas : le problème au travail, la remarque blessante, la facture… et il oublie le reste 🌙\n\nUn exercice simple : chaque soir, écris trois choses pour lesquelles tu dis merci. Un bon repas, un fou rire, une pluie qui rafraîchit, un client gentil…\n\nAu bout de quelques semaines, tu remarqueras plus facilement le beau dans tes journées.\n\nCite une chose pour laquelle tu dis merci aujourd'hui 👇\n\n👉 Défi du jour : Ce soir, écris trois choses pour lesquelles tu dis merci, même toutes petites.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "tiktok": "Notre cerveau retient surtout ce qui ne va pas.\n\n👉 Défi du jour : Ce soir, écris trois choses pour lesquelles tu dis merci, même toutes petites.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "youtube": "Notre cerveau retient surtout ce qui ne va pas.\n\n👉 Défi du jour : Ce soir, écris trois choses pour lesquelles tu dis merci, même toutes petites.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "threads": "« Avant de dormir, cherche trois raisons de dire merci. Avec le temps, ta tête apprendra à chercher le beau toute seule. »\n\nNotre cerveau a tendance à retenir ce qui ne va pas : le problème au travail, la remarque blessante, la facture… et il oublie le reste 🌙\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Avant de dormir, cherche trois raisons de dire merci. Avec le temps, ta tête apprendra à chercher le beau toute seule.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Ici Boussole d'Or, ton rendez-vous du jour. Notre cerveau retient surtout ce qui ne va pas. Le problème, la remarque blessante, la facture. Alors voici un exercice. Avant de dormir, cherche trois raisons de dire merci. Un bon repas, un fou rire, un client gentil. Tu verras : avec le temps, ta tête apprendra à chercher le beau toute seule. Ton défi du jour : Ce soir, écris trois choses pour lesquelles tu dis merci, même toutes petites. Prends soin de toi, et surtout, ne lâche rien. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 176620
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 208778
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 41.8,
+   "octets": 502535
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 26.2,
+   "octets": 2953685
+  }
+ },
+ "fabrique": "2026-12-17T09:20:59.410Z"
+}

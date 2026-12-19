@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-05",
+ "id": "2027-01-05",
+ "version": "9ec13aa61384",
+ "theme": "jeunes",
+ "titre": "Le deuxième trimestre",
+ "etiquette": "mardi · Jeunes & études",
+ "voix": {
+  "mode": "duo",
+  "principale": "Aoede",
+  "seconde": "Iapetus",
+  "libelle": "Aoede & Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-05",
+  "titre": "Le deuxième trimestre",
+  "phrase": "Le premier trimestre est derrière toi. Le deuxième peut tout changer, si tu le commences dès aujourd'hui.",
+  "or": "si tu le commences dès aujourd'hui",
+  "legende": "Retour sur les bancs ! 🎒 Que ton premier trimestre ait été bon ou difficile, une chose est sûre : rien n'est joué.\n\nLe deuxième trimestre, c'est le moment idéal pour corriger le tir. Les premières semaines comptent énormément : ceux qui démarrent fort prennent une avance difficile à rattraper.\n\nCahiers à jour, emploi du temps affiché, objectifs clairs : c'est parti !\n\nQuelle moyenne vises-tu ce trimestre ? 👇",
+  "action": "Mets tous tes cahiers à jour cette semaine et écris ta moyenne visée en grand sur la première page.",
+  "voix": "Retour sur les bancs ! Que ton premier trimestre ait été bon ou difficile, rien n'est joué. Le deuxième trimestre peut tout changer, si tu le commences dès aujourd'hui. Ceux qui démarrent fort prennent une avance difficile à rattraper. Cahiers à jour, objectif clair. Allez, c'est parti !",
+  "theme": "jeunes"
+ },
+ "legendes": {
+  "facebook": "Retour sur les bancs ! 🎒 Que ton premier trimestre ait été bon ou difficile, une chose est sûre : rien n'est joué.\n\nLe deuxième trimestre, c'est le moment idéal pour corriger le tir. Les premières semaines comptent énormément : ceux qui démarrent fort prennent une avance difficile à rattraper.\n\nCahiers à jour, emploi du temps affiché, objectifs clairs : c'est parti !\n\nQuelle moyenne vises-tu ce trimestre ? 👇\n\n👉 Défi du jour : Mets tous tes cahiers à jour cette semaine et écris ta moyenne visée en grand sur la première page.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "instagram": "Retour sur les bancs ! 🎒 Que ton premier trimestre ait été bon ou difficile, une chose est sûre : rien n'est joué.\n\nLe deuxième trimestre, c'est le moment idéal pour corriger le tir. Les premières semaines comptent énormément : ceux qui démarrent fort prennent une avance difficile à rattraper.\n\nCahiers à jour, emploi du temps affiché, objectifs clairs : c'est parti !\n\nQuelle moyenne vises-tu ce trimestre ? 👇\n\n👉 Défi du jour : Mets tous tes cahiers à jour cette semaine et écris ta moyenne visée en grand sur la première page.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "telegram": "Retour sur les bancs ! 🎒 Que ton premier trimestre ait été bon ou difficile, une chose est sûre : rien n'est joué.\n\nLe deuxième trimestre, c'est le moment idéal pour corriger le tir. Les premières semaines comptent énormément : ceux qui démarrent fort prennent une avance difficile à rattraper.\n\nCahiers à jour, emploi du temps affiché, objectifs clairs : c'est parti !\n\nQuelle moyenne vises-tu ce trimestre ? 👇\n\n👉 Défi du jour : Mets tous tes cahiers à jour cette semaine et écris ta moyenne visée en grand sur la première page.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "tiktok": "Retour sur les bancs !\n\n👉 Défi du jour : Mets tous tes cahiers à jour cette semaine et écris ta moyenne visée en grand sur la première page.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "youtube": "Retour sur les bancs !\n\n👉 Défi du jour : Mets tous tes cahiers à jour cette semaine et écris ta moyenne visée en grand sur la première page.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "threads": "« Le premier trimestre est derrière toi. Le deuxième peut tout changer, si tu le commences dès aujourd'hui. »\n\nRetour sur les bancs ! 🎒 Que ton premier trimestre ait été bon ou difficile, une chose est sûre : rien n'est joué.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Le premier trimestre est derrière toi. Le deuxième peut tout changer, si tu le commences dès aujourd'hui.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée. Retour sur les bancs ! Que ton premier trimestre ait été bon ou difficile, rien n'est joué. Le deuxième trimestre peut tout changer, si tu le commences dès aujourd'hui. Ceux qui démarrent fort prennent une avance difficile à rattraper. Cahiers à jour, objectif clair. Allez, c'est parti ! Ton défi du jour : Mets tous tes cahiers à jour cette semaine et écris ta moyenne visée en grand sur la première page. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 176804
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 204224
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 38.5,
+   "octets": 463351
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 22.4,
+   "octets": 2512857
+  }
+ },
+ "fabrique": "2026-12-07T09:58:58.712Z"
+}

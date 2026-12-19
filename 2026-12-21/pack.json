@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-21",
+ "id": "2026-12-21",
+ "version": "3bdd7a2f0186",
+ "theme": "demarrer",
+ "titre": "Dix jours, c'est beaucoup",
+ "etiquette": "lundi · Démarre fort",
+ "voix": {
+  "mode": "solo",
+  "principale": "Gacrux",
+  "seconde": null,
+  "libelle": "Gacrux"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-21",
+  "titre": "Dix jours, c'est beaucoup",
+  "phrase": "Il reste dix jours avant la fin de l'année. Dix jours, c'est assez pour finir quelque chose que tu as commencé.",
+  "or": "finir quelque chose",
+  "legende": "Tout le monde parle déjà de 2027. Mais 2026 n'est pas finie !\n\nDix jours, c'est assez pour terminer ce dossier, rembourser cette petite dette, finir ce livre, appeler cette personne, ranger cette chambre…\n\nTerminer l'année avec une victoire, même petite, c'est entrer dans la nouvelle avec confiance plutôt qu'avec des regrets.\n\nQuelle chose veux-tu absolument terminer avant le 31 ? 👇",
+  "action": "Choisis UNE chose commencée cette année et fixe-toi de la terminer avant le 31 décembre.",
+  "voix": "Tout le monde parle déjà de l'année prochaine. Mais celle-ci n'est pas finie ! Il reste dix jours. Dix jours, c'est assez pour finir quelque chose que tu as commencé. Un dossier, une petite dette, un livre, un appel. Termine l'année avec une victoire, même petite. Et entre dans la nouvelle avec confiance.",
+  "theme": "demarrer"
+ },
+ "legendes": {
+  "facebook": "Tout le monde parle déjà de 2027. Mais 2026 n'est pas finie !\n\nDix jours, c'est assez pour terminer ce dossier, rembourser cette petite dette, finir ce livre, appeler cette personne, ranger cette chambre…\n\nTerminer l'année avec une victoire, même petite, c'est entrer dans la nouvelle avec confiance plutôt qu'avec des regrets.\n\nQuelle chose veux-tu absolument terminer avant le 31 ? 👇\n\n👉 Défi du jour : Choisis UNE chose commencée cette année et fixe-toi de la terminer avant le 31 décembre.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "instagram": "Tout le monde parle déjà de 2027. Mais 2026 n'est pas finie !\n\nDix jours, c'est assez pour terminer ce dossier, rembourser cette petite dette, finir ce livre, appeler cette personne, ranger cette chambre…\n\nTerminer l'année avec une victoire, même petite, c'est entrer dans la nouvelle avec confiance plutôt qu'avec des regrets.\n\nQuelle chose veux-tu absolument terminer avant le 31 ? 👇\n\n👉 Défi du jour : Choisis UNE chose commencée cette année et fixe-toi de la terminer avant le 31 décembre.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "telegram": "Tout le monde parle déjà de 2027. Mais 2026 n'est pas finie !\n\nDix jours, c'est assez pour terminer ce dossier, rembourser cette petite dette, finir ce livre, appeler cette personne, ranger cette chambre…\n\nTerminer l'année avec une victoire, même petite, c'est entrer dans la nouvelle avec confiance plutôt qu'avec des regrets.\n\nQuelle chose veux-tu absolument terminer avant le 31 ? 👇\n\n👉 Défi du jour : Choisis UNE chose commencée cette année et fixe-toi de la terminer avant le 31 décembre.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "tiktok": "Tout le monde parle déjà de l'année prochaine.\n\n👉 Défi du jour : Choisis UNE chose commencée cette année et fixe-toi de la terminer avant le 31 décembre.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "youtube": "Tout le monde parle déjà de l'année prochaine.\n\n👉 Défi du jour : Choisis UNE chose commencée cette année et fixe-toi de la terminer avant le 31 décembre.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "threads": "« Il reste dix jours avant la fin de l'année. Dix jours, c'est assez pour finir quelque chose que tu as commencé. »\n\nTout le monde parle déjà de 2027. Mais 2026 n'est pas finie !\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Il reste dix jours avant la fin de l'année. Dix jours, c'est assez pour finir quelque chose que tu as commencé.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Tout le monde parle déjà de l'année prochaine. Mais celle-ci n'est pas finie ! Il reste dix jours. Dix jours, c'est assez pour finir quelque chose que tu as commencé. Un dossier, une petite dette, un livre, un appel. Termine l'année avec une victoire, même petite. Et entre dans la nouvelle avec confiance. Ton défi du jour : Choisis UNE chose commencée cette année et fixe-toi de la terminer avant le 31 décembre. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 174042
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 200151
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 38.6,
+   "octets": 464292
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.4,
+   "octets": 2903662
+  }
+ },
+ "fabrique": "2026-12-05T09:34:43.208Z"
+}

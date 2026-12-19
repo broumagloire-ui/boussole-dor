@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-11",
+ "id": "2027-01-11",
+ "version": "89ea095815a3",
+ "theme": "demarrer",
+ "titre": "La première heure",
+ "etiquette": "lundi · Démarre fort",
+ "voix": {
+  "mode": "duo",
+  "principale": "Gacrux",
+  "seconde": "Algenib",
+  "libelle": "Gacrux & Algenib"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-11",
+  "titre": "La première heure",
+  "phrase": "Ta première heure de la journée décide souvent des autres. Ne la donne pas toute à ton téléphone.",
+  "or": "Ne la donne pas toute à ton téléphone",
+  "legende": "Réveil… et tout de suite le téléphone : messages, statuts, actualités, problèmes des autres. Avant même de te lever, ta tête est déjà pleine 📱\n\nEssaie autre chose : les 30 premières minutes pour toi. Une prière ou un moment de calme, un verre d'eau, quelques étirements, tes trois priorités du jour sur un papier.\n\nCeux qui gagnent leur matinée gagnent souvent leur journée.\n\nC'est quoi ta routine du matin ? 👇",
+  "action": "Demain matin, attends 30 minutes avant de toucher ton téléphone, et écris tes trois priorités du jour.",
+  "voix": "Réveil… et tout de suite le téléphone ? Messages, statuts, problèmes des autres. Avant même de te lever, ta tête est pleine. Ta première heure décide souvent de toute ta journée. Garde les trente premières minutes pour toi. Un moment de calme, un verre d'eau, tes trois priorités. Gagne ta matinée.",
+  "theme": "demarrer"
+ },
+ "legendes": {
+  "facebook": "Réveil… et tout de suite le téléphone : messages, statuts, actualités, problèmes des autres. Avant même de te lever, ta tête est déjà pleine 📱\n\nEssaie autre chose : les 30 premières minutes pour toi. Une prière ou un moment de calme, un verre d'eau, quelques étirements, tes trois priorités du jour sur un papier.\n\nCeux qui gagnent leur matinée gagnent souvent leur journée.\n\nC'est quoi ta routine du matin ? 👇\n\n👉 Défi du jour : Demain matin, attends 30 minutes avant de toucher ton téléphone, et écris tes trois priorités du jour.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "instagram": "Réveil… et tout de suite le téléphone : messages, statuts, actualités, problèmes des autres. Avant même de te lever, ta tête est déjà pleine 📱\n\nEssaie autre chose : les 30 premières minutes pour toi. Une prière ou un moment de calme, un verre d'eau, quelques étirements, tes trois priorités du jour sur un papier.\n\nCeux qui gagnent leur matinée gagnent souvent leur journée.\n\nC'est quoi ta routine du matin ? 👇\n\n👉 Défi du jour : Demain matin, attends 30 minutes avant de toucher ton téléphone, et écris tes trois priorités du jour.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "telegram": "Réveil… et tout de suite le téléphone : messages, statuts, actualités, problèmes des autres. Avant même de te lever, ta tête est déjà pleine 📱\n\nEssaie autre chose : les 30 premières minutes pour toi. Une prière ou un moment de calme, un verre d'eau, quelques étirements, tes trois priorités du jour sur un papier.\n\nCeux qui gagnent leur matinée gagnent souvent leur journée.\n\nC'est quoi ta routine du matin ? 👇\n\n👉 Défi du jour : Demain matin, attends 30 minutes avant de toucher ton téléphone, et écris tes trois priorités du jour.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "tiktok": "Réveil…\n\n👉 Défi du jour : Demain matin, attends 30 minutes avant de toucher ton téléphone, et écris tes trois priorités du jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "youtube": "Réveil…\n\n👉 Défi du jour : Demain matin, attends 30 minutes avant de toucher ton téléphone, et écris tes trois priorités du jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "threads": "« Ta première heure de la journée décide souvent des autres. Ne la donne pas toute à ton téléphone. »\n\nRéveil… et tout de suite le téléphone : messages, statuts, actualités, problèmes des autres. Avant même de te lever, ta tête est déjà pleine 📱\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Ta première heure de la journée décide souvent des autres. Ne la donne pas toute à ton téléphone.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! C'est l'heure de ta dose de courage, avec Boussole d'Or. Réveil… et tout de suite le téléphone ? Messages, statuts, problèmes des autres. Avant même de te lever, ta tête est pleine. Ta première heure décide souvent de toute ta journée. Garde les trente premières minutes pour toi. Un moment de calme, un verre d'eau, tes trois priorités. Gagne ta matinée. Ton défi du jour : Demain matin, attends 30 minutes avant de toucher ton téléphone, et écris tes trois priorités du jour. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 177478
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 197925
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 43.9,
+   "octets": 527926
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 27.3,
+   "octets": 3031558
+  }
+ },
+ "fabrique": "2026-12-12T09:55:00.900Z"
+}

@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-22",
+ "id": "2026-12-22",
+ "version": "8f768dd21507",
+ "theme": "jeunes",
+ "titre": "Des vacances intelligentes",
+ "etiquette": "mardi · Jeunes & études",
+ "voix": {
+  "mode": "duo",
+  "principale": "Iapetus",
+  "seconde": "Vivienne",
+  "libelle": "Iapetus & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-22",
+  "titre": "Des vacances intelligentes",
+  "phrase": "Les vacances, c'est fait pour se reposer. Mais une heure par jour pour toi peut changer ton trimestre.",
+  "or": "une heure par jour",
+  "legende": "C'est les congés de Noël ! 🎄 Tu as bien mérité de souffler, de dormir et de profiter de la famille.\n\nMais voici une astuce de ceux qui progressent : garder une petite routine. Une heure par jour pour relire tes leçons, lire un livre ou apprendre quelque chose de nouveau.\n\nÀ la rentrée, pendant que les autres se réveillent doucement, toi tu seras déjà prêt.\n\nTu fais quoi de tes vacances ? 👇",
+  "action": "Fixe-toi une heure précise chaque jour des vacances pour réviser ou apprendre, et respecte-la.",
+  "voix": "C'est les vacances ! Tu as bien mérité de souffler. Mais voici l'astuce de ceux qui progressent : garder une heure par jour pour toi. Relire tes leçons, lire un livre, apprendre quelque chose de nouveau. À la rentrée, pendant que les autres se réveillent doucement, toi, tu seras déjà prêt.",
+  "theme": "jeunes"
+ },
+ "legendes": {
+  "facebook": "C'est les congés de Noël ! 🎄 Tu as bien mérité de souffler, de dormir et de profiter de la famille.\n\nMais voici une astuce de ceux qui progressent : garder une petite routine. Une heure par jour pour relire tes leçons, lire un livre ou apprendre quelque chose de nouveau.\n\nÀ la rentrée, pendant que les autres se réveillent doucement, toi tu seras déjà prêt.\n\nTu fais quoi de tes vacances ? 👇\n\n👉 Défi du jour : Fixe-toi une heure précise chaque jour des vacances pour réviser ou apprendre, et respecte-la.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "instagram": "C'est les congés de Noël ! 🎄 Tu as bien mérité de souffler, de dormir et de profiter de la famille.\n\nMais voici une astuce de ceux qui progressent : garder une petite routine. Une heure par jour pour relire tes leçons, lire un livre ou apprendre quelque chose de nouveau.\n\nÀ la rentrée, pendant que les autres se réveillent doucement, toi tu seras déjà prêt.\n\nTu fais quoi de tes vacances ? 👇\n\n👉 Défi du jour : Fixe-toi une heure précise chaque jour des vacances pour réviser ou apprendre, et respecte-la.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "telegram": "C'est les congés de Noël ! 🎄 Tu as bien mérité de souffler, de dormir et de profiter de la famille.\n\nMais voici une astuce de ceux qui progressent : garder une petite routine. Une heure par jour pour relire tes leçons, lire un livre ou apprendre quelque chose de nouveau.\n\nÀ la rentrée, pendant que les autres se réveillent doucement, toi tu seras déjà prêt.\n\nTu fais quoi de tes vacances ? 👇\n\n👉 Défi du jour : Fixe-toi une heure précise chaque jour des vacances pour réviser ou apprendre, et respecte-la.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "tiktok": "C'est les vacances !\n\n👉 Défi du jour : Fixe-toi une heure précise chaque jour des vacances pour réviser ou apprendre, et respecte-la.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "youtube": "C'est les vacances !\n\n👉 Défi du jour : Fixe-toi une heure précise chaque jour des vacances pour réviser ou apprendre, et respecte-la.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "threads": "« Les vacances, c'est fait pour se reposer. Mais une heure par jour pour toi peut changer ton trimestre. »\n\nC'est les congés de Noël ! 🎄 Tu as bien mérité de souffler, de dormir et de profiter de la famille.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Les vacances, c'est fait pour se reposer. Mais une heure par jour pour toi peut changer ton trimestre.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour à toi qui te bats chaque jour. Ici Boussole d'Or. C'est les vacances ! Tu as bien mérité de souffler. Mais voici l'astuce de ceux qui progressent : garder une heure par jour pour toi. Relire tes leçons, lire un livre, apprendre quelque chose de nouveau. À la rentrée, pendant que les autres se réveillent doucement, toi, tu seras déjà prêt. Ton défi du jour : Fixe-toi une heure précise chaque jour des vacances pour réviser ou apprendre, et respecte-la. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 171097
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 195225
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 44.8,
+   "octets": 537957
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 24.7,
+   "octets": 2700162
+  }
+ },
+ "fabrique": "2026-12-05T09:34:56.441Z"
+}

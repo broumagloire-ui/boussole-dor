@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-31",
+ "id": "2026-12-31",
+ "version": "de3efeaea4c0",
+ "theme": "special",
+ "titre": "Tu es encore debout",
+ "etiquette": "31 décembre · Dernier jour de l'année",
+ "voix": {
+  "mode": "solo",
+  "principale": "Aoede",
+  "seconde": null,
+  "libelle": "Aoede"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-31",
+  "theme": "special",
+  "etiquette": "Dernier jour de l'année",
+  "titre": "Tu es encore debout",
+  "phrase": "Cette année ne t'a pas toujours fait de cadeaux. Mais regarde : tu es encore debout. Et ça, c'est une victoire.",
+  "or": "tu es encore debout",
+  "legende": "Dernier jour de 2026 ✨\n\nIl y a eu des larmes, des doutes, des portes fermées. Il y a aussi eu des rires, des rencontres, des petites victoires qu'on oublie trop vite.\n\nAvant de célébrer ce soir, prends un moment pour dire merci : merci pour ce que tu as appris, merci pour ceux qui sont restés, merci d'avoir tenu.\n\nTu es encore debout. On est ensemble pour 2027 !\n\nQuelle est ta plus belle victoire de 2026 ? 👇",
+  "action": "Écris trois choses pour lesquelles tu dis merci à 2026, avant minuit.",
+  "voix": "Dernier jour de l'année. Il y a eu des larmes, des doutes, des portes fermées. Mais aussi des rires et des petites victoires. Cette année ne t'a pas toujours fait de cadeaux. Mais regarde : tu es encore debout. Et ça, c'est une victoire. Dis merci, et prépare-toi. On est ensemble pour la suite.",
+  "tags": [
+   "#BonneAnnee"
+  ]
+ },
+ "legendes": {
+  "facebook": "Dernier jour de 2026 ✨\n\nIl y a eu des larmes, des doutes, des portes fermées. Il y a aussi eu des rires, des rencontres, des petites victoires qu'on oublie trop vite.\n\nAvant de célébrer ce soir, prends un moment pour dire merci : merci pour ce que tu as appris, merci pour ceux qui sont restés, merci d'avoir tenu.\n\nTu es encore debout. On est ensemble pour 2027 !\n\nQuelle est ta plus belle victoire de 2026 ? 👇\n\n👉 Défi du jour : Écris trois choses pour lesquelles tu dis merci à 2026, avant minuit.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BonneAnnee #CoteDIvoire #225",
+  "instagram": "Dernier jour de 2026 ✨\n\nIl y a eu des larmes, des doutes, des portes fermées. Il y a aussi eu des rires, des rencontres, des petites victoires qu'on oublie trop vite.\n\nAvant de célébrer ce soir, prends un moment pour dire merci : merci pour ce que tu as appris, merci pour ceux qui sont restés, merci d'avoir tenu.\n\nTu es encore debout. On est ensemble pour 2027 !\n\nQuelle est ta plus belle victoire de 2026 ? 👇\n\n👉 Défi du jour : Écris trois choses pour lesquelles tu dis merci à 2026, avant minuit.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BonneAnnee #CoteDIvoire #225",
+  "telegram": "Dernier jour de 2026 ✨\n\nIl y a eu des larmes, des doutes, des portes fermées. Il y a aussi eu des rires, des rencontres, des petites victoires qu'on oublie trop vite.\n\nAvant de célébrer ce soir, prends un moment pour dire merci : merci pour ce que tu as appris, merci pour ceux qui sont restés, merci d'avoir tenu.\n\nTu es encore debout. On est ensemble pour 2027 !\n\nQuelle est ta plus belle victoire de 2026 ? 👇\n\n👉 Défi du jour : Écris trois choses pour lesquelles tu dis merci à 2026, avant minuit.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BonneAnnee #CoteDIvoire #225",
+  "tiktok": "Dernier jour de l'année.\n\n👉 Défi du jour : Écris trois choses pour lesquelles tu dis merci à 2026, avant minuit.\n\n#BoussoleDOr #Motivation #BonneAnnee #CoteDIvoire #225",
+  "youtube": "Dernier jour de l'année.\n\n👉 Défi du jour : Écris trois choses pour lesquelles tu dis merci à 2026, avant minuit.\n\n#BoussoleDOr #Motivation #BonneAnnee #CoteDIvoire #225",
+  "threads": "« Cette année ne t'a pas toujours fait de cadeaux. Mais regarde : tu es encore debout. Et ça, c'est une victoire. »\n\nDernier jour de 2026 ✨\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Cette année ne t'a pas toujours fait de cadeaux. Mais regarde : tu es encore debout. Et ça, c'est une victoire.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée. Dernier jour de l'année. Il y a eu des larmes, des doutes, des portes fermées. Mais aussi des rires et des petites victoires. Cette année ne t'a pas toujours fait de cadeaux. Mais regarde : tu es encore debout. Et ça, c'est une victoire. Dis merci, et prépare-toi. On est ensemble pour la suite. Ton défi du jour : Écris trois choses pour lesquelles tu dis merci à 2026, avant minuit. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 179525
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 204810
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 40,
+   "octets": 480592
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 26.1,
+   "octets": 2950443
+  }
+ },
+ "fabrique": "2026-12-06T09:29:38.346Z"
+}

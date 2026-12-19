@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-24",
+ "id": "2026-12-24",
+ "version": "e5cce936da94",
+ "theme": "famille",
+ "titre": "Une place à table",
+ "etiquette": "24 décembre · Veille de Noël",
+ "voix": {
+  "mode": "solo",
+  "principale": "Gacrux",
+  "seconde": null,
+  "libelle": "Gacrux"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-24",
+  "theme": "famille",
+  "etiquette": "Veille de Noël",
+  "titre": "Une place à table",
+  "phrase": "Cette nuit, garde une place à ta table et dans ton cœur pour quelqu'un qui se sent seul.",
+  "or": "quelqu'un qui se sent seul",
+  "legende": "Ce soir, beaucoup de maisons seront pleines de rires… et d'autres seront silencieuses.\n\nUn voisin âgé, un étudiant loin de sa famille, un collègue qui vient de perdre quelqu'un, un ami fâché avec les siens… Noël, c'est aussi pour eux.\n\nUn appel, une assiette partagée, une invitation : ton petit geste peut être leur plus beau cadeau.\n\nÀ qui vas-tu penser ce soir ? 👇",
+  "action": "Appelle ou invite aujourd'hui une personne qui risque de passer les fêtes seule.",
+  "voix": "Ce soir, beaucoup de maisons seront pleines de rires. Et d'autres seront silencieuses. Un voisin âgé, un étudiant loin des siens, un ami en deuil. Cette nuit, garde une place à ta table, et dans ton cœur, pour quelqu'un qui se sent seul. Un appel, une assiette partagée… C'est peut-être son plus beau cadeau.",
+  "tags": [
+   "#Noel"
+  ]
+ },
+ "legendes": {
+  "facebook": "Ce soir, beaucoup de maisons seront pleines de rires… et d'autres seront silencieuses.\n\nUn voisin âgé, un étudiant loin de sa famille, un collègue qui vient de perdre quelqu'un, un ami fâché avec les siens… Noël, c'est aussi pour eux.\n\nUn appel, une assiette partagée, une invitation : ton petit geste peut être leur plus beau cadeau.\n\nÀ qui vas-tu penser ce soir ? 👇\n\n👉 Défi du jour : Appelle ou invite aujourd'hui une personne qui risque de passer les fêtes seule.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #Noel #CoteDIvoire #225",
+  "instagram": "Ce soir, beaucoup de maisons seront pleines de rires… et d'autres seront silencieuses.\n\nUn voisin âgé, un étudiant loin de sa famille, un collègue qui vient de perdre quelqu'un, un ami fâché avec les siens… Noël, c'est aussi pour eux.\n\nUn appel, une assiette partagée, une invitation : ton petit geste peut être leur plus beau cadeau.\n\nÀ qui vas-tu penser ce soir ? 👇\n\n👉 Défi du jour : Appelle ou invite aujourd'hui une personne qui risque de passer les fêtes seule.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #Noel #CoteDIvoire #225",
+  "telegram": "Ce soir, beaucoup de maisons seront pleines de rires… et d'autres seront silencieuses.\n\nUn voisin âgé, un étudiant loin de sa famille, un collègue qui vient de perdre quelqu'un, un ami fâché avec les siens… Noël, c'est aussi pour eux.\n\nUn appel, une assiette partagée, une invitation : ton petit geste peut être leur plus beau cadeau.\n\nÀ qui vas-tu penser ce soir ? 👇\n\n👉 Défi du jour : Appelle ou invite aujourd'hui une personne qui risque de passer les fêtes seule.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Famille #Couple #Noel #CoteDIvoire #225",
+  "tiktok": "Ce soir, beaucoup de maisons seront pleines de rires.\n\n👉 Défi du jour : Appelle ou invite aujourd'hui une personne qui risque de passer les fêtes seule.\n\n#BoussoleDOr #Motivation #Famille #Couple #Noel #CoteDIvoire #225",
+  "youtube": "Ce soir, beaucoup de maisons seront pleines de rires.\n\n👉 Défi du jour : Appelle ou invite aujourd'hui une personne qui risque de passer les fêtes seule.\n\n#BoussoleDOr #Motivation #Famille #Couple #Noel #CoteDIvoire #225",
+  "threads": "« Cette nuit, garde une place à ta table et dans ton cœur pour quelqu'un qui se sent seul. »\n\nCe soir, beaucoup de maisons seront pleines de rires… et d'autres seront silencieuses.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Cette nuit, garde une place à ta table et dans ton cœur pour quelqu'un qui se sent seul.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour à toi qui te bats chaque jour. Ici Boussole d'Or. Ce soir, beaucoup de maisons seront pleines de rires. Et d'autres seront silencieuses. Un voisin âgé, un étudiant loin des siens, un ami en deuil. Cette nuit, garde une place à ta table, et dans ton cœur, pour quelqu'un qui se sent seul. Un appel, une assiette partagée… C'est peut-être son plus beau cadeau. Ton défi du jour : Appelle ou invite aujourd'hui une personne qui risque de passer les fêtes seule. Prends soin de toi, et surtout, ne lâche rien. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 165367
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 184895
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 44,
+   "octets": 529180
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 28.5,
+   "octets": 3133868
+  }
+ },
+ "fabrique": "2026-12-05T09:35:26.223Z"
+}

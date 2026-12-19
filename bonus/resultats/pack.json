@@ -1,0 +1,61 @@
+{
+ "date": null,
+ "id": "resultats",
+ "version": "a22f03b09f2a",
+ "theme": "special",
+ "titre": "Félicitations",
+ "etiquette": "Résultats d'examen",
+ "voix": {
+  "mode": "duo",
+  "principale": "Algieba",
+  "seconde": "Vivienne",
+  "libelle": "Algieba & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "resultats",
+  "theme": "special",
+  "etiquette": "Résultats d'examen",
+  "titre": "Félicitations",
+  "phrase": "Bravo aux admis : votre travail paie ! Et à ceux qui n'ont pas réussi : ce n'est qu'une étape, pas la fin du chemin.",
+  "or": "pas la fin du chemin",
+  "legende": "Félicitations à tous les admis ! 🎓🎉 Vos nuits de révision, vos sacrifices, votre persévérance ont payé. Soyez fiers de vous.\n\nEt à ceux qui n'ont pas eu le résultat espéré : on vous voit. Ça fait mal, et c'est normal. Mais beaucoup de grands parcours sont passés par un échec à un examen. Analysez, reposez-vous, et repartez plus forts.\n\nVotre valeur ne se résume pas à un résultat.\n\nFélicite ou encourage un candidat en commentaire 👇",
+  "action": "Félicite un admis et envoie un message d'encouragement à quelqu'un qui n'a pas réussi cette fois.",
+  "voix": "Félicitations à tous les admis ! Votre travail paie, soyez fiers. Et à ceux qui n'ont pas eu le résultat espéré : ça fait mal, et c'est normal. Mais ce n'est qu'une étape, pas la fin du chemin. Reposez-vous, analysez, et repartez plus forts. Votre valeur ne se résume pas à une note.",
+  "tags": [
+   "#Resultats",
+   "#Felicitations"
+  ]
+ },
+ "legendes": {
+  "facebook": "Félicitations à tous les admis ! 🎓🎉 Vos nuits de révision, vos sacrifices, votre persévérance ont payé. Soyez fiers de vous.\n\nEt à ceux qui n'ont pas eu le résultat espéré : on vous voit. Ça fait mal, et c'est normal. Mais beaucoup de grands parcours sont passés par un échec à un examen. Analysez, reposez-vous, et repartez plus forts.\n\nVotre valeur ne se résume pas à un résultat.\n\nFélicite ou encourage un candidat en commentaire 👇\n\n👉 Défi du jour : Félicite un admis et envoie un message d'encouragement à quelqu'un qui n'a pas réussi cette fois.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Resultats #Felicitations #CoteDIvoire #225",
+  "instagram": "Félicitations à tous les admis ! 🎓🎉 Vos nuits de révision, vos sacrifices, votre persévérance ont payé. Soyez fiers de vous.\n\nEt à ceux qui n'ont pas eu le résultat espéré : on vous voit. Ça fait mal, et c'est normal. Mais beaucoup de grands parcours sont passés par un échec à un examen. Analysez, reposez-vous, et repartez plus forts.\n\nVotre valeur ne se résume pas à un résultat.\n\nFélicite ou encourage un candidat en commentaire 👇\n\n👉 Défi du jour : Félicite un admis et envoie un message d'encouragement à quelqu'un qui n'a pas réussi cette fois.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Resultats #Felicitations #CoteDIvoire #225",
+  "telegram": "Félicitations à tous les admis ! 🎓🎉 Vos nuits de révision, vos sacrifices, votre persévérance ont payé. Soyez fiers de vous.\n\nEt à ceux qui n'ont pas eu le résultat espéré : on vous voit. Ça fait mal, et c'est normal. Mais beaucoup de grands parcours sont passés par un échec à un examen. Analysez, reposez-vous, et repartez plus forts.\n\nVotre valeur ne se résume pas à un résultat.\n\nFélicite ou encourage un candidat en commentaire 👇\n\n👉 Défi du jour : Félicite un admis et envoie un message d'encouragement à quelqu'un qui n'a pas réussi cette fois.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Resultats #Felicitations #CoteDIvoire #225",
+  "tiktok": "Félicitations à tous les admis !\n\n👉 Défi du jour : Félicite un admis et envoie un message d'encouragement à quelqu'un qui n'a pas réussi cette fois.\n\n#BoussoleDOr #Motivation #Resultats #Felicitations #CoteDIvoire #225",
+  "youtube": "Félicitations à tous les admis !\n\n👉 Défi du jour : Félicite un admis et envoie un message d'encouragement à quelqu'un qui n'a pas réussi cette fois.\n\n#BoussoleDOr #Motivation #Resultats #Felicitations #CoteDIvoire #225",
+  "threads": "« Bravo aux admis : votre travail paie ! Et à ceux qui n'ont pas réussi : ce n'est qu'une étape, pas la fin du chemin. »\n\nFélicitations à tous les admis ! 🎓🎉 Vos nuits de révision, vos sacrifices, votre persévérance ont payé. Soyez fiers de vous.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Bravo aux admis : votre travail paie ! Et à ceux qui n'ont pas réussi : ce n'est qu'une étape, pas la fin du chemin.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée. Félicitations à tous les admis ! Votre travail paie, soyez fiers. Et à ceux qui n'ont pas eu le résultat espéré : ça fait mal, et c'est normal. Mais ce n'est qu'une étape, pas la fin du chemin. Reposez-vous, analysez, et repartez plus forts. Votre valeur ne se résume pas à une note. Ton défi du jour : Félicite un admis et envoie un message d'encouragement à quelqu'un qui n'a pas réussi cette fois. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 183349
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 204265
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 37.8,
+   "octets": 454261
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 23.3,
+   "octets": 2545662
+  }
+ },
+ "fabrique": "2026-12-02T11:04:35.042Z"
+}

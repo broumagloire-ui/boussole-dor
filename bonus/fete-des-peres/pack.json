@@ -1,0 +1,60 @@
+{
+ "date": null,
+ "id": "fete-des-peres",
+ "version": "e9dd0870924b",
+ "theme": "special",
+ "titre": "Bonne fête papa",
+ "etiquette": "Fête des pères",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Algenib",
+  "libelle": "Vivienne & Algenib"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "fete-des-peres",
+  "theme": "special",
+  "etiquette": "Fête des pères",
+  "titre": "Bonne fête papa",
+  "phrase": "Un père ne dit pas toujours je t'aime. Souvent, il le dit en travaillant dur pour que tu ne manques de rien.",
+  "or": "en travaillant dur",
+  "legende": "Bonne fête à tous les papas ! 👔❤️\n\nÀ ceux qui partent tôt et rentrent tard, qui cachent leurs soucis pour protéger la famille, qui ne savent pas toujours dire les mots doux mais qui donnent tout.\n\nEt aux pères de cœur : oncles, grands frères, tuteurs, qui ont pris ce rôle avec amour.\n\nUn message pour ton papa ? Écris-le ici 👇",
+  "action": "Dis merci à ton père (ou à un père de cœur) aujourd'hui, avec des mots qu'il n'a peut-être jamais entendus.",
+  "voix": "Bonne fête à tous les papas ! À ceux qui partent tôt et rentrent tard. À ceux qui cachent leurs soucis pour protéger la famille. Un père ne dit pas toujours je t'aime. Souvent, il le dit en travaillant dur pour que tu ne manques de rien. Aujourd'hui, dis-lui merci.",
+  "tags": [
+   "#FeteDesPeres"
+  ]
+ },
+ "legendes": {
+  "facebook": "Bonne fête à tous les papas ! 👔❤️\n\nÀ ceux qui partent tôt et rentrent tard, qui cachent leurs soucis pour protéger la famille, qui ne savent pas toujours dire les mots doux mais qui donnent tout.\n\nEt aux pères de cœur : oncles, grands frères, tuteurs, qui ont pris ce rôle avec amour.\n\nUn message pour ton papa ? Écris-le ici 👇\n\n👉 Défi du jour : Dis merci à ton père (ou à un père de cœur) aujourd'hui, avec des mots qu'il n'a peut-être jamais entendus.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #FeteDesPeres #CoteDIvoire #225",
+  "instagram": "Bonne fête à tous les papas ! 👔❤️\n\nÀ ceux qui partent tôt et rentrent tard, qui cachent leurs soucis pour protéger la famille, qui ne savent pas toujours dire les mots doux mais qui donnent tout.\n\nEt aux pères de cœur : oncles, grands frères, tuteurs, qui ont pris ce rôle avec amour.\n\nUn message pour ton papa ? Écris-le ici 👇\n\n👉 Défi du jour : Dis merci à ton père (ou à un père de cœur) aujourd'hui, avec des mots qu'il n'a peut-être jamais entendus.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #FeteDesPeres #CoteDIvoire #225",
+  "telegram": "Bonne fête à tous les papas ! 👔❤️\n\nÀ ceux qui partent tôt et rentrent tard, qui cachent leurs soucis pour protéger la famille, qui ne savent pas toujours dire les mots doux mais qui donnent tout.\n\nEt aux pères de cœur : oncles, grands frères, tuteurs, qui ont pris ce rôle avec amour.\n\nUn message pour ton papa ? Écris-le ici 👇\n\n👉 Défi du jour : Dis merci à ton père (ou à un père de cœur) aujourd'hui, avec des mots qu'il n'a peut-être jamais entendus.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #FeteDesPeres #CoteDIvoire #225",
+  "tiktok": "Bonne fête à tous les papas !\n\n👉 Défi du jour : Dis merci à ton père (ou à un père de cœur) aujourd'hui, avec des mots qu'il n'a peut-être jamais entendus.\n\n#BoussoleDOr #Motivation #FeteDesPeres #CoteDIvoire #225",
+  "youtube": "Bonne fête à tous les papas !\n\n👉 Défi du jour : Dis merci à ton père (ou à un père de cœur) aujourd'hui, avec des mots qu'il n'a peut-être jamais entendus.\n\n#BoussoleDOr #Motivation #FeteDesPeres #CoteDIvoire #225",
+  "threads": "« Un père ne dit pas toujours je t'aime. Souvent, il le dit en travaillant dur pour que tu ne manques de rien. »\n\nBonne fête à tous les papas ! 👔❤️\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Un père ne dit pas toujours je t'aime. Souvent, il le dit en travaillant dur pour que tu ne manques de rien.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Bonne fête à tous les papas ! À ceux qui partent tôt et rentrent tard. À ceux qui cachent leurs soucis pour protéger la famille. Un père ne dit pas toujours je t'aime. Souvent, il le dit en travaillant dur pour que tu ne manques de rien. Aujourd'hui, dis-lui merci. Ton défi du jour : Dis merci à ton père (ou à un père de cœur) aujourd'hui, avec des mots qu'il n'a peut-être jamais entendus. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 174331
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 193726
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 36,
+   "octets": 432945
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 22.4,
+   "octets": 2419382
+  }
+ },
+ "fabrique": "2026-12-02T11:04:04.053Z"
+}
