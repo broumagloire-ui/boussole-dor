@@ -347,10 +347,23 @@ function enTete(ctx, W, H, etiquette, a) {
   dessinerEmbleme(ctx, x0 + r, y, r);
   motMarque(ctx, x0 + r * 2 + ecart, y, taille, 'gauche');
   if (etiquette) {
-    ctx.font = police(W * 0.022, P.texte, 600);
-    ctx.fillStyle = C.or;
+    const txt = etiquette.toUpperCase();
+    const f = police(W * 0.021, P.texte, 700);
+    ctx.font = f;
+    const esp = W * 0.0045;
+    const largTxt = [...txt].reduce((s, c) => s + ctx.measureText(c).width, 0) + esp * Math.max(0, txt.length - 1);
+    const padX = W * 0.036, hPill = W * 0.062, yPill = y + W * 0.078;
+    const xPill = W / 2 - largTxt / 2 - padX, wPill = largTxt + padX * 2, rPill = hPill / 2;
+    ctx.fillStyle = 'rgba(224,165,38,0.12)';
+    ctx.strokeStyle = 'rgba(224,165,38,0.58)';
+    ctx.lineWidth = Math.max(1.5, W * 0.0022);
+    ctx.beginPath();
+    ctx.roundRect(xPill, yPill - hPill / 2, wPill, hPill, rPill);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = C.orClair;
     ctx.textBaseline = 'middle';
-    texteEspace(ctx, etiquette.toUpperCase(), W / 2, y + W * 0.075, W * 0.005);
+    texteEspace(ctx, txt, W / 2, yPill, esp);
   }
   ctx.restore();
 }
@@ -416,7 +429,22 @@ export function dessinerImageVideo(ctx, W, H, v, t) {
     const a = borne(t / 0.2) * (1 - borne((t - outro) / 0.35));
     if (a > 0) sousTitres(ctx, W, H, v, t, a);
   }
-  // Fin : la phrase du jour, puis la signature et l'appel au partage
+  // Bandeau discret de référence biblique/source pendant le corps de la vidéo
+  if (v.jour.source && t < outro + 0.3) {
+    const aSrc = douce((t - 0.8) / 0.5) * (1 - borne((t - outro) / 0.35));
+    if (aSrc > 0) {
+      ctx.save();
+      ctx.globalAlpha *= aSrc * 0.9;
+      separateur(ctx, W / 2, H * 0.655, W * 0.06);
+      ctx.font = police(W * 0.027, P.texte, 600, 'italic');
+      ctx.fillStyle = C.brume;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('— ' + v.jour.source, W / 2, H * 0.69);
+      ctx.restore();
+    }
+  }
+  // Fin : la phrase du jour, puis la signature et l'appel à l'action
   if (t >= outro) {
     const a = douce((t - outro - 0.15) / 0.6);
     ctx.save();
@@ -438,12 +466,21 @@ export function dessinerImageVideo(ctx, W, H, v, t) {
       dessinerSignature(ctx, W / 2, H * 0.7, W, { alpha: b });
       ctx.save();
       ctx.globalAlpha *= b;
-      ctx.font = police(W * 0.037, P.texte, 600);
+      ctx.font = police(W * 0.033, P.texte, 600);
       ctx.fillStyle = C.orClair;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText("Partage-la à quelqu'un qui en a besoin.", W / 2, H * 0.79);
+      ctx.fillText('Enregistre pour relire. Partage à un proche.', W / 2, H * 0.79);
       ctx.restore();
     }
   }
+  // Barre de progression dorée ultra-fine en bas (favorise la complétion jusqu'à la fin)
+  const prog = borne(t / Math.max(0.1, v.duree));
+  const hBarre = Math.max(6, Math.round(H * 0.004));
+  ctx.save();
+  ctx.fillStyle = 'rgba(224,165,38,0.18)';
+  ctx.fillRect(0, H - hBarre, W, hBarre);
+  ctx.fillStyle = C.or;
+  ctx.fillRect(0, H - hBarre, W * prog, hBarre);
+  ctx.restore();
 }

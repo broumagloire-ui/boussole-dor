@@ -18,7 +18,7 @@ import { etiquette, legende, texteAudio, ajouterJours, aujourdhui, isoDe } from 
 import { TROUPE, voixDuJour, voixDeSecours, segmentsVideo, segmentsAudio, libelleVoix } from '../src/commun/voix.js';
 
 // Augmenter ce numéro quand le dessin ou le montage change : tous les packs seront refaits.
-const VERSION_RENDU = 2;
+const VERSION_RENDU = 3;
 
 const args = process.argv.slice(2);
 const opt = (n, def) => {
