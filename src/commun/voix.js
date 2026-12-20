@@ -5,6 +5,9 @@ import { partiesAudio, ajouterJours } from './calendrier.js';
 // moteur 'edge' : voix Microsoft (gratuites, sans clé) ; moteur 'gemini' : voix Google Gemini (clé gratuite AI Studio).
 // Pour Gemini, « style » est une consigne de ton (en anglais, conseillé par Google même pour un texte français).
 const COACH = 'warm, confident and caring life coach, calm and steady pace';
+const ACCROCHE = 'direct, intriguing and slightly brisk tone, challenging a common belief like opening a sharp short video';
+const VERITE = 'calm, grounded and authoritative narrator, clear deliberate pace, firm conviction without shouting';
+const CHUTE = 'resolute, warm and memorable closing tone, clear pause and emphasis on the final takeaway';
 const GEMINI = 'gemini-3.8-flash-tts';
 export const TROUPE = {
   vivienne: { moteur: 'edge', nom: 'fr-FR-VivienneMultilingualNeural', vitesse: '-6%', hauteur: '+0Hz', genre: 'femme', libelle: 'Vivienne' },
@@ -116,15 +119,18 @@ export function phrases(texte) {
   return (texte.match(/[^.!?…]+[.!?…]+["»]?|[^.!?…]+$/g) || [texte]).map((s) => s.trim()).filter(Boolean);
 }
 
-// Morceaux de la vidéo : accroche (a), cœur du message (b), chute (a)
+// Morceaux de la vidéo : accroche incisive (a), cœur/vérité posée (b), chute mémorable (a)
 export function segmentsVideo(j, v) {
   const ph = phrases(j.voix);
-  if (!v.duo || ph.length < 2) return [{ voix: v.a, texte: j.voix }];
-  if (ph.length === 2) return [{ voix: v.a, texte: ph[0] }, { voix: v.b, texte: ph[1] }];
+  if (!v.duo || ph.length < 2) return [{ voix: v.a, texte: j.voix, style: VERITE }];
+  if (ph.length === 2) return [
+    { voix: v.a, texte: ph[0], style: ACCROCHE },
+    { voix: v.b, texte: ph[1], style: VERITE },
+  ];
   return [
-    { voix: v.a, texte: ph[0] },
-    { voix: v.b, texte: ph.slice(1, -1).join(' ') },
-    { voix: v.a, texte: ph[ph.length - 1] },
+    { voix: v.a, texte: ph[0], style: ACCROCHE },
+    { voix: v.b, texte: ph.slice(1, -1).join(' '), style: VERITE },
+    { voix: v.a, texte: ph[ph.length - 1], style: CHUTE },
   ];
 }
 

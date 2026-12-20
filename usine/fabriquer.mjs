@@ -66,11 +66,12 @@ console.log(`Usine : ${elements.size} élément(s) demandés, ${aFaire.length} �
 
 // 1) Voix : chaque morceau (accroche, message, chute…) est enregistré à part avec sa voix ; le cache évite de refaire
 mkdirSync(CACHE, { recursive: true });
-const tacheDe = (id, texte) => {
+const tacheDe = (id, texte, styleOverride = '') => {
   const v = TROUPE[id];
   if (v.moteur === 'gemini') {
-    const h = sha(['gemini', v.modele, v.nom, v.style, texte].join('|')).slice(0, 16);
-    return { moteur: 'gemini', texte, voix: v.nom, modele: v.modele, style: v.style, audio: path.join(CACHE, 'g-' + h + '.wav'), mots: path.join(CACHE, 'g-' + h + '.json') };
+    const style = styleOverride || v.style;
+    const h = sha(['gemini', v.modele, v.nom, style, texte].join('|')).slice(0, 16);
+    return { moteur: 'gemini', texte, voix: v.nom, modele: v.modele, style, audio: path.join(CACHE, 'g-' + h + '.wav'), mots: path.join(CACHE, 'g-' + h + '.json') };
   }
   const h = sha([v.nom, v.vitesse, v.hauteur, texte].join('|')).slice(0, 16);
   return { moteur: 'edge', texte, voix: v.nom, vitesse: v.vitesse, hauteur: v.hauteur, audio: path.join(CACHE, h + '.mp3'), mp3: path.join(CACHE, h + '.mp3'), mots: path.join(CACHE, h + '.json') };
@@ -85,7 +86,7 @@ const morceaux = {};
 for (const d of aFaire) {
   const { j, v } = elements.get(d);
   morceaux[d] = {
-    video: segmentsVideo(j, v).map((s) => ({ ...s, t: tacheDe(s.voix, s.texte) })),
+    video: segmentsVideo(j, v).map((s) => ({ ...s, t: tacheDe(s.voix, s.texte, s.style) })),
     audio: segmentsAudio(j, v).map((s) => ({ ...s, t: tacheDe(s.voix, s.texte) })),
   };
 }
@@ -144,7 +145,7 @@ function assembler(segs) {
   let t = 0, avant = null;
   for (const s of segs) {
     if (avant !== null) {
-      const pause = avant !== s.voix ? 0.3 : 0.15;
+      const pause = avant !== s.voix ? 0.22 : 0.14;
       parts.push(Buffer.alloc(Math.round(pause * TAUX) * 2));
       t += pause;
     }
