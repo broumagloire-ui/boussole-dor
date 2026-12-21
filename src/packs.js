@@ -11,7 +11,12 @@ export const DERNIER = banque.jours[banque.jours.length - 1].date;
 export const BONUS = banque.bonus;
 export const JOURS = banque.jours;
 export const estBonus = (cle) => cle.startsWith('bonus/');
-export const jourDe = (cle) => (estBonus(cle) ? parBonus.get(cle.slice(6)) : parDate.get(cle));
+export const jourDe = (cle) => {
+  const base = estBonus(cle) ? parBonus.get(cle.slice(6)) : parDate.get(cle);
+  const enCache = telecharges.get(cle)?.jour;
+  if (enCache) return base ? { ...base, ...enCache } : enCache;
+  return base;
+};
 
 // Jour à montrer sur l'écran « Aujourd'hui » (avant le lancement : le premier jour ; après la fin : le dernier)
 export function cleDuJour() {
@@ -31,7 +36,11 @@ export function adresse() {
 // Fichiers déjà disponibles pour une clé (adresses utilisables dans <img>, <video>, <audio>)
 export function medias(cle) {
   const t = telecharges.get(cle);
-  const res = { carre: null, statut: null, video: null, audio: null, chemins: {}, version: t?.version || null, fichiers: t?.fichiers || null };
+  const res = {
+    carre: null, statut: null, video: null, audio: null, chemins: {},
+    version: t?.version || null, fichiers: t?.fichiers || null,
+    jour: t?.jour || null, legendes: t?.legendes || null, texteAudio: t?.texteAudio || null, voix: t?.voix || null,
+  };
   if (t) for (const [k, ch] of Object.entries(t.chemins || {})) { res[k] = urlFichier(ch); res.chemins[k] = ch; }
   return res;
 }
@@ -71,7 +80,10 @@ export async function telecharger(cle, { types = ['carre', 'statut', 'video', 'a
     }
   }
   progres?.('fini', liste.length, liste.length);
-  telecharges.set(cle, { version: p.version, chemins, fichiers: p.fichiers });
+  telecharges.set(cle, {
+    version: p.version, chemins, fichiers: p.fichiers,
+    jour: p.jour || null, legendes: p.legendes || null, texteAudio: p.texteAudio || null, voix: p.voix || null,
+  });
   return medias(cle);
 }
 

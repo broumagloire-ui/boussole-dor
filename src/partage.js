@@ -53,11 +53,14 @@ export function estInstalle(reseau, inst) {
 }
 
 // Texte qui accompagne le partage (et qui est copié)
-export const texteDe = (jour, reseau, format) => (format === 'texte' ? legende(jour, 'statut') : legende(jour, RESEAUX[reseau].legende));
+export const texteDe = (jour, reseau, format, legendesPack = null) => {
+  const cle = format === 'texte' ? 'statut' : RESEAUX[reseau].legende;
+  return legendesPack?.[cle] || legende(jour, cle);
+};
 
 // Partage un format du jour vers un réseau. med = medias(cle) ; renvoie true si l'appli du réseau a été ouverte.
 export async function partager(cle, jour, reseau, format, med) {
-  const texte = texteDe(jour, reseau, format);
+  const texte = texteDe(jour, reseau, format, med?.legendes);
   await copier(texte);
   if (!estNatif) return false; // aperçu sur ordinateur : seulement la copie du texte
   let fichier = null;

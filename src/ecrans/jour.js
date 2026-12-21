@@ -17,7 +17,7 @@ const salut = () => { const h = new Date().getHours(); return h < 12 ? 'Bonjour'
 export async function vueJour(racine, cle, { accueil = false } = {}) {
   const info = accueil ? cleDuJour() : { cle };
   cle = info.cle;
-  const j = jourDe(cle);
+  let j = jourDe(cle);
   if (!j) {
     racine.innerHTML = `<button class="retour" onclick="history.back()">‹ Retour</button><div class="carte centre"><h2>Pas encore de contenu</h2><p class="brume">Ce jour n'est pas encore dans la banque.</p></div>`;
     return;
@@ -27,13 +27,20 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
   const listeReseaux = reg.reseaux.filter((r) => RESEAUX[r]);
   let med = medias(cle);
   let enLigne;
-  // Nom des voix : celui du pack fabriqué s'il est connu (il suit les réglages de l'usine), sinon le calcul local
-  let voixPack = null;
+  // Textes et nom des voix : ceux du pack fabriqué s'ils sont en ligne ou en cache, sinon la banque embarquée
+  let voixPack = med.voix?.libelle || null;
+  let legendesPack = med.legendes || null;
+  let texteAudioPack = med.texteAudio || null;
+  const legendeActive = (reseau) => legendesPack?.[reseau] || legende(j, reseau);
   infosEnLigne(cle).then((p) => {
+    if (!p) return;
     if (enLigne === undefined) enLigne = p;
-    voixPack = p?.voix?.libelle || null;
-    const el = $('[data-voix]', racine);
-    if (el && voixPack) el.textContent = `🎙️ ${voixPack}`;
+    let maj = false;
+    if (p.voix?.libelle && p.voix.libelle !== voixPack) { voixPack = p.voix.libelle; maj = true; }
+    if (p.jour && JSON.stringify(p.jour) !== JSON.stringify(j)) { j = { ...j, ...p.jour }; maj = true; }
+    if (p.legendes) { legendesPack = p.legendes; maj = true; }
+    if (p.texteAudio) texteAudioPack = p.texteAudio;
+    if (maj) rendre();
   }).catch(() => {});
   const inst = await appsInstallees();
   const voirRappels = accueil && estNatif && !(await rappelsAutorises());
@@ -83,12 +90,12 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
       </section>
       <section class="carte">
         <div class="ligne-titre"><h3>Légende</h3><button class="lien" data-copier="facebook">Copier</button></div>
-        <div class="texte-bloc replie" id="legende">${esc(legende(j, 'facebook'))}</div>
+        <div class="texte-bloc replie" id="legende">${esc(legendeActive('facebook'))}</div>
         <button class="lien" data-deplier>Tout afficher ▾</button>
       </section>
       <section class="carte">
         <div class="ligne-titre"><h3>Statut texte</h3><button class="lien" data-copier="statut">Copier</button></div>
-        <div class="texte-bloc">${esc(legende(j, 'statut'))}</div>
+        <div class="texte-bloc">${esc(legendeActive('statut'))}</div>
       </section>
       <section class="carte douce">
         <h3>Défi du jour</h3>
@@ -112,7 +119,7 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
       z.innerHTML = onglet === 'video'
         ? `<div class="apercu vertical"><video controls playsinline preload="metadata" src="${med.video}" ${med.statut ? `poster="${med.statut}"` : ''}></video></div>`
         : `<div class="apercu"><div class="vide" style="padding:22px 16px">${EMBLEME_SVG.replace('class="embleme"', 'class="embleme" style="width:64px;height:64px"')}<audio controls preload="metadata" src="${med.audio}"></audio></div></div>
-           <button class="lien" data-transcription>Texte de l'audio ▾</button><div class="texte-bloc brume petit" id="transcription" hidden>${esc(texteAudio(j))}</div>`;
+           <button class="lien" data-transcription>Texte de l'audio ▾</button><div class="texte-bloc brume petit" id="transcription" hidden>${esc(texteAudioPack || texteAudio(j))}</div>`;
       $('[data-transcription]', z)?.addEventListener('click', () => { $('#transcription', z).hidden = !$('#transcription', z).hidden; });
       return;
     }
@@ -136,8 +143,12 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
     barre.hidden = false;
     try {
       med = await telecharger(cle, { progres: (t, i, n) => { barre.firstElementChild.style.width = `${n ? Math.round((i / n) * 100) : 100}%`; b.textContent = t === 'fini' ? 'Terminé' : `Téléchargement ${i + 1}/${n}…`; } });
+      if (med.jour) j = { ...j, ...med.jour };
+      if (med.legendes) legendesPack = med.legendes;
+      if (med.texteAudio) texteAudioPack = med.texteAudio;
+      if (med.voix?.libelle) voixPack = med.voix.libelle;
       vibrer();
-      afficherMedia();
+      rendre();
     } catch (e) {
       toast(e.message || 'Téléchargement impossible');
       b.disabled = false;
@@ -166,8 +177,10 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
           if ((f === 'video' || f === 'audio') && !med[f]) {
             toast('Téléchargement du pack…', 6000);
             med = await telecharger(cle);
+            if (med.jour) j = { ...j, ...med.jour };
+            if (med.legendes) legendesPack = med.legendes;
           }
-          const ouvert = await partager(cle, j, r, f, med);
+          const ouvert = await partager(cle, j, r, f, { ...med, legendes: legendesPack || med.legendes });
           fermerFeuille();
           publies.marquer(cle, r, true);
           vibrer();
@@ -195,7 +208,7 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
     }));
     $$('[data-reseau]', racine).forEach((b) => b.addEventListener('click', () => feuilleReseau(b.dataset.reseau)));
     $$('[data-copier]', racine).forEach((b) => b.addEventListener('click', async () => {
-      if (await copier(legende(j, b.dataset.copier))) { vibrer(); toast('Copié ✓'); }
+      if (await copier(legendeActive(b.dataset.copier))) { vibrer(); toast('Copié ✓'); }
     }));
     $('[data-deplier]', racine)?.addEventListener('click', (e) => {
       const l = $('#legende', racine);
