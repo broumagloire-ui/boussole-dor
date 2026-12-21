@@ -49,7 +49,10 @@ export function etiquette(j) {
 
 export function hashtags(j) {
   const th = THEMES[j.theme]?.tags || [];
-  return [...new Set([MARQUE.hashtag, '#Motivation', ...th, ...(j.tags || []), '#CoteDIvoire', '#225'])];
+  const base = j.source
+    ? [MARQUE.hashtag, ...th, ...(j.tags || []), '#CoteDIvoire', '#225']
+    : [MARQUE.hashtag, '#Motivation', ...th, ...(j.tags || []), '#CoteDIvoire', '#225'];
+  return [...new Set(base)];
 }
 
 const premierePhrase = (t) => (t.match(/^.+?[.!?…](\s|$)/) || [t])[0].trim();
@@ -57,20 +60,21 @@ const premierePhrase = (t) => (t.match(/^.+?[.!?…](\s|$)/) || [t])[0].trim();
 // Légende adaptée à chaque réseau
 export function legende(j, reseau = 'facebook') {
   const tags = hashtags(j).join(' ');
+  const serie = j.etiquette ? `[${j.etiquette}]` : '';
   const source = j.source ? ` (${j.source})` : '';
   const action = j.action ? `👉 Défi du jour : ${j.action}` : '';
   const signature = `🧭 ${MARQUE.nom} · ${MARQUE.slogan}`;
   switch (reseau) {
     case 'statut': // texte seul (statut WhatsApp, Telegram court)
-      return `${j.phrase}${source}\n\n🧭 ${MARQUE.nom}`;
+      return [serie, `${j.phrase}${source}`, `🧭 ${MARQUE.nom}`].filter(Boolean).join('\n\n');
     case 'tiktok':
     case 'youtube':
     case 'reel':
-      return [premierePhrase(j.voix || j.phrase), action, tags].filter(Boolean).join('\n\n');
+      return [serie, `${premierePhrase(j.voix || j.phrase)}${source}`, 'Enregistre pour relire le texte.', tags].filter(Boolean).join('\n\n');
     case 'threads':
-      return [`« ${j.phrase} »${source}`, j.legende.split('\n\n')[0], signature].join('\n\n').slice(0, 495);
+      return [serie, `« ${j.phrase} »${source}`, j.legende.split('\n\n')[0], signature].filter(Boolean).join('\n\n').slice(0, 495);
     default: // facebook, instagram, telegram, chaîne WhatsApp
-      return [j.legende, action, signature, tags].filter(Boolean).join('\n\n');
+      return [serie, j.legende, action, signature, tags].filter(Boolean).join('\n\n');
   }
 }
 
