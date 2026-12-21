@@ -1,5 +1,5 @@
 // Canvas côté Node (@napi-rs/canvas) avec les polices de la marque enregistrées.
-import { createCanvas, GlobalFonts } from '@napi-rs/canvas';
+import { createCanvas, GlobalFonts, loadImage } from '@napi-rs/canvas';
 import path from 'node:path';
 import { FICHIERS_POLICES } from '../src/commun/marque.js';
 import { RACINE } from './chemins.mjs';
@@ -11,4 +11,4 @@ for (const f of FICHIERS_POLICES) {
   if (!GlobalFonts.registerFromPath(p, f.famille)) throw new Error('Police non chargée : ' + p);
 }
 
-export { createCanvas };
+export { createCanvas, loadImage };

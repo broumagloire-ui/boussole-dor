@@ -263,41 +263,126 @@ export function dessinerSignature(ctx, x, y, W, { compte = MARQUE.compte, slogan
   ctx.restore();
 }
 
+// ——— Décor Cinéma 9:16 (Ken Burns + voile sombre lisible + cadre architectural)
+function dessinerDecor(ctx, W, H, decor, t = 0, duree = 25) {
+  if (!decor) return false;
+  const prog = borne(t / Math.max(1, duree));
+  const zoom = 1.0 + 0.085 * prog;
+  const dw = decor.width || W, dh = decor.height || H;
+  const echelle = Math.max(W / dw, H / dh) * zoom;
+  const rw = dw * echelle, rh = dh * echelle;
+  const dx = (W - rw) / 2 + Math.sin(prog * Math.PI) * W * 0.012;
+  const dy = (H - rh) / 2 - prog * H * 0.022;
+  ctx.save();
+  ctx.drawImage(decor, dx, dy, rw, rh);
+  // Voile cinéma vertical : préserve la texture tout en garantissant un contraste net du texte
+  const v = ctx.createLinearGradient(0, 0, 0, H);
+  v.addColorStop(0, 'rgba(7,12,24,0.84)');
+  v.addColorStop(0.28, 'rgba(7,12,24,0.58)');
+  v.addColorStop(0.55, 'rgba(7,12,24,0.68)');
+  v.addColorStop(1, 'rgba(7,12,24,0.92)');
+  ctx.fillStyle = v;
+  ctx.fillRect(0, 0, W, H);
+  // Vignette radiale périphérique
+  const rad = ctx.createRadialGradient(W * 0.5, H * 0.48, W * 0.18, W * 0.5, H * 0.48, Math.max(W, H) * 0.72);
+  rad.addColorStop(0, 'rgba(0,0,0,0)');
+  rad.addColorStop(1, 'rgba(4,8,16,0.58)');
+  ctx.fillStyle = rad;
+  ctx.fillRect(0, 0, W, H);
+  // Lueur dorée subtile au sol
+  const lueur = ctx.createRadialGradient(W * 0.5, H * 1.05, 0, W * 0.5, H * 1.05, W * 0.85);
+  lueur.addColorStop(0, 'rgba(224,165,38,0.16)');
+  lueur.addColorStop(1, 'rgba(224,165,38,0)');
+  ctx.fillStyle = lueur;
+  ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+  return true;
+}
+
+function cadreCinema(ctx, W, H, alpha = 1) {
+  const m = W * 0.042, c = W * 0.045;
+  ctx.save();
+  ctx.globalAlpha *= alpha;
+  ctx.strokeStyle = 'rgba(224,165,38,0.34)';
+  ctx.lineWidth = Math.max(1.5, W * 0.0018);
+  ctx.strokeRect(m, m, W - 2 * m, H - 2 * m);
+  // Équerres dorées aux 4 coins
+  ctx.strokeStyle = C.or;
+  ctx.lineWidth = Math.max(2.5, W * 0.0032);
+  const coins = [
+    [m, m, 1, 1], [W - m, m, -1, 1],
+    [m, H - m, 1, -1], [W - m, H - m, -1, -1],
+  ];
+  for (const [x, y, sx, sy] of coins) {
+    ctx.beginPath();
+    ctx.moveTo(x, y + sy * c);
+    ctx.lineTo(x, y);
+    ctx.lineTo(x + sx * c, y);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function piluleVerre(ctx, cx, cy, txt, { taille, couleurTexte = C.orClair, fond = 'rgba(10,16,30,0.68)', bordure = 'rgba(224,165,38,0.62)', esp = 0, maxW = 900 } = {}) {
+  const tUpper = String(txt).toUpperCase();
+  let tSize = taille;
+  let largTxt = 0;
+  let e = esp;
+  for (let k = 0; k < 8; k++) {
+    ctx.font = police(tSize, P.texte, 700);
+    largTxt = [...tUpper].reduce((s, ch) => s + ctx.measureText(ch).width, 0) + e * Math.max(0, tUpper.length - 1);
+    if (largTxt + tSize * 2.6 <= maxW) break;
+    tSize *= 0.9;
+    e *= 0.9;
+  }
+  const padX = tSize * 1.35, hPill = tSize * 2.35;
+  const wPill = largTxt + padX * 2, rPill = hPill / 2;
+  ctx.save();
+  ctx.fillStyle = fond;
+  ctx.strokeStyle = bordure;
+  ctx.lineWidth = Math.max(1.8, tSize * 0.09);
+  ctx.beginPath();
+  ctx.roundRect(cx - wPill / 2, cy - hPill / 2, wPill, hPill, rPill);
+  ctx.fill();
+  ctx.stroke();
+  ctx.font = police(tSize, P.texte, 700);
+  ctx.fillStyle = couleurTexte;
+  ctx.textBaseline = 'middle';
+  texteEspace(ctx, tUpper, cx, cy, e);
+  ctx.restore();
+  return { w: wPill, h: hPill };
+}
+
 // ——— Carte du jour (1080×1350 pour les posts, 1080×1920 pour statuts et stories)
 // jour : { phrase, or, source, etiquette (texte déjà prêt) }
-export function dessinerCarte(ctx, W, H, jour, { etiquette = '', compte = MARQUE.compte, graine } = {}) {
+export function dessinerCarte(ctx, W, H, jour, { etiquette = '', compte = MARQUE.compte, graine, decor = null } = {}) {
   const vertical = H / W > 1.5;
-  dessinerFond(ctx, W, H, graine || jour.date || jour.phrase);
-  const m = W * 0.045;
-  ctx.save();
-  ctx.strokeStyle = 'rgba(224,165,38,0.42)';
-  ctx.lineWidth = Math.max(1.5, W * 0.0019);
-  ctx.strokeRect(m, m, W - 2 * m, H - 2 * m);
-  ctx.restore();
-  for (const [cx, cy] of [[m, m], [W - m, m], [m, H - m], [W - m, H - m]]) losange(ctx, cx, cy, W * 0.009, C.or);
-
-  const yEt = vertical ? H * 0.155 : H * 0.11;
-  if (etiquette) {
-    ctx.save();
-    ctx.font = police(W * 0.024, P.texte, 600);
-    ctx.fillStyle = C.or;
-    ctx.textBaseline = 'middle';
-    texteEspace(ctx, etiquette.toUpperCase(), W / 2, yEt, W * 0.0055);
-    ctx.restore();
+  if (!dessinerDecor(ctx, W, H, decor, 0, 1)) {
+    dessinerFond(ctx, W, H, graine || jour.date || jour.phrase);
+  } else {
+    dessinerEtoiles(ctx, W, H, creerEtoiles(W, H, graine || jour.date || jour.phrase, 80));
   }
-  separateur(ctx, W / 2, yEt + W * 0.05, W * 0.1);
+  cadreCinema(ctx, W, H, 1);
 
-  const zoneY = yEt + W * 0.1;
+  const yEt = vertical ? H * 0.145 : H * 0.105;
+  if (etiquette) {
+    piluleVerre(ctx, W / 2, yEt, etiquette, {
+      taille: W * 0.022, esp: W * 0.0042, maxW: W * 0.82,
+    });
+  }
+  separateur(ctx, W / 2, yEt + W * 0.062, W * 0.1);
+
+  const zoneY = yEt + W * 0.105;
   const zoneBas = vertical ? H * 0.74 : H * 0.79;
   const reserveSource = jour.source ? W * 0.09 : 0;
   const res = blocTexte(ctx, decouper(jour.phrase, jour.or), {
-    x: W * 0.12, largeur: W * 0.76, y: zoneY, hauteur: zoneBas - zoneY - reserveSource,
-    tailleMax: W * 0.085, tailleMin: W * 0.04, interligne: 1.3,
+    x: W * 0.11, largeur: W * 0.78, y: zoneY, hauteur: zoneBas - zoneY - reserveSource,
+    tailleMax: W * 0.082, tailleMin: W * 0.04, interligne: 1.3,
   });
   if (jour.source) {
     ctx.save();
-    ctx.font = police(W * 0.03, P.texte, 500, 'italic');
-    ctx.fillStyle = C.brume;
+    ctx.font = police(W * 0.03, P.texte, 600, 'italic');
+    ctx.fillStyle = C.orClair;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.fillText('— ' + jour.source, W / 2, res.bas + W * 0.055);
@@ -306,12 +391,12 @@ export function dessinerCarte(ctx, W, H, jour, { etiquette = '', compte = MARQUE
   dessinerSignature(ctx, W / 2, vertical ? H * 0.835 : H * 0.875, W, { compte });
 }
 
-// ——— Vidéo 9:16
+// ——— Vidéo 9:16 — Cinéma v5 Signature
 // Regroupe les mots chronométrés ({w, d, f} en secondes) en écrans de 1 à 2 lignes.
 export function preparerSousTitres(ctx, mots, W) {
-  const taille = W * 0.077;
+  const taille = W * 0.068;
   ctx.font = police(taille, P.texte, 800);
-  const largeurMax = W * 0.76;
+  const largeurMax = W * 0.78;
   const espace = ctx.measureText(' ').width;
   const segments = [];
   let seg = null, ligne = null;
@@ -341,30 +426,73 @@ export function preparerSousTitres(ctx, mots, W) {
 function enTete(ctx, W, H, etiquette, a) {
   ctx.save();
   ctx.globalAlpha *= a;
-  const y = H * 0.115, taille = W * 0.04, r = W * 0.03, ecart = W * 0.016;
+  const y = H * 0.105, taille = W * 0.038, r = W * 0.028, ecart = W * 0.015;
   const lm = largeurMarque(ctx, taille);
   const x0 = W / 2 - (r * 2 + ecart + lm) / 2;
   dessinerEmbleme(ctx, x0 + r, y, r);
   motMarque(ctx, x0 + r * 2 + ecart, y, taille, 'gauche');
   if (etiquette) {
-    const txt = etiquette.toUpperCase();
-    const f = police(W * 0.021, P.texte, 700);
-    ctx.font = f;
-    const esp = W * 0.0045;
-    const largTxt = [...txt].reduce((s, c) => s + ctx.measureText(c).width, 0) + esp * Math.max(0, txt.length - 1);
-    const padX = W * 0.036, hPill = W * 0.062, yPill = y + W * 0.078;
-    const xPill = W / 2 - largTxt / 2 - padX, wPill = largTxt + padX * 2, rPill = hPill / 2;
-    ctx.fillStyle = 'rgba(224,165,38,0.12)';
-    ctx.strokeStyle = 'rgba(224,165,38,0.58)';
-    ctx.lineWidth = Math.max(1.5, W * 0.0022);
-    ctx.beginPath();
-    ctx.roundRect(xPill, yPill - hPill / 2, wPill, hPill, rPill);
-    ctx.fill();
-    ctx.stroke();
-    ctx.fillStyle = C.orClair;
-    ctx.textBaseline = 'middle';
-    texteEspace(ctx, txt, W / 2, yPill, esp);
+    piluleVerre(ctx, W / 2, y + W * 0.075, etiquette, {
+      taille: W * 0.02, esp: W * 0.004, maxW: W * 0.82,
+    });
   }
+  ctx.restore();
+}
+
+function ecranOuverture(ctx, W, H, v, t) {
+  const fin = v.debutVoix;
+  if (!v.jour.accroche || t >= fin + 0.15) return;
+  const aIn = douce(t / 0.25);
+  const aOut = 1 - borne((t - (fin - 0.22)) / 0.28);
+  const alpha = aIn * aOut;
+  if (alpha <= 0.002) return;
+  const parties = String(v.jour.accroche).split('|').map((s) => typo(s.trim())).filter(Boolean);
+  const l1 = parties[0] || '';
+  const l2 = parties[1] || '';
+  const zoom = 1 + 0.035 * borne(t / Math.max(0.2, fin));
+  ctx.save();
+  ctx.globalAlpha *= alpha;
+  ctx.translate(W / 2, H * 0.49);
+  ctx.scale(zoom, zoom);
+  ctx.translate(-W / 2, -H * 0.49);
+
+  separateur(ctx, W / 2, H * 0.365, W * 0.11, C.or);
+  const maxW = W * 0.82;
+  if (l1) {
+    blocTexte(ctx, decouper(l1, ''), {
+      x: (W - maxW) / 2, largeur: maxW, y: H * 0.39, hauteur: H * 0.11,
+      tailleMax: W * 0.088, tailleMin: W * 0.045, famille: P.titre, poids: 700, couleur: C.ivoire, interligne: 1.15,
+    });
+  }
+  if (l2) {
+    blocTexte(ctx, decouper(l2, l2), {
+      x: (W - maxW) / 2, largeur: maxW, y: H * 0.495, hauteur: H * 0.115,
+      tailleMax: W * 0.092, tailleMin: W * 0.045, famille: P.titre, poids: 700, couleurDore: C.or, italiqueDore: true, interligne: 1.15,
+    });
+  }
+  separateur(ctx, W / 2, H * 0.625, W * 0.09, C.or);
+  if (v.jour.source) {
+    ctx.font = police(W * 0.028, P.texte, 600, 'italic');
+    ctx.fillStyle = C.brume;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('— ' + v.jour.source, W / 2, H * 0.665);
+  }
+  ctx.restore();
+}
+
+function piluleOrateur(ctx, W, H, v, t, alpha) {
+  if (!v.finAccroche || alpha <= 0.002) return;
+  const estVerite = t >= v.finAccroche;
+  const label = estVerite ? 'CE QUI EST ÉCRIT' : 'CE QU’ON CROIT';
+  const couleurTexte = estVerite ? '#FFE39E' : '#FFD3CA';
+  const fond = estVerite ? 'rgba(224,165,38,0.22)' : 'rgba(224,92,68,0.22)';
+  const bordure = estVerite ? 'rgba(224,165,38,0.85)' : 'rgba(224,92,68,0.85)';
+  ctx.save();
+  ctx.globalAlpha *= alpha;
+  piluleVerre(ctx, W / 2, H * 0.355, label, {
+    taille: W * 0.022, couleurTexte, fond, bordure, esp: W * 0.0045, maxW: W * 0.76,
+  });
   ctx.restore();
 }
 
@@ -372,23 +500,21 @@ function sousTitres(ctx, W, H, v, t, alpha) {
   let k = 0;
   v.segments.forEach((s, i) => { if (s.debut - 0.12 <= t) k = i; });
   const seg = v.segments[k];
-  const app = borne((t - (seg.debut - 0.14)) / 0.26);
-  // l'écran précédent s'efface en montant, puis le nouveau apparaît (sans se superposer)
-  if (app < 0.45 && k > 0) segmentSousTitre(ctx, W, H, v, v.segments[k - 1], t, alpha * (1 - app / 0.45), -douce(app / 0.45) * W * 0.03);
-  const aNouveau = k === 0 ? 1 : douce((app - 0.35) / 0.65);
-  segmentSousTitre(ctx, W, H, v, seg, t, alpha * aNouveau, (1 - aNouveau) * W * 0.03);
+  if (!seg) return;
+  const app = borne((t - (seg.debut - 0.14)) / 0.24);
+  if (app < 0.45 && k > 0) segmentSousTitre(ctx, W, H, v, v.segments[k - 1], t, alpha * (1 - app / 0.45), -douce(app / 0.45) * W * 0.026);
+  const aNouveau = k === 0 ? 1 : douce((app - 0.32) / 0.68);
+  segmentSousTitre(ctx, W, H, v, seg, t, alpha * aNouveau, (1 - aNouveau) * W * 0.026);
 }
 
 function segmentSousTitre(ctx, W, H, v, seg, t, alpha, decalage) {
   if (alpha <= 0.002) return;
-  const lh = v.taille * 1.28;
-  let y = H * 0.5 - ((seg.lignes.length - 1) * lh) / 2 + decalage;
-  // un seul mot doré à la fois : le dernier commencé (il reste doré pendant les petites pauses)
+  const lh = v.taille * 1.32;
+  let y = H * 0.515 - ((seg.lignes.length - 1) * lh) / 2 + decalage;
   let courant = null;
   for (const m of seg.mots) if (m.d - 0.03 <= t) courant = m;
   if (courant && t > courant.f + 0.3) courant = null;
   ctx.save();
-  ctx.font = police(v.taille, P.texte, 800);
   ctx.textBaseline = 'middle';
   ctx.textAlign = 'left';
   for (const ligne of seg.lignes) {
@@ -396,17 +522,28 @@ function segmentSousTitre(ctx, W, H, v, seg, t, alpha, decalage) {
     for (const m of ligne.mots) {
       const dit = t >= m.d - 0.03;
       const enCours = courant && m.d === courant.d;
-      ctx.globalAlpha = alpha * (dit ? 1 : 0.4);
+      ctx.globalAlpha = alpha * (dit ? 1 : 0.36);
+      ctx.font = m.dore ? police(v.taille, P.titre, 700, 'italic') : police(v.taille, P.texte, 800);
       if (enCours) {
-        ctx.fillStyle = C.or;
-        ctx.shadowColor = 'rgba(224,165,38,0.6)';
-        ctx.shadowBlur = v.taille * 0.35;
+        ctx.fillStyle = C.orVif;
+        ctx.shadowColor = 'rgba(224,165,38,0.65)';
+        ctx.shadowBlur = v.taille * 0.38;
       } else {
         ctx.fillStyle = m.dore ? C.orClair : C.ivoire;
-        ctx.shadowBlur = 0;
-        ctx.shadowColor = 'rgba(0,0,0,0)';
+        ctx.shadowColor = 'rgba(0,0,0,0.75)';
+        ctx.shadowBlur = v.taille * 0.16;
       }
       ctx.fillText(m.w, x, y);
+      // Soulignement doré animé sous les mots-clés dès qu'ils sont prononcés
+      if (m.dore && dit) {
+        const pSoul = douce((t - m.d) / 0.22);
+        ctx.save();
+        ctx.shadowBlur = 0;
+        ctx.fillStyle = C.or;
+        ctx.globalAlpha = alpha * 0.9;
+        ctx.fillRect(x, y + v.taille * 0.56, m.largeur * pSoul, Math.max(3, v.taille * 0.065));
+        ctx.restore();
+      }
       x += m.largeur + v.espace;
     }
     y += lh;
@@ -414,44 +551,75 @@ function segmentSousTitre(ctx, W, H, v, seg, t, alpha, decalage) {
   ctx.restore();
 }
 
-// v : { fond (canvas statique), etoiles, jour, etiquette, segments, taille, espace, debutVoix, finVoix, duree }
-export function dessinerImageVideo(ctx, W, H, v, t) {
-  ctx.drawImage(v.fond, 0, 0);
-  dessinerEmbleme(ctx, W * 0.5, H * 0.5, W * 0.62, { alpha: 0.045, rotation: t * 0.035, centre: 'rgba(0,0,0,0)' });
-  dessinerEtoiles(ctx, W, H, v.etoiles, t);
-  const outro = v.finVoix + 0.45;
+function carteVerdictFinale(ctx, W, H, v, t, outro) {
+  const a = douce((t - outro - 0.12) / 0.55);
+  if (a <= 0.002) return;
+  const xBox = W * 0.09, wBox = W * 0.82;
+  ctx.save();
+  ctx.globalAlpha *= a;
 
-  // En-tête permanent (marque + thème du jour), présent dès la première image
-  const aTete = douce(t / 0.3) * (1 - borne((t - outro) / 0.4));
-  if (aTete > 0) enTete(ctx, W, H, v.etiquette, aTete);
-  // Sous-titres synchronisés avec la voix
-  if (t < outro + 0.4) {
-    const a = borne(t / 0.2) * (1 - borne((t - outro) / 0.35));
-    if (a > 0) sousTitres(ctx, W, H, v, t, a);
-  }
-  // Bandeau discret de référence biblique/source pendant le corps de la vidéo
-  if (v.jour.source && t < outro + 0.3) {
-    const aSrc = douce((t - 0.8) / 0.5) * (1 - borne((t - outro) / 0.35));
-    if (aSrc > 0) {
-      ctx.save();
-      ctx.globalAlpha *= aSrc * 0.9;
-      separateur(ctx, W / 2, H * 0.655, W * 0.06);
+  if (v.jour.mythe && v.jour.verdict) {
+    // Encadré 1 : CE QU'ON CROIT (barré en rouge animé)
+    const y1 = H * 0.22, h1 = H * 0.165;
+    ctx.fillStyle = 'rgba(42,16,18,0.72)';
+    ctx.strokeStyle = 'rgba(224,92,68,0.62)';
+    ctx.lineWidth = Math.max(2, W * 0.0024);
+    ctx.beginPath();
+    ctx.roundRect(xBox, y1, wBox, h1, W * 0.024);
+    ctx.fill();
+    ctx.stroke();
+    ctx.font = police(W * 0.02, P.texte, 700);
+    ctx.fillStyle = '#F28B77';
+    ctx.textBaseline = 'middle';
+    texteEspace(ctx, 'CE QU’ON CROIT', W / 2, y1 + h1 * 0.22, W * 0.004);
+    const rMythe = blocTexte(ctx, decouper(v.jour.mythe, ''), {
+      x: xBox + W * 0.04, largeur: wBox - W * 0.08, y: y1 + h1 * 0.34, hauteur: h1 * 0.56,
+      tailleMax: W * 0.048, tailleMin: W * 0.03, famille: P.texte, poids: 600, couleur: 'rgba(244,239,230,0.78)', interligne: 1.2,
+    });
+    const pBarre = douce((t - outro - 0.55) / 0.45);
+    if (pBarre > 0) {
+      const yBarre = (rMythe.haut + rMythe.bas) / 2;
+      const mB = W * 0.07;
+      ctx.strokeStyle = '#E05C44';
+      ctx.lineWidth = Math.max(4, W * 0.0055);
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(xBox + mB, yBarre);
+      ctx.lineTo(xBox + mB + (wBox - 2 * mB) * pBarre, yBarre);
+      ctx.stroke();
+    }
+
+    // Encadré 2 : CE QUI EST ÉCRIT (doré lumineux)
+    const a2 = douce((t - outro - 0.45) / 0.5);
+    ctx.globalAlpha = a * a2;
+    const y2 = H * 0.415, h2 = H * 0.225;
+    ctx.fillStyle = 'rgba(22,19,12,0.82)';
+    ctx.strokeStyle = 'rgba(224,165,38,0.85)';
+    ctx.lineWidth = Math.max(2.5, W * 0.003);
+    ctx.beginPath();
+    ctx.roundRect(xBox, y2, wBox, h2, W * 0.024);
+    ctx.fill();
+    ctx.stroke();
+    ctx.font = police(W * 0.021, P.texte, 700);
+    ctx.fillStyle = C.or;
+    ctx.textBaseline = 'middle';
+    texteEspace(ctx, 'CE QUI EST ÉCRIT', W / 2, y2 + h2 * 0.17, W * 0.0045);
+    const reserveSrc = v.jour.source ? h2 * 0.2 : 0;
+    blocTexte(ctx, decouper(v.jour.verdict, v.jour.verdict), {
+      x: xBox + W * 0.045, largeur: wBox - W * 0.09, y: y2 + h2 * 0.26, hauteur: h2 * 0.64 - reserveSrc,
+      tailleMax: W * 0.056, tailleMin: W * 0.032, famille: P.titre, poids: 700, couleurDore: C.orClair, italiqueDore: true, interligne: 1.22,
+    });
+    if (v.jour.source) {
       ctx.font = police(W * 0.027, P.texte, 600, 'italic');
       ctx.fillStyle = C.brume;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText('— ' + v.jour.source, W / 2, H * 0.69);
-      ctx.restore();
+      ctx.fillText('— ' + v.jour.source, W / 2, y2 + h2 * 0.86);
     }
-  }
-  // Fin : la phrase du jour, puis la signature et l'appel à l'action
-  if (t >= outro) {
-    const a = douce((t - outro - 0.15) / 0.6);
-    ctx.save();
-    ctx.globalAlpha *= a;
+  } else {
     separateur(ctx, W / 2, H * 0.27, W * 0.1);
     const res = blocTexte(ctx, decouper(v.jour.phrase, v.jour.or), {
-      x: W * 0.13, largeur: W * 0.74, y: H * 0.3, hauteur: H * 0.32, tailleMax: W * 0.08, tailleMin: W * 0.045,
+      x: W * 0.12, largeur: W * 0.76, y: H * 0.3, hauteur: H * 0.32, tailleMax: W * 0.078, tailleMin: W * 0.042,
     });
     if (v.jour.source) {
       ctx.font = police(W * 0.03, P.texte, 500, 'italic');
@@ -460,23 +628,82 @@ export function dessinerImageVideo(ctx, W, H, v, t) {
       ctx.textBaseline = 'middle';
       ctx.fillText('— ' + v.jour.source, W / 2, res.bas + W * 0.05);
     }
+  }
+  ctx.restore();
+
+  const b = douce((t - outro - 0.95) / 0.55);
+  if (b > 0) {
+    dessinerSignature(ctx, W / 2, H * 0.735, W, { alpha: b });
+    ctx.save();
+    ctx.globalAlpha *= b;
+    ctx.font = police(W * 0.031, P.texte, 600);
+    ctx.fillStyle = C.orClair;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('Enregistre pour relire. Partage à un proche.', W / 2, H * 0.82);
     ctx.restore();
-    const b = douce((t - outro - 1.0) / 0.6);
-    if (b > 0) {
-      dessinerSignature(ctx, W / 2, H * 0.7, W, { alpha: b });
+  }
+}
+
+// v : { fond, decor, etoiles, jour, etiquette, segments, taille, espace, debutVoix, finAccroche, finVoix, duree }
+export function dessinerImageVideo(ctx, W, H, v, t) {
+  if (!dessinerDecor(ctx, W, H, v.decor, t, v.duree)) {
+    ctx.drawImage(v.fond, 0, 0);
+  }
+  dessinerEmbleme(ctx, W * 0.5, H * 0.5, W * 0.58, { alpha: v.decor ? 0.03 : 0.045, rotation: t * 0.035, centre: 'rgba(0,0,0,0)' });
+  dessinerEtoiles(ctx, W, H, v.etoiles, t);
+  cadreCinema(ctx, W, H, 0.9);
+
+  // Flash doré subtil au basculement accroche -> vérité
+  if (v.finAccroche > 0 && t >= v.finAccroche && t < v.finAccroche + 0.38) {
+    const f = 1 - (t - v.finAccroche) / 0.38;
+    ctx.save();
+    ctx.fillStyle = `rgba(224,165,38,${(f * f * 0.16).toFixed(3)})`;
+    ctx.fillRect(0, 0, W, H);
+    ctx.restore();
+  }
+
+  const outro = v.finVoix + 0.45;
+  const aTete = douce(t / 0.25) * (1 - borne((t - outro) / 0.38));
+  if (aTete > 0) enTete(ctx, W, H, v.etiquette, aTete);
+
+  // 1) Couverture d'accroche (0 -> 1.35 s)
+  if (v.jour.accroche && t < v.debutVoix + 0.15) {
+    ecranOuverture(ctx, W, H, v, t);
+  }
+
+  // 2) Corps parlé (pilule dynamique + sous-titres cinétiques + preuve scripturaire)
+  const debutCorps = v.jour.accroche ? v.debutVoix - 0.1 : 0;
+  if (t >= debutCorps && t < outro + 0.4) {
+    const a = borne((t - debutCorps) / 0.24) * (1 - borne((t - outro) / 0.35));
+    if (a > 0) {
+      piluleOrateur(ctx, W, H, v, t, a);
+      sousTitres(ctx, W, H, v, t, a);
+    }
+  }
+  if (v.jour.source && t >= debutCorps + 0.35 && t < outro + 0.3) {
+    const aSrc = douce((t - (debutCorps + 0.35)) / 0.45) * (1 - borne((t - outro) / 0.35));
+    if (aSrc > 0) {
       ctx.save();
-      ctx.globalAlpha *= b;
-      ctx.font = police(W * 0.033, P.texte, 600);
+      ctx.globalAlpha *= aSrc * 0.95;
+      separateur(ctx, W / 2, H * 0.675, W * 0.065);
+      ctx.font = police(W * 0.028, P.texte, 600, 'italic');
       ctx.fillStyle = C.orClair;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText('Enregistre pour relire. Partage à un proche.', W / 2, H * 0.79);
+      ctx.fillText('— ' + v.jour.source, W / 2, H * 0.712);
       ctx.restore();
     }
   }
-  // Barre de progression dorée ultra-fine en bas (favorise la complétion jusqu'à la fin)
+
+  // 3) Outro Verdict Signature
+  if (t >= outro) {
+    carteVerdictFinale(ctx, W, H, v, t, outro);
+  }
+
+  // Barre de progression dorée en bas
   const prog = borne(t / Math.max(0.1, v.duree));
-  const hBarre = Math.max(6, Math.round(H * 0.004));
+  const hBarre = Math.max(6, Math.round(H * 0.0045));
   ctx.save();
   ctx.fillStyle = 'rgba(224,165,38,0.18)';
   ctx.fillRect(0, H - hBarre, W, hBarre);
