@@ -275,18 +275,18 @@ function dessinerDecor(ctx, W, H, decor, t = 0, duree = 25) {
   const dy = (H - rh) / 2 - prog * H * 0.022;
   ctx.save();
   ctx.drawImage(decor, dx, dy, rw, rh);
-  // Voile cinéma vertical : préserve la texture tout en garantissant un contraste net du texte
+  // Voile cinéma vertical : laisse respirer le décor tout en gardant un contraste net
   const v = ctx.createLinearGradient(0, 0, 0, H);
-  v.addColorStop(0, 'rgba(7,12,24,0.84)');
-  v.addColorStop(0.28, 'rgba(7,12,24,0.58)');
-  v.addColorStop(0.55, 'rgba(7,12,24,0.68)');
-  v.addColorStop(1, 'rgba(7,12,24,0.92)');
+  v.addColorStop(0, 'rgba(7,12,24,0.68)');
+  v.addColorStop(0.28, 'rgba(7,12,24,0.34)');
+  v.addColorStop(0.55, 'rgba(7,12,24,0.44)');
+  v.addColorStop(1, 'rgba(7,12,24,0.78)');
   ctx.fillStyle = v;
   ctx.fillRect(0, 0, W, H);
   // Vignette radiale périphérique
-  const rad = ctx.createRadialGradient(W * 0.5, H * 0.48, W * 0.18, W * 0.5, H * 0.48, Math.max(W, H) * 0.72);
+  const rad = ctx.createRadialGradient(W * 0.5, H * 0.48, W * 0.22, W * 0.5, H * 0.48, Math.max(W, H) * 0.76);
   rad.addColorStop(0, 'rgba(0,0,0,0)');
-  rad.addColorStop(1, 'rgba(4,8,16,0.58)');
+  rad.addColorStop(1, 'rgba(4,8,16,0.42)');
   ctx.fillStyle = rad;
   ctx.fillRect(0, 0, W, H);
   // Lueur dorée subtile au sol
@@ -483,14 +483,25 @@ function ecranOuverture(ctx, W, H, v, t) {
 
 function piluleOrateur(ctx, W, H, v, t, alpha) {
   if (!v.finAccroche || alpha <= 0.002) return;
-  const estVerite = t >= v.finAccroche;
-  const label = estVerite ? 'CE QUI EST ÉCRIT' : 'CE QU’ON CROIT';
-  const couleurTexte = estVerite ? '#FFE39E' : '#FFD3CA';
-  const fond = estVerite ? 'rgba(224,165,38,0.22)' : 'rgba(224,92,68,0.22)';
-  const bordure = estVerite ? 'rgba(224,165,38,0.85)' : 'rgba(224,92,68,0.85)';
+  const debutChute = v.finVoix > v.finAccroche + 12 ? v.finVoix - Math.max(6, (v.finVoix - v.debutVoix) * 0.18) : Infinity;
+  let label = 'CE QU’ON CROIT';
+  let couleurTexte = '#FFD3CA';
+  let fond = 'rgba(224,92,68,0.28)';
+  let bordure = 'rgba(224,92,68,0.9)';
+  if (t >= debutChute) {
+    label = 'CE QUE ÇA CHANGE';
+    couleurTexte = '#FFFFFF';
+    fond = 'rgba(224,165,38,0.34)';
+    bordure = 'rgba(244,213,141,0.95)';
+  } else if (t >= v.finAccroche) {
+    label = 'CE QUI EST ÉCRIT';
+    couleurTexte = '#FFE39E';
+    fond = 'rgba(224,165,38,0.24)';
+    bordure = 'rgba(224,165,38,0.88)';
+  }
   ctx.save();
   ctx.globalAlpha *= alpha;
-  piluleVerre(ctx, W / 2, H * 0.355, label, {
+  piluleVerre(ctx, W / 2, H * 0.345, label, {
     taille: W * 0.022, couleurTexte, fond, bordure, esp: W * 0.0045, maxW: W * 0.76,
   });
   ctx.restore();
@@ -667,15 +678,16 @@ export function dessinerImageVideo(ctx, W, H, v, t) {
   const aTete = douce(t / 0.25) * (1 - borne((t - outro) / 0.38));
   if (aTete > 0) enTete(ctx, W, H, v.etiquette, aTete);
 
-  // 1) Couverture d'accroche (0 -> 1.35 s)
-  if (v.jour.accroche && t < v.debutVoix + 0.15) {
+  // 1) Couverture d'accroche seulement s'il y a un vrai délai d'intro
+  const avecCouverture = v.jour.accroche && v.debutVoix >= 0.6;
+  if (avecCouverture && t < v.debutVoix + 0.15) {
     ecranOuverture(ctx, W, H, v, t);
   }
 
-  // 2) Corps parlé (pilule dynamique + sous-titres cinétiques + preuve scripturaire)
-  const debutCorps = v.jour.accroche ? v.debutVoix - 0.1 : 0;
+  // 2) Corps parlé (voix dès 0.12s + pilule dynamique + sous-titres cinétiques)
+  const debutCorps = avecCouverture ? v.debutVoix - 0.1 : 0;
   if (t >= debutCorps && t < outro + 0.4) {
-    const a = borne((t - debutCorps) / 0.24) * (1 - borne((t - outro) / 0.35));
+    const a = borne((t - debutCorps) / 0.18) * (1 - borne((t - outro) / 0.35));
     if (a > 0) {
       piluleOrateur(ctx, W, H, v, t, a);
       sousTitres(ctx, W, H, v, t, a);

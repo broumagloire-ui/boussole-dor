@@ -122,7 +122,9 @@ export function phrases(texte) {
 // Morceaux de la vidéo : accroche incisive (a), cœur/vérité posée (b), chute mémorable (a)
 export function segmentsVideo(j, v) {
   const ph = phrases(j.voix);
-  if (!v.duo || ph.length < 2) return [{ voix: v.a, texte: j.voix, style: VERITE }];
+  const estLong = (j.voix || '').split(/\s+/).filter(Boolean).length >= 90;
+  const enDuo = (v.duo || estLong) && v.a && v.b && v.a !== v.b;
+  if (!enDuo || ph.length < 2) return [{ voix: v.a, texte: j.voix, style: VERITE }];
   if (ph.length === 2) return [
     { voix: v.a, texte: ph[0], style: ACCROCHE },
     { voix: v.b, texte: ph[1], style: VERITE },

@@ -18,7 +18,7 @@ import { etiquette, legende, texteAudio, ajouterJours, aujourdhui, isoDe } from 
 import { TROUPE, voixDuJour, voixDeSecours, segmentsVideo, segmentsAudio, libelleVoix } from '../src/commun/voix.js';
 
 // Augmenter ce numéro quand le dessin ou le montage change : tous les packs seront refaits.
-const VERSION_RENDU = 5;
+const VERSION_RENDU = 6;
 
 const args = process.argv.slice(2);
 const opt = (n, def) => {
@@ -205,19 +205,24 @@ function audio(j, voix, fichier) {
   return duree;
 }
 
-const motsDores = (j) => new Set((j.or || '').split(/\s+/).map((w) => w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')).filter(Boolean));
+const MOTS_VIDES = new Set(['le', 'la', 'les', 'l', 'de', 'du', 'des', 'd', 'un', 'une', 'et', 'ou', 'en', 'a', 'au', 'aux', 'ce', 'cet', 'cette', 'ces', 'qui', 'que', 'qu', 'il', 'ils', 'elle', 'elles', 'sa', 'son', 'ses', 'ne', 'pas', 'plus', 'par', 'pour', 'sur', 'dans', 'avec', 'est', 'sont', 'ont', 'mais', 'si', 'tout', 'tous', 'mon', 'ma', 'mes', 'ton', 'ta', 'tes', 'lui', 'leur', 'te', 'me', 'se', 'y', 'c', 'n', 's', 'on']);
+const normaliserMot = (w) => String(w).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const motsDores = (j) => {
+  const source = Array.isArray(j.motsOr) && j.motsOr.length ? j.motsOr : (j.or || '').split(/\s+/);
+  return new Set(source.map(normaliserMot).filter((m) => m.length >= 3 && !MOTS_VIDES.has(m)));
+};
 
 async function video(j, d, voix, fichier, decor = null) {
   const { largeur: W, hauteur: H, ips, crf } = cfg.video;
   const c = createCanvas(W, H), ctx = c.getContext('2d');
   const fond = createCanvas(W, H);
   dessinerFond(fond.getContext('2d'), W, H, d, { etoiles: false, filigrane: false });
-  const debutVoix = j.accroche ? 1.35 : 0.45;
-  const finAccroche = voix.finAccroche ? debutVoix + voix.finAccroche : 0;
+  const debutVoix = 0.12;
+  const finAccroche = voix.finAccroche ? debutVoix + voix.finAccroche : debutVoix + Math.min(8, Math.max(3.5, voix.duree * 0.22));
   const dores = motsDores(j);
   const mots = voix.mots.map((m) => ({
     ...m, d: m.d + debutVoix, f: m.f + debutVoix,
-    dore: dores.has(m.w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')),
+    dore: dores.has(normaliserMot(m.w)),
   }));
   const st = preparerSousTitres(ctx, mots, W);
   const finVoix = mots[mots.length - 1].f;
