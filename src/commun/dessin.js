@@ -311,7 +311,34 @@ function dessinerDecor(ctx, W, H, decor, t = 0, duree = 25) {
   return true;
 }
 
-function dessinerDecors(ctx, W, H, decors, t = 0, duree = 25) {
+function dessinerDecors(ctx, W, H, decors, t = 0, duree = 25, scenes = null) {
+  if (Array.isArray(scenes) && scenes.length >= 2) {
+    const actives = scenes.filter((s) => s && s.decor);
+    if (actives.length >= 2) {
+      let idx = 0;
+      for (let i = 1; i < actives.length; i++) {
+        if (t >= (actives[i].debut ?? 0) - 0.35) idx = i;
+      }
+      const debA = actives[idx].debut ?? 0;
+      const finA = idx < actives.length - 1 ? actives[idx + 1].debut : duree;
+      const segA = Math.max(1, finA - debA);
+      const progA = borne((t - debA) / segA);
+      const dirA = idx % 2 === 0 ? 1 : -1;
+      dessinerPlanDecor(ctx, W, H, actives[idx].decor, progA, dirA, 1);
+      // Fondu enchaîné fluide de 1,0 s amorcé 0,35 s avant le mot-clé
+      if (idx > 0 && t < debA + 0.65) {
+        const aIn = douce((t - (debA - 0.35)) / 1.0);
+        const debP = actives[idx - 1].debut ?? 0;
+        const segP = Math.max(1, debA - debP);
+        const progP = borne((t - debP) / segP);
+        const dirP = (idx - 1) % 2 === 0 ? 1 : -1;
+        dessinerPlanDecor(ctx, W, H, actives[idx - 1].decor, progP, dirP, 1);
+        dessinerPlanDecor(ctx, W, H, actives[idx].decor, progA, dirA, aIn);
+      }
+      dessinerVoileDecor(ctx, W, H);
+      return true;
+    }
+  }
   const liste = (Array.isArray(decors) ? decors : [decors]).filter(Boolean);
   if (!liste.length) return false;
   if (liste.length === 1) return dessinerDecor(ctx, W, H, liste[0], t, duree);
@@ -690,9 +717,9 @@ function carteVerdictFinale(ctx, W, H, v, t, outro) {
   }
 }
 
-// v : { fond, decor, decors, etoiles, jour, etiquette, segments, taille, espace, debutVoix, finAccroche, finVoix, duree }
+// v : { fond, decor, decors, scenes, etoiles, jour, etiquette, segments, taille, espace, debutVoix, finAccroche, finVoix, duree }
 export function dessinerImageVideo(ctx, W, H, v, t) {
-  const avecDecor = dessinerDecors(ctx, W, H, v.decors?.length ? v.decors : v.decor, t, v.duree);
+  const avecDecor = dessinerDecors(ctx, W, H, v.decors?.length ? v.decors : v.decor, t, v.duree, v.scenes);
   if (!avecDecor) {
     ctx.drawImage(v.fond, 0, 0);
   }
@@ -728,7 +755,13 @@ export function dessinerImageVideo(ctx, W, H, v, t) {
       sousTitres(ctx, W, H, v, t, a);
     }
   }
-  if (v.jour.source && t >= debutCorps + 0.35 && t < outro + 0.3) {
+  let sourceActive = v.jour.source;
+  if (Array.isArray(v.scenes) && v.scenes.length) {
+    for (const s of v.scenes) {
+      if (s && s.source && t >= (s.debut ?? 0) - 0.2) sourceActive = s.source;
+    }
+  }
+  if (sourceActive && t >= debutCorps + 0.35 && t < outro + 0.3) {
     const aSrc = douce((t - (debutCorps + 0.35)) / 0.45) * (1 - borne((t - outro) / 0.35));
     if (aSrc > 0) {
       ctx.save();
@@ -738,7 +771,7 @@ export function dessinerImageVideo(ctx, W, H, v, t) {
       ctx.fillStyle = C.orClair;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
-      ctx.fillText('— ' + v.jour.source, W / 2, H * 0.712);
+      ctx.fillText('— ' + sourceActive, W / 2, H * 0.712);
       ctx.restore();
     }
   }

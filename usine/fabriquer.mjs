@@ -18,7 +18,7 @@ import { etiquette, legende, texteAudio, ajouterJours, aujourdhui, isoDe } from 
 import { TROUPE, voixDuJour, voixDeSecours, segmentsVideo, segmentsAudio, libelleVoix } from '../src/commun/voix.js';
 
 // Augmenter ce numéro quand le dessin ou le montage change : tous les packs seront refaits.
-const VERSION_RENDU = 7;
+const VERSION_RENDU = 8;
 
 const args = process.argv.slice(2);
 const opt = (n, def) => {
@@ -226,6 +226,40 @@ const motsDores = (j) => {
   return new Set(source.map(normaliserMot).filter((m) => m.length >= 3 && !MOTS_VIDES.has(m)));
 };
 
+async function chargerScenes(j) {
+  if (!Array.isArray(j.scenes) || !j.scenes.length) return [];
+  const res = [];
+  for (const s of j.scenes) {
+    const decor = await chargerImageDecor(s.decor);
+    if (decor) res.push({ decor, mot: s.mot || null, source: s.source || null, debut: typeof s.debut === 'number' ? s.debut : null });
+  }
+  return res;
+}
+
+function resoudreScenes(scenesBrutes, mots, duree) {
+  if (!Array.isArray(scenesBrutes) || !scenesBrutes.length) return [];
+  const res = [];
+  let cursor = 0;
+  scenesBrutes.forEach((s, i) => {
+    let debut = i === 0 ? 0 : s.debut;
+    if (debut === null || debut === undefined) {
+      if (s.mot) {
+        const cible = normaliserMot(s.mot);
+        const found = mots.findIndex((m, idx) => idx >= cursor && normaliserMot(m.w) === cible);
+        if (found >= 0) {
+          debut = mots[found].d;
+          cursor = found + 1;
+        }
+      }
+      if (debut === null || debut === undefined) {
+        debut = (duree * i) / scenesBrutes.length;
+      }
+    }
+    res.push({ decor: s.decor, debut, source: s.source || null });
+  });
+  return res.sort((a, b) => a.debut - b.debut);
+}
+
 async function video(j, d, voix, fichier, decors = []) {
   const listeDecors = (Array.isArray(decors) ? decors : [decors]).filter(Boolean);
   const decor = listeDecors[0] || null;
@@ -243,7 +277,8 @@ async function video(j, d, voix, fichier, decors = []) {
   const st = preparerSousTitres(ctx, mots, W);
   const finVoix = mots[mots.length - 1].f;
   const duree = finVoix + 0.45 + 4.6;
-  const v = { fond, decor, decors: listeDecors, etoiles: creerEtoiles(W, H, d, decor ? 110 : 260), jour: j, etiquette: etiquette(j), ...st, debutVoix, finAccroche, finVoix, duree };
+  const scenes = resoudreScenes(await chargerScenes(j), mots, duree);
+  const v = { fond, decor, decors: listeDecors, scenes, etoiles: creerEtoiles(W, H, d, decor ? 110 : 260), jour: j, etiquette: etiquette(j), ...st, debutVoix, finAccroche, finVoix, duree };
   const p = spawn(FFMPEG, ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(ips), '-i', 'pipe:0',
     '-i', voix.wav, '-stream_loop', '-1', '-i', musiqueDe(j), '-filter_complex',
     `[1:a]adelay=${Math.round(debutVoix * 1000)}:all=1,aformat=sample_rates=44100:channel_layouts=stereo[v];` +
