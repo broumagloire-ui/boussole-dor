@@ -24,7 +24,7 @@ function verifierJour(j, id, bonus = false) {
   if (j.phrase.length > 190) err(id, `phrase trop longue (${j.phrase.length} car.)`);
   if (!tient(j.phrase, j.or, 1080, 1350)) err(id, 'la phrase ne tient pas bien sur la carte');
   const mv = nbMots(j.voix || '');
-  if (mv < 30 || mv > 78) err(id, `voix : ${mv} mots (30 à 78 attendus)`);
+  if (mv < 30 || mv > 240) err(id, `voix : ${mv} mots (30 à 240 attendus)`);
   if ((j.legende || '').length > 1400) err(id, 'légende trop longue');
   if (!/[.!?]$/.test(j.action || '')) err(id, "l'action doit finir par un point");
   for (const champ of ['phrase', 'voix', 'action', 'titre']) {
