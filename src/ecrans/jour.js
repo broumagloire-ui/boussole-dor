@@ -110,17 +110,23 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
   async function afficherMedia() {
     const z = $('#zone-media', racine);
     if (!z) return;
+    const majDispo = !!(enLigne?.version && med.version && enLigne.version !== med.version);
+    const bandeauMaj = majDispo
+      ? `<button class="bouton secondaire plein" data-maj-pack style="margin-top:10px">Nouvelle version disponible — Mettre à jour</button>`
+      : '';
     if (onglet === 'carre' || onglet === 'statut') {
       const src = med[onglet] || (await imageCarte(j, onglet));
-      z.innerHTML = `<div class="apercu ${onglet === 'statut' ? 'vertical' : ''}"><img alt="Image du jour" src="${src}"></div>`;
+      z.innerHTML = `<div class="apercu ${onglet === 'statut' ? 'vertical' : ''}"><img alt="Image du jour" src="${src}"></div>${bandeauMaj}`;
+      $('[data-maj-pack]', z)?.addEventListener('click', (e) => lancerTelechargement(z, e.target));
       return;
     }
     if (med[onglet]) {
-      z.innerHTML = onglet === 'video'
+      z.innerHTML = (onglet === 'video'
         ? `<div class="apercu vertical"><video controls playsinline preload="metadata" src="${med.video}" ${med.statut ? `poster="${med.statut}"` : ''}></video></div>`
         : `<div class="apercu"><div class="vide" style="padding:22px 16px">${EMBLEME_SVG.replace('class="embleme"', 'class="embleme" style="width:64px;height:64px"')}<audio controls preload="metadata" src="${med.audio}"></audio></div></div>
-           <button class="lien" data-transcription>Texte de l'audio ▾</button><div class="texte-bloc brume petit" id="transcription" hidden>${esc(texteAudioPack || texteAudio(j))}</div>`;
+           <button class="lien" data-transcription>Texte de l'audio ▾</button><div class="texte-bloc brume petit" id="transcription" hidden>${esc(texteAudioPack || texteAudio(j))}</div>`) + bandeauMaj;
       $('[data-transcription]', z)?.addEventListener('click', () => { $('#transcription', z).hidden = !$('#transcription', z).hidden; });
+      $('[data-maj-pack]', z)?.addEventListener('click', (e) => lancerTelechargement(z, e.target));
       return;
     }
     z.innerHTML = `<div class="apercu"><div class="vide"><p style="margin:0">${onglet === 'video' ? 'La vidéo' : "L'audio"} n'est pas encore sur ton téléphone.</p><p class="petit" id="taille" style="margin:4px 0 0"></p>
@@ -137,12 +143,15 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
     }
   }
 
-  async function lancerTelechargement(z) {
-    const b = $('[data-telecharger]', z), barre = $('.progres', z);
-    b.disabled = true;
-    barre.hidden = false;
+  async function lancerTelechargement(z, btn = null) {
+    const b = btn || $('[data-telecharger]', z), barre = $('.progres', z);
+    if (b) b.disabled = true;
+    if (barre) barre.hidden = false;
     try {
-      med = await telecharger(cle, { progres: (t, i, n) => { barre.firstElementChild.style.width = `${n ? Math.round((i / n) * 100) : 100}%`; b.textContent = t === 'fini' ? 'Terminé' : `Téléchargement ${i + 1}/${n}…`; } });
+      med = await telecharger(cle, { progres: (t, i, n) => {
+        if (barre) barre.firstElementChild.style.width = `${n ? Math.round((i / n) * 100) : 100}%`;
+        if (b) b.textContent = t === 'fini' ? 'Terminé' : `Téléchargement ${i + 1}/${n}…`;
+      } });
       if (med.jour) j = { ...j, ...med.jour };
       if (med.legendes) legendesPack = med.legendes;
       if (med.texteAudio) texteAudioPack = med.texteAudio;
@@ -151,9 +160,8 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
       rendre();
     } catch (e) {
       toast(e.message || 'Téléchargement impossible');
-      b.disabled = false;
-      b.textContent = 'Réessayer';
-      barre.hidden = true;
+      if (b) { b.disabled = false; b.textContent = 'Réessayer'; }
+      if (barre) barre.hidden = true;
     }
   }
 
