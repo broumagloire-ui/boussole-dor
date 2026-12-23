@@ -18,7 +18,7 @@ import { etiquette, legende, texteAudio, ajouterJours, aujourdhui, isoDe } from 
 import { TROUPE, voixDuJour, voixDeSecours, segmentsVideo, segmentsAudio, libelleVoix } from '../src/commun/voix.js';
 
 // Augmenter ce numéro quand le dessin ou le montage change : tous les packs seront refaits.
-const VERSION_RENDU = 6;
+const VERSION_RENDU = 7;
 
 const args = process.argv.slice(2);
 const opt = (n, def) => {
@@ -175,14 +175,28 @@ function fichierDecor(j) {
   if (j.theme === 'foi') return 'fondations.jpg';
   return null;
 }
-async function chargerDecor(j) {
-  const nom = fichierDecor(j);
+async function chargerImageDecor(nom) {
   if (!nom) return null;
   if (decorsCache.has(nom)) return decorsCache.get(nom);
   const chemin = path.join(RACINE, 'marque', 'decors', nom);
   const img = existsSync(chemin) ? await loadImage(chemin) : null;
   decorsCache.set(nom, img);
   return img;
+}
+async function chargerDecor(j) {
+  return chargerImageDecor(fichierDecor(j));
+}
+async function chargerDecors(j) {
+  if (Array.isArray(j.decors) && j.decors.length) {
+    const imgs = [];
+    for (const nom of j.decors) {
+      const img = await chargerImageDecor(nom);
+      if (img) imgs.push(img);
+    }
+    if (imgs.length) return imgs;
+  }
+  const unique = await chargerDecor(j);
+  return unique ? [unique] : [];
 }
 
 const musiqueDe = (j) => path.join(RACINE, 'marque', 'musique', (cfg.musique.parTheme[j.theme] || cfg.musique.defaut) + '.m4a');
@@ -212,7 +226,9 @@ const motsDores = (j) => {
   return new Set(source.map(normaliserMot).filter((m) => m.length >= 3 && !MOTS_VIDES.has(m)));
 };
 
-async function video(j, d, voix, fichier, decor = null) {
+async function video(j, d, voix, fichier, decors = []) {
+  const listeDecors = (Array.isArray(decors) ? decors : [decors]).filter(Boolean);
+  const decor = listeDecors[0] || null;
   const { largeur: W, hauteur: H, ips, crf } = cfg.video;
   const c = createCanvas(W, H), ctx = c.getContext('2d');
   const fond = createCanvas(W, H);
@@ -227,7 +243,7 @@ async function video(j, d, voix, fichier, decor = null) {
   const st = preparerSousTitres(ctx, mots, W);
   const finVoix = mots[mots.length - 1].f;
   const duree = finVoix + 0.45 + 4.6;
-  const v = { fond, decor, etoiles: creerEtoiles(W, H, d, decor ? 110 : 260), jour: j, etiquette: etiquette(j), ...st, debutVoix, finAccroche, finVoix, duree };
+  const v = { fond, decor, decors: listeDecors, etoiles: creerEtoiles(W, H, d, decor ? 110 : 260), jour: j, etiquette: etiquette(j), ...st, debutVoix, finAccroche, finVoix, duree };
   const p = spawn(FFMPEG, ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(ips), '-i', 'pipe:0',
     '-i', voix.wav, '-stream_loop', '-1', '-i', musiqueDe(j), '-filter_complex',
     `[1:a]adelay=${Math.round(debutVoix * 1000)}:all=1,aformat=sample_rates=44100:channel_layouts=stereo[v];` +
@@ -252,12 +268,13 @@ for (const d of aFaire) {
   const dos = path.join(SORTIE, d);
   mkdirSync(dos, { recursive: true });
   const t0 = Date.now();
-  const decor = await chargerDecor(j);
+  const decors = await chargerDecors(j);
+  const decor = decors[0] || null;
   carte(j, d, 1080, 1350, path.join(dos, 'carre.jpg'), decor);
   carte(j, d, 1080, 1920, path.join(dos, 'statut.jpg'), decor);
   const dureeAudio = audio(j, assembler(morceaux[d].audio), path.join(dos, 'audio.mp3'));
   let dureeVideo = null;
-  if (!sansVideo) dureeVideo = await video(j, d, assembler(morceaux[d].video), path.join(dos, 'video.mp4'), decor);
+  if (!sansVideo) dureeVideo = await video(j, d, assembler(morceaux[d].video), path.join(dos, 'video.mp4'), decors);
   const fichiers = { carre: { nom: 'carre.jpg' }, statut: { nom: 'statut.jpg' }, audio: { nom: 'audio.mp3', duree: +dureeAudio.toFixed(1) } };
   if (dureeVideo) fichiers.video = { nom: 'video.mp4', duree: +dureeVideo.toFixed(1) };
   for (const f of Object.values(fichiers)) f.octets = octets(path.join(dos, f.nom));

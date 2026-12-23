@@ -199,6 +199,7 @@
     "phrase": "Ne retiens pas la sueur de celui qui travaille pour toi : donne-lui son salaire le jour même, avant le coucher du soleil.",
     "or": "le jour même",
     "motsOr": ["repousses", "paie", "péché", "salaire", "coucher", "soleil", "pauvre", "crierait", "commandement", "frustrés", "crie", "sueur", "dois"],
+    "decors": ["loi_terre.jpg", "salaire_mains.jpg", "salaire_bible.jpg", "salaire_moisson.jpg", "salaire_paie.jpg"],
     "source": "Deutéronome 24:15",
     "legende": "Tu repousses la paie d'un ouvrier ? Dieu appelle ça un péché.\n\nÀ dix-neuf heures, un ouvrier a posé ses outils. Chez lui, on attend le repas du soir. Pourtant, on lui répond encore : « repasse plus tard, la caisse est serrée ».\n\nDeutéronome 24:15 (LSG) : « Tu lui donneras le salaire de sa journée avant le coucher du soleil; car il est pauvre, et il lui tarde de le recevoir. Sans cela, il crierait à l'Éternel contre toi, et tu te chargerais d'un péché. »\n\nEt Jacques 5:4 (LSG) ajoute : « Voici, le salaire des ouvriers qui ont moissonné vos champs, et dont vous les avez frustrés, crie, et les cris des moissonneurs sont parvenus jusqu'aux oreilles du Seigneur des armées. »\n\nAs-tu déjà dû attendre un salaire qu'on te devait ? 👇",
     "action": "Vérifie aujourd'hui que tu ne dois aucun paiement en retard à un ouvrier, un prestataire ou un fournisseur.",

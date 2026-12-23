@@ -263,18 +263,24 @@ export function dessinerSignature(ctx, x, y, W, { compte = MARQUE.compte, slogan
   ctx.restore();
 }
 
-// ——— Décor Cinéma 9:16 (Ken Burns + voile sombre lisible + cadre architectural)
-function dessinerDecor(ctx, W, H, decor, t = 0, duree = 25) {
-  if (!decor) return false;
-  const prog = borne(t / Math.max(1, duree));
-  const zoom = 1.0 + 0.085 * prog;
+// ——— Décor Cinéma 9:16 (Ken Burns + voile sombre lisible + fondus enchaînés multi-scènes)
+function dessinerPlanDecor(ctx, W, H, decor, prog, direction = 1, alpha = 1) {
+  if (!decor || alpha <= 0.002) return;
+  const p = borne(prog);
+  const zoom = direction > 0 ? 1.0 + 0.09 * p : 1.09 - 0.08 * p;
   const dw = decor.width || W, dh = decor.height || H;
   const echelle = Math.max(W / dw, H / dh) * zoom;
   const rw = dw * echelle, rh = dh * echelle;
-  const dx = (W - rw) / 2 + Math.sin(prog * Math.PI) * W * 0.012;
-  const dy = (H - rh) / 2 - prog * H * 0.022;
+  const dx = (W - rw) / 2 + Math.sin(p * Math.PI) * W * 0.016 * direction;
+  const dy = (H - rh) / 2 + (direction > 0 ? -p : p - 1) * H * 0.022;
   ctx.save();
+  ctx.globalAlpha *= borne(alpha);
   ctx.drawImage(decor, dx, dy, rw, rh);
+  ctx.restore();
+}
+
+function dessinerVoileDecor(ctx, W, H) {
+  ctx.save();
   // Voile cinéma vertical : laisse respirer le décor tout en gardant un contraste net
   const v = ctx.createLinearGradient(0, 0, 0, H);
   v.addColorStop(0, 'rgba(7,12,24,0.68)');
@@ -296,6 +302,34 @@ function dessinerDecor(ctx, W, H, decor, t = 0, duree = 25) {
   ctx.fillStyle = lueur;
   ctx.fillRect(0, 0, W, H);
   ctx.restore();
+}
+
+function dessinerDecor(ctx, W, H, decor, t = 0, duree = 25) {
+  if (!decor) return false;
+  dessinerPlanDecor(ctx, W, H, decor, borne(t / Math.max(1, duree)), 1, 1);
+  dessinerVoileDecor(ctx, W, H);
+  return true;
+}
+
+function dessinerDecors(ctx, W, H, decors, t = 0, duree = 25) {
+  const liste = (Array.isArray(decors) ? decors : [decors]).filter(Boolean);
+  if (!liste.length) return false;
+  if (liste.length === 1) return dessinerDecor(ctx, W, H, liste[0], t, duree);
+  const D = Math.max(1, duree);
+  const seg = D / liste.length;
+  const fondu = Math.min(1.2, seg * 0.25);
+  const idx = Math.min(liste.length - 1, Math.max(0, Math.floor(t / seg)));
+  const local = t - idx * seg;
+  const progA = borne(local / seg);
+  const dirA = idx % 2 === 0 ? 1 : -1;
+  dessinerPlanDecor(ctx, W, H, liste[idx], progA, dirA, 1);
+  if (idx < liste.length - 1 && local > seg - fondu) {
+    const aB = douce((local - (seg - fondu)) / fondu);
+    const progB = borne((local - (seg - fondu)) / seg);
+    const dirB = (idx + 1) % 2 === 0 ? 1 : -1;
+    dessinerPlanDecor(ctx, W, H, liste[idx + 1], progB, dirB, aB);
+  }
+  dessinerVoileDecor(ctx, W, H);
   return true;
 }
 
@@ -656,12 +690,13 @@ function carteVerdictFinale(ctx, W, H, v, t, outro) {
   }
 }
 
-// v : { fond, decor, etoiles, jour, etiquette, segments, taille, espace, debutVoix, finAccroche, finVoix, duree }
+// v : { fond, decor, decors, etoiles, jour, etiquette, segments, taille, espace, debutVoix, finAccroche, finVoix, duree }
 export function dessinerImageVideo(ctx, W, H, v, t) {
-  if (!dessinerDecor(ctx, W, H, v.decor, t, v.duree)) {
+  const avecDecor = dessinerDecors(ctx, W, H, v.decors?.length ? v.decors : v.decor, t, v.duree);
+  if (!avecDecor) {
     ctx.drawImage(v.fond, 0, 0);
   }
-  dessinerEmbleme(ctx, W * 0.5, H * 0.5, W * 0.58, { alpha: v.decor ? 0.03 : 0.045, rotation: t * 0.035, centre: 'rgba(0,0,0,0)' });
+  dessinerEmbleme(ctx, W * 0.5, H * 0.5, W * 0.58, { alpha: avecDecor ? 0.03 : 0.045, rotation: t * 0.035, centre: 'rgba(0,0,0,0)' });
   dessinerEtoiles(ctx, W, H, v.etoiles, t);
   cadreCinema(ctx, W, H, 0.9);
 
