@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-22",
+ "id": "2026-12-22",
+ "version": "15154e072dad",
+ "theme": "sagesse",
+ "titre": "Le riche, Lazare et le cœur trompeur",
+ "etiquette": "22 décembre · Ce mot ne veut pas dire ça",
+ "voix": {
+  "mode": "duo",
+  "principale": "Iapetus",
+  "seconde": "Vivienne",
+  "libelle": "Iapetus & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-22",
+  "theme": "sagesse",
+  "etiquette": "Ce mot ne veut pas dire ça",
+  "titre": "Le riche, Lazare et le cœur trompeur",
+  "accroche": "LA CONSCIENCE EN PAIX ? | REGARDE TA PORTE.",
+  "mythe": "Si mon cœur ne me reproche rien, c'est que je suis juste.",
+  "verdict": "Garde ton cœur plus que toute autre chose : il est tortueux par-dessus tout.",
+  "phrase": "On te répète de suivre ton cœur. L'Écriture ne te demande pas de le suivre : elle te demande de le garder.",
+  "or": "de le garder",
+  "motsOr": [
+   "guide",
+   "reproché",
+   "riche",
+   "pourpre",
+   "lazare",
+   "ulcères",
+   "miettes",
+   "aider",
+   "tranquille",
+   "suivre",
+   "leb",
+   "tortueux",
+   "méchant",
+   "garde",
+   "sources",
+   "porte"
+  ],
+  "decors": [
+   "sens_mots.jpg",
+   "coeur_riche.jpg",
+   "coeur_lazare.jpg",
+   "coeur_miroir.jpg",
+   "coeur_porte.jpg"
+  ],
+  "scenes": [
+   {
+    "decor": "sens_mots.jpg",
+    "source": "Proverbes 4:23"
+   },
+   {
+    "decor": "coeur_riche.jpg",
+    "mot": "luc",
+    "source": "Luc 16:19"
+   },
+   {
+    "decor": "coeur_lazare.jpg",
+    "mot": "lazare",
+    "source": "Luc 16:20-21"
+   },
+   {
+    "decor": "coeur_miroir.jpg",
+    "mot": "jeremie",
+    "source": "Jérémie 17:9"
+   },
+   {
+    "decor": "coeur_porte.jpg",
+    "mot": "garde",
+    "source": "Proverbes 4:23"
+   }
+  ],
+  "source": "Proverbes 4:23",
+  "legende": "Tu crois que ton cœur est un bon guide ? Regarde l'homme riche de Luc 16 qui ne s'est rien reproché.\n\nLuc 16:19-21 (LSG) : « Il y avait un homme riche, qui était vêtu de pourpre et de fin lin, et qui chaque jour menait joyeuse et brillante vie. Un pauvre, nommé Lazare, était couché à sa porte, couvert d'ulcères, et désireux de se rassasier des miettes qui tombaient de la table du riche. »\n\nLe texte ne l'accuse ni de vol ni d'insulte. Mais il passe devant Lazare sans l'aider, la conscience tranquille. Pourquoi ? Parce qu'en hébreu, « leb » (le cœur) désigne le centre de la pensée et de la décision. Et Jérémie 17:9 (LSG) est brutal : « Le cœur est tortueux par-dessus tout, et il est méchant : qui peut le connaître ? »\n\nVoilà pourquoi Proverbes 4:23 (LSG) ordonne : « Garde ton cœur plus que toute autre chose, car de lui viennent les sources de la vie. »\n\nQuelle situation juste devant ta porte ton cœur s'est-il habitué à ne plus voir ? 👇",
+  "action": "Écris aujourd'hui une décision ou une omission que tu justifies par « je ne me reproche rien », et confronte-la au texte biblique.",
+  "voix": "Tu crois que ton cœur est un bon guide ? Écoute l'homme qui ne s'est rien reproché. En Luc, chapitre seize, verset dix-neuf, Jésus parle d'un homme riche, vêtu de pourpre et de fin lin, qui chaque jour menait joyeuse et brillante vie. Le texte ne l'accuse ni de vol ni d'insulte. Mais un pauvre, nommé Lazare, était couché à sa porte, couvert d'ulcères, et désireux de se rassasier des miettes qui tombaient de sa table. Le riche passait devant lui sans aider, la conscience tranquille. Pourquoi ? Parce que l'Écriture ne demande jamais de suivre son cœur. En hébreu, leb désigne la pensée et la décision. Et Jérémie, chapitre dix-sept, verset neuf tranche : le cœur est tortueux par-dessus tout, et il est méchant : qui peut le connaître ? C'est pourquoi Proverbes, chapitre quatre, verset vingt-trois ordonne : garde ton cœur plus que toute autre chose, car de lui viennent les sources de la vie. Ne demande pas à ton cœur si tu es en paix : vérifie ce que tu fais de celui qui est à ta porte.",
+  "tags": [
+   "#SensDesMots",
+   "#Luc16"
+  ]
+ },
+ "legendes": {
+  "facebook": "[Ce mot ne veut pas dire ça]\n\nTu crois que ton cœur est un bon guide ? Regarde l'homme riche de Luc 16 qui ne s'est rien reproché.\n\nLuc 16:19-21 (LSG) : « Il y avait un homme riche, qui était vêtu de pourpre et de fin lin, et qui chaque jour menait joyeuse et brillante vie. Un pauvre, nommé Lazare, était couché à sa porte, couvert d'ulcères, et désireux de se rassasier des miettes qui tombaient de la table du riche. »\n\nLe texte ne l'accuse ni de vol ni d'insulte. Mais il passe devant Lazare sans l'aider, la conscience tranquille. Pourquoi ? Parce qu'en hébreu, « leb » (le cœur) désigne le centre de la pensée et de la décision. Et Jérémie 17:9 (LSG) est brutal : « Le cœur est tortueux par-dessus tout, et il est méchant : qui peut le connaître ? »\n\nVoilà pourquoi Proverbes 4:23 (LSG) ordonne : « Garde ton cœur plus que toute autre chose, car de lui viennent les sources de la vie. »\n\nQuelle situation juste devant ta porte ton cœur s'est-il habitué à ne plus voir ? 👇\n\n👉 Défi du jour : Écris aujourd'hui une décision ou une omission que tu justifies par « je ne me reproche rien », et confronte-la au texte biblique.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #SensDesMots #Luc16 #CoteDIvoire #225",
+  "instagram": "[Ce mot ne veut pas dire ça]\n\nTu crois que ton cœur est un bon guide ? Regarde l'homme riche de Luc 16 qui ne s'est rien reproché.\n\nLuc 16:19-21 (LSG) : « Il y avait un homme riche, qui était vêtu de pourpre et de fin lin, et qui chaque jour menait joyeuse et brillante vie. Un pauvre, nommé Lazare, était couché à sa porte, couvert d'ulcères, et désireux de se rassasier des miettes qui tombaient de la table du riche. »\n\nLe texte ne l'accuse ni de vol ni d'insulte. Mais il passe devant Lazare sans l'aider, la conscience tranquille. Pourquoi ? Parce qu'en hébreu, « leb » (le cœur) désigne le centre de la pensée et de la décision. Et Jérémie 17:9 (LSG) est brutal : « Le cœur est tortueux par-dessus tout, et il est méchant : qui peut le connaître ? »\n\nVoilà pourquoi Proverbes 4:23 (LSG) ordonne : « Garde ton cœur plus que toute autre chose, car de lui viennent les sources de la vie. »\n\nQuelle situation juste devant ta porte ton cœur s'est-il habitué à ne plus voir ? 👇\n\n👉 Défi du jour : Écris aujourd'hui une décision ou une omission que tu justifies par « je ne me reproche rien », et confronte-la au texte biblique.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #SensDesMots #Luc16 #CoteDIvoire #225",
+  "telegram": "[Ce mot ne veut pas dire ça]\n\nTu crois que ton cœur est un bon guide ? Regarde l'homme riche de Luc 16 qui ne s'est rien reproché.\n\nLuc 16:19-21 (LSG) : « Il y avait un homme riche, qui était vêtu de pourpre et de fin lin, et qui chaque jour menait joyeuse et brillante vie. Un pauvre, nommé Lazare, était couché à sa porte, couvert d'ulcères, et désireux de se rassasier des miettes qui tombaient de la table du riche. »\n\nLe texte ne l'accuse ni de vol ni d'insulte. Mais il passe devant Lazare sans l'aider, la conscience tranquille. Pourquoi ? Parce qu'en hébreu, « leb » (le cœur) désigne le centre de la pensée et de la décision. Et Jérémie 17:9 (LSG) est brutal : « Le cœur est tortueux par-dessus tout, et il est méchant : qui peut le connaître ? »\n\nVoilà pourquoi Proverbes 4:23 (LSG) ordonne : « Garde ton cœur plus que toute autre chose, car de lui viennent les sources de la vie. »\n\nQuelle situation juste devant ta porte ton cœur s'est-il habitué à ne plus voir ? 👇\n\n👉 Défi du jour : Écris aujourd'hui une décision ou une omission que tu justifies par « je ne me reproche rien », et confronte-la au texte biblique.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #SensDesMots #Luc16 #CoteDIvoire #225",
+  "tiktok": "[Ce mot ne veut pas dire ça]\n\nTu crois que ton cœur est un bon guide ? (Proverbes 4:23)\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #SensDesMots #Luc16 #CoteDIvoire #225",
+  "youtube": "[Ce mot ne veut pas dire ça]\n\nTu crois que ton cœur est un bon guide ? (Proverbes 4:23)\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #SensDesMots #Luc16 #CoteDIvoire #225",
+  "threads": "[Ce mot ne veut pas dire ça]\n\n« On te répète de suivre ton cœur. L'Écriture ne te demande pas de le suivre : elle te demande de le garder. » (Proverbes 4:23)\n\nTu crois que ton cœur est un bon guide ? Regarde l'homme riche de Luc 16 qui ne s'est rien reproché.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "[Ce mot ne veut pas dire ça]\n\nOn te répète de suivre ton cœur. L'Écriture ne te demande pas de le suivre : elle te demande de le garder. (Proverbes 4:23)\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour à toi qui te bats chaque jour. Ici Boussole d'Or. Tu crois que ton cœur est un bon guide ? Écoute l'homme qui ne s'est rien reproché. En Luc, chapitre seize, verset dix-neuf, Jésus parle d'un homme riche, vêtu de pourpre et de fin lin, qui chaque jour menait joyeuse et brillante vie. Le texte ne l'accuse ni de vol ni d'insulte. Mais un pauvre, nommé Lazare, était couché à sa porte, couvert d'ulcères, et désireux de se rassasier des miettes qui tombaient de sa table. Le riche passait devant lui sans aider, la conscience tranquille. Pourquoi ? Parce que l'Écriture ne demande jamais de suivre son cœur. En hébreu, leb désigne la pensée et la décision. Et Jérémie, chapitre dix-sept, verset neuf tranche : le cœur est tortueux par-dessus tout, et il est méchant : qui peut le connaître ? C'est pourquoi Proverbes, chapitre quatre, verset vingt-trois ordonne : garde ton cœur plus que toute autre chose, car de lui viennent les sources de la vie. Ne demande pas à ton cœur si tu es en paix : vérifie ce que tu fais de celui qui est à ta porte. Ton défi du jour : Écris aujourd'hui une décision ou une omission que tu justifies par « je ne me reproche rien », et confronte-la au texte biblique. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 209232
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 262301
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 91.6,
+   "octets": 1100008
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 71.9,
+   "octets": 22428355
+  }
+ },
+ "fabrique": "2026-12-23T16:50:10.632Z"
+}

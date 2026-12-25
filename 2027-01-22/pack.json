@@ -1,0 +1,57 @@
+{
+ "date": "2027-01-22",
+ "id": "2027-01-22",
+ "version": "41abd8199e09",
+ "theme": "sagesse",
+ "titre": "Celui qui demande",
+ "etiquette": "vendredi · Sagesse & proverbes",
+ "voix": {
+  "mode": "duo",
+  "principale": "Algieba",
+  "seconde": "Gacrux",
+  "libelle": "Algieba & Gacrux"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-22",
+  "titre": "Celui qui demande",
+  "phrase": "Celui qui pose des questions ne s'égare jamais.",
+  "or": "ne s'égare jamais",
+  "source": "Proverbe africain",
+  "legende": "Le voyageur qui demande son chemin arrive à destination. Celui qui refuse de demander, par orgueil, tourne en rond 🧭\n\nDans la vie, c'est pareil. Celui qui demande conseil avant d'investir, qui pose des questions au médecin, qui interroge les anciens avant de se lancer… évite beaucoup d'erreurs.\n\nPoser une question, ce n'est pas avouer qu'on est faible. C'est choisir de ne pas se perdre.\n\nQuel est le meilleur conseil qu'on t'ait donné ? 👇",
+  "action": "Avant ta prochaine décision importante, demande l'avis d'au moins deux personnes d'expérience.",
+  "voix": "Nos anciens disent : celui qui pose des questions ne s'égare jamais. Le voyageur qui demande son chemin arrive. Celui qui refuse de demander, par orgueil, tourne en rond. Demander conseil, ce n'est pas être faible. C'est choisir de ne pas se perdre. Alors, aujourd'hui, ose demander.",
+  "theme": "sagesse"
+ },
+ "legendes": {
+  "facebook": "Le voyageur qui demande son chemin arrive à destination. Celui qui refuse de demander, par orgueil, tourne en rond 🧭\n\nDans la vie, c'est pareil. Celui qui demande conseil avant d'investir, qui pose des questions au médecin, qui interroge les anciens avant de se lancer… évite beaucoup d'erreurs.\n\nPoser une question, ce n'est pas avouer qu'on est faible. C'est choisir de ne pas se perdre.\n\nQuel est le meilleur conseil qu'on t'ait donné ? 👇\n\n👉 Défi du jour : Avant ta prochaine décision importante, demande l'avis d'au moins deux personnes d'expérience.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "instagram": "Le voyageur qui demande son chemin arrive à destination. Celui qui refuse de demander, par orgueil, tourne en rond 🧭\n\nDans la vie, c'est pareil. Celui qui demande conseil avant d'investir, qui pose des questions au médecin, qui interroge les anciens avant de se lancer… évite beaucoup d'erreurs.\n\nPoser une question, ce n'est pas avouer qu'on est faible. C'est choisir de ne pas se perdre.\n\nQuel est le meilleur conseil qu'on t'ait donné ? 👇\n\n👉 Défi du jour : Avant ta prochaine décision importante, demande l'avis d'au moins deux personnes d'expérience.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "telegram": "Le voyageur qui demande son chemin arrive à destination. Celui qui refuse de demander, par orgueil, tourne en rond 🧭\n\nDans la vie, c'est pareil. Celui qui demande conseil avant d'investir, qui pose des questions au médecin, qui interroge les anciens avant de se lancer… évite beaucoup d'erreurs.\n\nPoser une question, ce n'est pas avouer qu'on est faible. C'est choisir de ne pas se perdre.\n\nQuel est le meilleur conseil qu'on t'ait donné ? 👇\n\n👉 Défi du jour : Avant ta prochaine décision importante, demande l'avis d'au moins deux personnes d'expérience.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "tiktok": "Nos anciens disent : celui qui pose des questions ne s'égare jamais. (Proverbe africain)\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "youtube": "Nos anciens disent : celui qui pose des questions ne s'égare jamais. (Proverbe africain)\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Sagesse #ProverbeAfricain #CoteDIvoire #225",
+  "threads": "« Celui qui pose des questions ne s'égare jamais. » (Proverbe africain)\n\nLe voyageur qui demande son chemin arrive à destination. Celui qui refuse de demander, par orgueil, tourne en rond 🧭\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Celui qui pose des questions ne s'égare jamais. (Proverbe africain)\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci. Nos anciens disent : celui qui pose des questions ne s'égare jamais. Le voyageur qui demande son chemin arrive. Celui qui refuse de demander, par orgueil, tourne en rond. Demander conseil, ce n'est pas être faible. C'est choisir de ne pas se perdre. Alors, aujourd'hui, ose demander. Ton défi du jour : Avant ta prochaine décision importante, demande l'avis d'au moins deux personnes d'expérience. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 178734
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 223914
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.6,
+   "octets": 475890
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.5,
+   "octets": 4765426
+  }
+ },
+ "fabrique": "2026-12-23T16:22:26.672Z"
+}

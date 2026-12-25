@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-18",
+ "id": "2027-01-18",
+ "version": "a0798dc96748",
+ "theme": "demarrer",
+ "titre": "Le plus dur d'abord",
+ "etiquette": "lundi · Démarre fort",
+ "voix": {
+  "mode": "duo",
+  "principale": "Despina",
+  "seconde": "Algieba",
+  "libelle": "Despina & Algieba"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-18",
+  "titre": "Le plus dur d'abord",
+  "phrase": "Commence ta journée par la tâche que tu as le moins envie de faire. Le reste te paraîtra léger.",
+  "or": "le moins envie de faire",
+  "legende": "Tu connais ce sentiment : une tâche désagréable qui te suit toute la journée comme une ombre. Un appel difficile, un dossier compliqué, une révision ennuyeuse… 😩\n\nAstuce : fais-la en premier, le matin, quand ton énergie est au maximum. Une fois terminée, tu te sens libéré et fier, et tout le reste devient plus facile.\n\nCette semaine, attaque le plus dur d'abord.\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇",
+  "action": "Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste.",
+  "voix": "Tu connais ce sentiment ? Une tâche désagréable qui te suit toute la journée comme une ombre. Astuce : commence ta journée par la tâche que tu as le moins envie de faire. Le matin, ton énergie est au maximum. Une fois terminée, tu te sens libéré. Et le reste te paraîtra léger.",
+  "theme": "demarrer"
+ },
+ "legendes": {
+  "facebook": "Tu connais ce sentiment : une tâche désagréable qui te suit toute la journée comme une ombre. Un appel difficile, un dossier compliqué, une révision ennuyeuse… 😩\n\nAstuce : fais-la en premier, le matin, quand ton énergie est au maximum. Une fois terminée, tu te sens libéré et fier, et tout le reste devient plus facile.\n\nCette semaine, attaque le plus dur d'abord.\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇\n\n👉 Défi du jour : Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "instagram": "Tu connais ce sentiment : une tâche désagréable qui te suit toute la journée comme une ombre. Un appel difficile, un dossier compliqué, une révision ennuyeuse… 😩\n\nAstuce : fais-la en premier, le matin, quand ton énergie est au maximum. Une fois terminée, tu te sens libéré et fier, et tout le reste devient plus facile.\n\nCette semaine, attaque le plus dur d'abord.\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇\n\n👉 Défi du jour : Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "telegram": "Tu connais ce sentiment : une tâche désagréable qui te suit toute la journée comme une ombre. Un appel difficile, un dossier compliqué, une révision ennuyeuse… 😩\n\nAstuce : fais-la en premier, le matin, quand ton énergie est au maximum. Une fois terminée, tu te sens libéré et fier, et tout le reste devient plus facile.\n\nCette semaine, attaque le plus dur d'abord.\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇\n\n👉 Défi du jour : Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "tiktok": "Tu connais ce sentiment ?\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "youtube": "Tu connais ce sentiment ?\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Motivation #Objectifs #Discipline #CoteDIvoire #225",
+  "threads": "« Commence ta journée par la tâche que tu as le moins envie de faire. Le reste te paraîtra léger. »\n\nTu connais ce sentiment : une tâche désagréable qui te suit toute la journée comme une ombre. Un appel difficile, un dossier compliqué, une révision ennuyeuse… 😩\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Commence ta journée par la tâche que tu as le moins envie de faire. Le reste te paraîtra léger.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour à toi qui te bats chaque jour. Ici Boussole d'Or. Tu connais ce sentiment ? Une tâche désagréable qui te suit toute la journée comme une ombre. Astuce : commence ta journée par la tâche que tu as le moins envie de faire. Le matin, ton énergie est au maximum. Une fois terminée, tu te sens libéré. Et le reste te paraîtra léger. Ton défi du jour : Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 201270
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 221739
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 36.5,
+   "octets": 438274
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.8,
+   "octets": 4703164
+  }
+ },
+ "fabrique": "2026-12-23T16:20:45.689Z"
+}

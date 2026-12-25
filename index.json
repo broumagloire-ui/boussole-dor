@@ -1,0 +1,238 @@
+{
+ "maj": "2026-12-25",
+ "fabrique": "2026-12-25T15:57:01.626Z",
+ "jours": {
+  "2026-12-22": {
+   "version": "15154e072dad",
+   "titre": "Le riche, Lazare et le cœur trompeur",
+   "octets": 23999896
+  },
+  "2026-12-23": {
+   "version": "fe5d27dd8fc4",
+   "titre": "La racine et le fruit",
+   "octets": 10085801
+  },
+  "2026-12-24": {
+   "version": "613f83db4c81",
+   "titre": "Absent de la Torah",
+   "octets": 7550696
+  },
+  "2026-12-25": {
+   "version": "221e55f27153",
+   "titre": "Le test de la liberté",
+   "octets": 5914813
+  },
+  "2026-12-26": {
+   "version": "069a5f17bee3",
+   "titre": "Ne touche pas aux bornes",
+   "octets": 9806478
+  },
+  "2026-12-27": {
+   "version": "bfe72d8e6832",
+   "titre": "Le rite ne remplace pas la justice",
+   "octets": 10894798
+  },
+  "2026-12-28": {
+   "version": "b9eae9b011af",
+   "titre": "Laisse la gerbe oubliée",
+   "octets": 9725994
+  },
+  "2026-12-29": {
+   "version": "a4cf4e91df01",
+   "titre": "La douceur n'est pas la faiblesse",
+   "octets": 6391717
+  },
+  "2026-12-30": {
+   "version": "f5e73fed58b3",
+   "titre": "Prophète ou JE SUIS ?",
+   "octets": 11409594
+  },
+  "2026-12-31": {
+   "version": "965a91308067",
+   "titre": "La dîme de dix pour cent",
+   "octets": 7626332
+  },
+  "2027-01-01": {
+   "version": "c9fbfff4203d",
+   "titre": "Si Dieu le veut",
+   "octets": 10311192
+  },
+  "2027-01-02": {
+   "version": "4f839a282945",
+   "titre": "Ne muselle pas le bœuf",
+   "octets": 10189322
+  },
+  "2027-01-03": {
+   "version": "9efa64eb0c23",
+   "titre": "La vraie famille de Jésus",
+   "octets": 10650769
+  },
+  "2027-01-04": {
+   "version": "928ffed5554a",
+   "titre": "Un horaire, pas un vœu",
+   "octets": 5652781
+  },
+  "2027-01-05": {
+   "version": "112b8e35d9f1",
+   "titre": "Le deuxième trimestre",
+   "octets": 3515863
+  },
+  "2027-01-06": {
+   "version": "385239cf39bb",
+   "titre": "Compte ton argent",
+   "octets": 7771718
+  },
+  "2027-01-07": {
+   "version": "0c78dbda6700",
+   "titre": "Un rêve à deux",
+   "octets": 3999658
+  },
+  "2027-01-08": {
+   "version": "4b14fa3dc6bc",
+   "titre": "Un seul doigt",
+   "octets": 6039758
+  },
+  "2027-01-09": {
+   "version": "8a8dbc085b7d",
+   "titre": "Ta santé n'attend pas",
+   "octets": 3381857
+  },
+  "2027-01-10": {
+   "version": "f2dd06b1e62c",
+   "titre": "Confie-toi",
+   "octets": 9398366
+  },
+  "2027-01-11": {
+   "version": "83e6f25fc213",
+   "titre": "La première heure",
+   "octets": 5660668
+  },
+  "2027-01-12": {
+   "version": "d097376c9fc8",
+   "titre": "Choisir sa voie",
+   "octets": 3791119
+  },
+  "2027-01-13": {
+   "version": "4644f24c8139",
+   "titre": "Ton réseau, ta richesse",
+   "octets": 8381966
+  },
+  "2027-01-14": {
+   "version": "715dff81379a",
+   "titre": "Appelle tes parents",
+   "octets": 3863920
+  },
+  "2027-01-15": {
+   "version": "2396cdc0eb41",
+   "titre": "Pas un seul toit",
+   "octets": 5475301
+  },
+  "2027-01-16": {
+   "version": "7ac652cd03f9",
+   "titre": "Trois mercis",
+   "octets": 3957233
+  },
+  "2027-01-17": {
+   "version": "e22bdb56e11c",
+   "titre": "Comme les aigles",
+   "octets": 9461288
+  },
+  "2027-01-18": {
+   "version": "a0798dc96748",
+   "titre": "Le plus dur d'abord",
+   "octets": 5564447
+  },
+  "2027-01-19": {
+   "version": "6de5f8a21365",
+   "titre": "Ose lever la main",
+   "octets": 3470457
+  },
+  "2027-01-20": {
+   "version": "8dac2a8829f9",
+   "titre": "Ose ton juste prix",
+   "octets": 7937280
+  },
+  "2027-01-21": {
+   "version": "21e81c6b2c53",
+   "titre": "Parler sans blesser",
+   "octets": 3716158
+  },
+  "2027-01-22": {
+   "version": "41abd8199e09",
+   "titre": "Celui qui demande",
+   "octets": 5643964
+  },
+  "2027-01-23": {
+   "version": "fe417cf993b4",
+   "titre": "Arrête de te comparer",
+   "octets": 3767566
+  },
+  "2027-01-24": {
+   "version": "5df28faf6054",
+   "titre": "Je vous donnerai du repos",
+   "octets": 10044053
+  }
+ },
+ "bonus": {
+  "aid-el-fitr": {
+   "version": "38850248d163",
+   "titre": "Aïd Moubarak",
+   "octets": 3856684
+  },
+  "anniversaire": {
+   "version": "86099cd3650b",
+   "titre": "Joyeux anniversaire",
+   "octets": 3329013
+  },
+  "fete-des-meres": {
+   "version": "c8ec48dd7d26",
+   "titre": "Bonne fête maman",
+   "octets": 3374362
+  },
+  "fete-des-peres": {
+   "version": "7b90ffe0997c",
+   "titre": "Bonne fête papa",
+   "octets": 3281149
+  },
+  "independance": {
+   "version": "00dcc09f6272",
+   "titre": "Bonne fête Côte d'Ivoire",
+   "octets": 3570352
+  },
+  "paix": {
+   "version": "a7982e14ec01",
+   "titre": "La paix commence chez toi",
+   "octets": 3368602
+  },
+  "paques": {
+   "version": "2553e69f13fd",
+   "titre": "Joyeuses Pâques",
+   "octets": 3576130
+  },
+  "ramadan": {
+   "version": "17b52370ac35",
+   "titre": "Bon Ramadan",
+   "octets": 3677421
+  },
+  "resultats": {
+   "version": "3bb2f6b30e17",
+   "titre": "Félicitations",
+   "octets": 3313152
+  },
+  "soutien": {
+   "version": "10478f2c8c9b",
+   "titre": "Tu n'es pas seul",
+   "octets": 3295495
+  },
+  "tabaski": {
+   "version": "b3f042598677",
+   "titre": "Bonne fête de Tabaski",
+   "octets": 3433849
+  },
+  "veille-examen": {
+   "version": "137ff488f512",
+   "titre": "Courage aux candidats",
+   "octets": 3687490
+  }
+ }
+}

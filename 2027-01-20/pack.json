@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-20",
+ "id": "2027-01-20",
+ "version": "8dac2a8829f9",
+ "theme": "business",
+ "titre": "Ose ton juste prix",
+ "etiquette": "mercredi · Business & argent",
+ "voix": {
+  "mode": "solo",
+  "principale": "Despina",
+  "seconde": null,
+  "libelle": "Despina"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-20",
+  "titre": "Ose ton juste prix",
+  "phrase": "Si tu vends trop bas pour plaire à tout le monde, tu travailles beaucoup pour gagner peu. Ton travail a une valeur.",
+  "or": "Ton travail a une valeur",
+  "legende": "Beaucoup d'entrepreneurs cassent leurs prix par peur de perdre le client. Résultat : beaucoup de travail, beaucoup de fatigue… et presque pas de bénéfice 😓\n\nCalcule ce que te coûte vraiment ton produit ou ton service : matière, transport, temps, électricité, ton salaire. Ensuite seulement, fixe ton prix.\n\nLe bon client paie la qualité. Celui qui ne cherche que le moins cher partira de toute façon dès qu'il trouvera moins cher ailleurs.\n\nAs-tu déjà calculé ton vrai coût de revient ? 👇",
+  "action": "Calcule le vrai coût d'un de tes produits ou services, ton temps compris, et vérifie si ton prix te rapporte vraiment.",
+  "voix": "Tu casses tes prix par peur de perdre le client ? Attention. Si tu vends trop bas pour plaire à tout le monde, tu travailles beaucoup pour gagner peu. Calcule ce que ça te coûte vraiment, ton temps compris. Puis fixe ton prix. Le bon client paie la qualité. Ton travail a une valeur.",
+  "theme": "business"
+ },
+ "legendes": {
+  "facebook": "Beaucoup d'entrepreneurs cassent leurs prix par peur de perdre le client. Résultat : beaucoup de travail, beaucoup de fatigue… et presque pas de bénéfice 😓\n\nCalcule ce que te coûte vraiment ton produit ou ton service : matière, transport, temps, électricité, ton salaire. Ensuite seulement, fixe ton prix.\n\nLe bon client paie la qualité. Celui qui ne cherche que le moins cher partira de toute façon dès qu'il trouvera moins cher ailleurs.\n\nAs-tu déjà calculé ton vrai coût de revient ? 👇\n\n👉 Défi du jour : Calcule le vrai coût d'un de tes produits ou services, ton temps compris, et vérifie si ton prix te rapporte vraiment.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "instagram": "Beaucoup d'entrepreneurs cassent leurs prix par peur de perdre le client. Résultat : beaucoup de travail, beaucoup de fatigue… et presque pas de bénéfice 😓\n\nCalcule ce que te coûte vraiment ton produit ou ton service : matière, transport, temps, électricité, ton salaire. Ensuite seulement, fixe ton prix.\n\nLe bon client paie la qualité. Celui qui ne cherche que le moins cher partira de toute façon dès qu'il trouvera moins cher ailleurs.\n\nAs-tu déjà calculé ton vrai coût de revient ? 👇\n\n👉 Défi du jour : Calcule le vrai coût d'un de tes produits ou services, ton temps compris, et vérifie si ton prix te rapporte vraiment.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "telegram": "Beaucoup d'entrepreneurs cassent leurs prix par peur de perdre le client. Résultat : beaucoup de travail, beaucoup de fatigue… et presque pas de bénéfice 😓\n\nCalcule ce que te coûte vraiment ton produit ou ton service : matière, transport, temps, électricité, ton salaire. Ensuite seulement, fixe ton prix.\n\nLe bon client paie la qualité. Celui qui ne cherche que le moins cher partira de toute façon dès qu'il trouvera moins cher ailleurs.\n\nAs-tu déjà calculé ton vrai coût de revient ? 👇\n\n👉 Défi du jour : Calcule le vrai coût d'un de tes produits ou services, ton temps compris, et vérifie si ton prix te rapporte vraiment.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "tiktok": "Tu casses tes prix par peur de perdre le client ?\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "youtube": "Tu casses tes prix par peur de perdre le client ?\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Motivation #Entrepreneuriat #Business #CoteDIvoire #225",
+  "threads": "« Si tu vends trop bas pour plaire à tout le monde, tu travailles beaucoup pour gagner peu. Ton travail a une valeur. »\n\nBeaucoup d'entrepreneurs cassent leurs prix par peur de perdre le client. Résultat : beaucoup de travail, beaucoup de fatigue… et presque pas de bénéfice 😓\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Si tu vends trop bas pour plaire à tout le monde, tu travailles beaucoup pour gagner peu. Ton travail a une valeur.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Tu casses tes prix par peur de perdre le client ? Attention. Si tu vends trop bas pour plaire à tout le monde, tu travailles beaucoup pour gagner peu. Calcule ce que ça te coûte vraiment, ton temps compris. Puis fixe ton prix. Le bon client paie la qualité. Ton travail a une valeur. Ton défi du jour : Calcule le vrai coût d'un de tes produits ou services, ton temps compris, et vérifie si ton prix te rapporte vraiment. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 270260
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 337765
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.9,
+   "octets": 479965
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 23.9,
+   "octets": 6849290
+  }
+ },
+ "fabrique": "2026-12-23T16:21:36.189Z"
+}

@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-19",
+ "id": "2027-01-19",
+ "version": "6de5f8a21365",
+ "theme": "jeunes",
+ "titre": "Ose lever la main",
+ "etiquette": "mardi · Jeunes & études",
+ "voix": {
+  "mode": "solo",
+  "principale": "Iapetus",
+  "seconde": null,
+  "libelle": "Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-19",
+  "titre": "Ose lever la main",
+  "phrase": "La question que tu n'oses pas poser, la moitié de la classe se la pose aussi.",
+  "or": "la moitié de la classe",
+  "legende": "Tu n'as pas compris l'exercice, mais tu n'oses pas lever la main. Peur qu'on se moque, peur de paraître bête 😶\n\nPourtant, la question que tu n'oses pas poser, beaucoup d'autres se la posent aussi. Et ceux qui demandent finissent par comprendre, pendant que les autres restent bloqués.\n\nLa confiance en soi se construit comme un muscle : un petit effort à la fois. Aujourd'hui, une question. Demain, un exposé.\n\nQu'est-ce qui t'empêche de prendre la parole en classe ? 👇",
+  "action": "Pose au moins une question en classe ou au travail aujourd'hui, même si ta voix tremble.",
+  "voix": "Tu n'as pas compris, mais tu n'oses pas lever la main ? Écoute. La question que tu n'oses pas poser, la moitié de la classe se la pose aussi. Ceux qui demandent finissent par comprendre. La confiance en soi, c'est comme un muscle. Aujourd'hui, une question. Demain, tu oseras plus.",
+  "theme": "jeunes"
+ },
+ "legendes": {
+  "facebook": "Tu n'as pas compris l'exercice, mais tu n'oses pas lever la main. Peur qu'on se moque, peur de paraître bête 😶\n\nPourtant, la question que tu n'oses pas poser, beaucoup d'autres se la posent aussi. Et ceux qui demandent finissent par comprendre, pendant que les autres restent bloqués.\n\nLa confiance en soi se construit comme un muscle : un petit effort à la fois. Aujourd'hui, une question. Demain, un exposé.\n\nQu'est-ce qui t'empêche de prendre la parole en classe ? 👇\n\n👉 Défi du jour : Pose au moins une question en classe ou au travail aujourd'hui, même si ta voix tremble.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "instagram": "Tu n'as pas compris l'exercice, mais tu n'oses pas lever la main. Peur qu'on se moque, peur de paraître bête 😶\n\nPourtant, la question que tu n'oses pas poser, beaucoup d'autres se la posent aussi. Et ceux qui demandent finissent par comprendre, pendant que les autres restent bloqués.\n\nLa confiance en soi se construit comme un muscle : un petit effort à la fois. Aujourd'hui, une question. Demain, un exposé.\n\nQu'est-ce qui t'empêche de prendre la parole en classe ? 👇\n\n👉 Défi du jour : Pose au moins une question en classe ou au travail aujourd'hui, même si ta voix tremble.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "telegram": "Tu n'as pas compris l'exercice, mais tu n'oses pas lever la main. Peur qu'on se moque, peur de paraître bête 😶\n\nPourtant, la question que tu n'oses pas poser, beaucoup d'autres se la posent aussi. Et ceux qui demandent finissent par comprendre, pendant que les autres restent bloqués.\n\nLa confiance en soi se construit comme un muscle : un petit effort à la fois. Aujourd'hui, une question. Demain, un exposé.\n\nQu'est-ce qui t'empêche de prendre la parole en classe ? 👇\n\n👉 Défi du jour : Pose au moins une question en classe ou au travail aujourd'hui, même si ta voix tremble.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "tiktok": "Tu n'as pas compris, mais tu n'oses pas lever la main ?\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "youtube": "Tu n'as pas compris, mais tu n'oses pas lever la main ?\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Motivation #Etudiants #Reussite #CoteDIvoire #225",
+  "threads": "« La question que tu n'oses pas poser, la moitié de la classe se la pose aussi. »\n\nTu n'as pas compris l'exercice, mais tu n'oses pas lever la main. Peur qu'on se moque, peur de paraître bête 😶\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "La question que tu n'oses pas poser, la moitié de la classe se la pose aussi.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci. Tu n'as pas compris, mais tu n'oses pas lever la main ? Écoute. La question que tu n'oses pas poser, la moitié de la classe se la pose aussi. Ceux qui demandent finissent par comprendre. La confiance en soi, c'est comme un muscle. Aujourd'hui, une question. Demain, tu oseras plus. Ton défi du jour : Pose au moins une question en classe ou au travail aujourd'hui, même si ta voix tremble. Prends soin de toi, et surtout, ne lâche rien. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 148573
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 163629
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.2,
+   "octets": 471502
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 24.1,
+   "octets": 2686753
+  }
+ },
+ "fabrique": "2026-12-23T16:21:04.635Z"
+}

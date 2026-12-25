@@ -1,0 +1,56 @@
+{
+ "date": "2027-01-23",
+ "id": "2027-01-23",
+ "version": "fe417cf993b4",
+ "theme": "bienetre",
+ "titre": "Arrête de te comparer",
+ "etiquette": "samedi · Bien-être",
+ "voix": {
+  "mode": "solo",
+  "principale": "Aoede",
+  "seconde": null,
+  "libelle": "Aoede"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-23",
+  "titre": "Arrête de te comparer",
+  "phrase": "Tu compares tes coulisses avec la vitrine des autres. Personne ne publie ses mauvais jours.",
+  "or": "la vitrine des autres",
+  "legende": "Voyages, voitures, mariages, diplômes… À force de faire défiler les statuts, on a l'impression que tout le monde avance sauf nous 😞\n\nMais n'oublie pas : les gens montrent leurs meilleurs moments, pas leurs dettes, leurs disputes ou leurs nuits blanches.\n\nTon seul vrai concurrent, c'est la personne que tu étais hier. Es-tu un peu plus avancé qu'elle ? Alors tu es sur la bonne voie.\n\nLes réseaux sociaux te font-ils parfois douter de toi ? 👇",
+  "action": "Fais une pause des réseaux sociaux pendant une demi-journée, et note un progrès que tu as fait ce mois-ci.",
+  "voix": "À force de faire défiler les statuts, on croit que tout le monde avance, sauf nous. Mais attention. Tu compares tes coulisses avec la vitrine des autres. Personne ne publie ses mauvais jours. Ton seul vrai concurrent, c'est la personne que tu étais hier. Et si tu as avancé, même un peu, bravo.",
+  "theme": "bienetre"
+ },
+ "legendes": {
+  "facebook": "Voyages, voitures, mariages, diplômes… À force de faire défiler les statuts, on a l'impression que tout le monde avance sauf nous 😞\n\nMais n'oublie pas : les gens montrent leurs meilleurs moments, pas leurs dettes, leurs disputes ou leurs nuits blanches.\n\nTon seul vrai concurrent, c'est la personne que tu étais hier. Es-tu un peu plus avancé qu'elle ? Alors tu es sur la bonne voie.\n\nLes réseaux sociaux te font-ils parfois douter de toi ? 👇\n\n👉 Défi du jour : Fais une pause des réseaux sociaux pendant une demi-journée, et note un progrès que tu as fait ce mois-ci.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "instagram": "Voyages, voitures, mariages, diplômes… À force de faire défiler les statuts, on a l'impression que tout le monde avance sauf nous 😞\n\nMais n'oublie pas : les gens montrent leurs meilleurs moments, pas leurs dettes, leurs disputes ou leurs nuits blanches.\n\nTon seul vrai concurrent, c'est la personne que tu étais hier. Es-tu un peu plus avancé qu'elle ? Alors tu es sur la bonne voie.\n\nLes réseaux sociaux te font-ils parfois douter de toi ? 👇\n\n👉 Défi du jour : Fais une pause des réseaux sociaux pendant une demi-journée, et note un progrès que tu as fait ce mois-ci.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "telegram": "Voyages, voitures, mariages, diplômes… À force de faire défiler les statuts, on a l'impression que tout le monde avance sauf nous 😞\n\nMais n'oublie pas : les gens montrent leurs meilleurs moments, pas leurs dettes, leurs disputes ou leurs nuits blanches.\n\nTon seul vrai concurrent, c'est la personne que tu étais hier. Es-tu un peu plus avancé qu'elle ? Alors tu es sur la bonne voie.\n\nLes réseaux sociaux te font-ils parfois douter de toi ? 👇\n\n👉 Défi du jour : Fais une pause des réseaux sociaux pendant une demi-journée, et note un progrès que tu as fait ce mois-ci.\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "tiktok": "À force de faire défiler les statuts, on croit que tout le monde avance, sauf nous.\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "youtube": "À force de faire défiler les statuts, on croit que tout le monde avance, sauf nous.\n\nEnregistre pour relire le texte.\n\n#BoussoleDOr #Motivation #BienEtre #PrendsSoinDeToi #CoteDIvoire #225",
+  "threads": "« Tu compares tes coulisses avec la vitrine des autres. Personne ne publie ses mauvais jours. »\n\nVoyages, voitures, mariages, diplômes… À force de faire défiler les statuts, on a l'impression que tout le monde avance sauf nous 😞\n\n🧭 Boussole d'Or · Retrouve ton cap, chaque jour.",
+  "statut": "Tu compares tes coulisses avec la vitrine des autres. Personne ne publie ses mauvais jours.\n\n🧭 Boussole d'Or"
+ },
+ "texteAudio": "Bonjour à toi qui te bats chaque jour. Ici Boussole d'Or. À force de faire défiler les statuts, on croit que tout le monde avance, sauf nous. Mais attention. Tu compares tes coulisses avec la vitrine des autres. Personne ne publie ses mauvais jours. Ton seul vrai concurrent, c'est la personne que tu étais hier. Et si tu as avancé, même un peu, bravo. Ton défi du jour : Fais une pause des réseaux sociaux pendant une demi-journée, et note un progrès que tu as fait ce mois-ci. Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 161087
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 178423
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 41.8,
+   "octets": 502222
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.6,
+   "octets": 2925834
+  }
+ },
+ "fabrique": "2026-12-24T15:56:48.627Z"
+}
