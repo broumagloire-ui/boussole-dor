@@ -10,9 +10,16 @@
     "phrase": "Tout le monde décrète ce qu'il fera en 2027. L'Écriture te remet à ta juste place : si Dieu le veut, nous vivrons, et nous ferons ceci ou cela.",
     "or": "si Dieu le veut",
     "source": "Jacques 4:13-15",
-    "legende": "Chaque 1er janvier, les réseaux explosent de phrases fières : « cette année je décrète ! », « rien ne peut m'arrêter ! ». L'Écriture ramène tout le monde sur terre.\n\nJacques 4:13-15 écrit : « À vous maintenant, qui dites : Aujourd'hui ou demain nous irons dans telle ville, nous y passerons une année, nous trafiquerons, et nous gagnerons ! Vous qui ne savez pas ce qui arrivera demain… Vous devriez dire, au contraire : Si Dieu le veut, nous vivrons, et nous ferons ceci ou cela. »\n\nTravaille avec rigueur, mais entre en 2027 avec humilité.\n\nQuel projet confies-tu à cette nouvelle année ? 👇",
+    "motsOr": ["vapeur", "demain", "Si Dieu le veut", "orgueilleuses", "humilité"],
+    "decors": ["fondations.jpg", "nouvelan_vapeur.jpg", "nouvelan_route.jpg"],
+    "scenes": [
+      { "decor": "fondations.jpg", "mot": "", "source": "Jacques 4:13" },
+      { "decor": "nouvelan_vapeur.jpg", "mot": "vapeur", "source": "Jacques 4:14" },
+      { "decor": "nouvelan_route.jpg", "mot": "contraire", "source": "Jacques 4:15" }
+    ],
+    "legende": "Chaque 1er janvier, les réseaux explosent de phrases fières : « cette année je décrète ! », « rien ne peut m'arrêter ! ». L'Écriture ramène tout le monde sur terre.\n\nJacques 4:13-16 écrit : « À vous maintenant, qui dites : Aujourd'hui ou demain nous irons dans telle ville, nous y passerons une année, nous trafiquerons, et nous gagnerons ! Vous qui ne savez pas ce qui arrivera demain ! car, qu'est-ce que votre vie ? Vous êtes une vapeur qui paraît pour un peu de temps, et qui ensuite disparaît. Vous devriez dire, au contraire : Si Dieu le veut, nous vivrons, et nous ferons ceci ou cela. Mais maintenant vous vous glorifiez dans vos pensées orgueilleuses. C'est chose mauvaise que de se glorifier de la sorte. »\n\nTravaille avec rigueur, mais entre en 2027 avec humilité.\n\nQuel projet remets-tu aujourd'hui sous la volonté de Dieu ? 👇",
     "action": "Relis tes projets de 2027 et écris devant chacun ce que tu fais de ton côté et ce qui ne dépend pas de toi.",
-    "voix": "Chaque premier janvier, les réseaux explosent de phrases fières : cette année je décrète, rien ne peut m'arrêter. Jacques, chapitre quatre, versets treize à quinze ramène tout le monde sur terre : vous ne savez pas ce qui arrivera demain. Vous devriez dire, au contraire : si Dieu le veut, nous vivrons, et nous ferons ceci ou cela. Travaille avec rigueur, mais entre en deux mille vingt-sept à genoux.",
+    "voix": "Chaque premier janvier, les déclarations d'orgueil s'enchaînent : cette année je décrète, rien ne peut m'arrêter, je vais tout conquérir. Pourtant, l'épître de Jacques, chapitre quatre, s'adresse directement à ceux qui parlent ainsi. Aujourd'hui ou demain, nous irons dans telle ville, nous y passerons une année, nous trafiquerons, et nous gagnerons. Puis le texte coupe net cette assurance : vous qui ne savez pas ce qui arrivera demain. Car qu'est-ce que votre vie ? Vous êtes une vapeur qui paraît pour un peu de temps, et qui ensuite disparaît. Ce n'est pas un refus d'agir ni de bâtir des projets. C'est un rappel de notre condition réelle. Le verset quinze fixe la parole juste. Vous devriez dire, au contraire : si Dieu le veut, nous vivrons, et nous ferons ceci ou cela. Et le verset seize conclut sans détour : se glorifier dans ses pensées orgueilleuses est chose mauvaise. Planifie avec sérieux, travaille avec rigueur, mais ouvre deux mille vingt-sept dans l'humilité devant celui qui tient ton souffle.",
     "tags": ["#NouvelAn", "#2027", "#Humilite"]
   },
   {
@@ -26,9 +33,16 @@
     "phrase": "Tu ne muselleras point le bœuf quand il foulera le grain : celui qui crée de la valeur doit pouvoir en vivre.",
     "or": "celui qui crée de la valeur",
     "source": "Deutéronome 25:4",
-    "legende": "Certains patrons exigent le maximum de leurs équipes, mais leur refusent de vivre dignement du fruit de leur travail.\n\nDeutéronome 25:4 pose une règle brutale : « Tu n'emmuselleras point le bœuf, quand il foulera le grain. » Et Paul la reprend dans 1 Corinthiens 9:9 et 1 Timothée 5:18 : « L'ouvrier mérite son salaire. »\n\nCelui qui fait tourner ton champ ou ton entreprise doit pouvoir en manger.\n\nRespecte-t-on vraiment le travail de ceux qui font tourner nos affaires ? 👇",
+    "motsOr": ["bœuf", "grain", "espérance", "salaire", "juste"],
+    "decors": ["loi_terre.jpg", "boeuf_aire.jpg", "boeuf_salaire.jpg"],
+    "scenes": [
+      { "decor": "loi_terre.jpg", "mot": "", "source": "Deutéronome 25:4" },
+      { "decor": "boeuf_aire.jpg", "mot": "Moïse", "source": "1 Corinthiens 9:9-10" },
+      { "decor": "boeuf_salaire.jpg", "mot": "Timothée", "source": "1 Timothée 5:18" }
+    ],
+    "legende": "Certains patrons exigent le maximum de leurs équipes, mais leur refusent de vivre dignement du fruit de leur travail.\n\nDeutéronome 25:4 pose une règle claire : « Tu n'emmuselleras point le bœuf, quand il foulera le grain. » Et Paul la cite deux fois : dans 1 Corinthiens 9:9-10 (« celui qui foule le grain [doit] fouler avec l'espérance d'y avoir part ») et dans 1 Timothée 5:18 (« L'ouvrier mérite son salaire »).\n\nCelui qui fait tourner ton champ ou ton entreprise doit pouvoir en vivre.\n\nRespecte-t-on vraiment le travail de ceux qui font tourner nos affaires ? 👇",
     "action": "Évalue aujourd'hui si la rémunération ou la reconnaissance que tu donnes à tes collaborateurs est vraiment juste.",
-    "voix": "Certains patrons exigent le maximum de leurs équipes, mais leur refusent de vivre dignement du fruit de leur travail. Deutéronome, chapitre vingt-cinq, verset quatre pose une règle brutale : tu n'emmuselleras point le bœuf quand il foulera le grain. L'apôtre Paul la reprend dans la première épître à Timothée, chapitre cinq, verset dix-huit : l'ouvrier mérite son salaire. Celui qui fait tourner ton champ doit pouvoir en manger.",
+    "voix": "Certains patrons exigent tout de ceux qui travaillent pour eux, mais ferment la main dès qu'il faut partager le fruit de l'effort. La loi donnée à Israël règle cette question en une seule image. Deutéronome, chapitre vingt-cinq, verset quatre : tu n'emmuselleras point le bœuf, quand il foulera le grain. Autrement dit, on ne ferme pas la bouche de l'animal pendant qu'il sépare la récolte qui nourrit la maison. Et cette règle ne s'arrête pas au bétail. Dans la première épître aux Corinthiens, chapitre neuf, Paul cite la loi de Moïse et pose la question : Dieu se met-il en peine des bœufs, ou parle-t-il uniquement à cause de nous ? Celui qui laboure doit labourer avec espérance, et celui qui foule le grain, avec l'espérance d'y avoir part. Puis dans la première épître à Timothée, chapitre cinq, verset dix-huit, il relie directement ce verset à cette sentence : l'ouvrier mérite son salaire. Celui qui fait tourner ton champ ou ton affaire doit pouvoir manger dignement du travail de ses mains.",
     "tags": ["#LoiDeLaTerre", "#Travail"]
   },
   {
@@ -42,9 +56,16 @@
     "phrase": "Ce ne sont pas ceux qui disent « Seigneur, Seigneur » qui entrent, mais ceux qui font la volonté du Père.",
     "or": "la volonté du Père",
     "source": "Matthieu 7:21",
-    "legende": "Beaucoup se rassurent avec une étiquette, des chants forts et des versets récités par cœur. Jésus change complètement le critère.\n\nMatthieu 7:21 tranche : « Ceux qui me disent : Seigneur, Seigneur ! n'entreront pas tous dans le royaume des cieux, mais celui-là seul qui fait la volonté de mon Père qui est dans les cieux. » Et Jacques 1:22 conclut : « Mettez en pratique la parole, et ne vous bornez pas à l'écouter. »\n\nQuelle différence vois-tu entre connaître un verset et le mettre en pratique ? 👇",
+    "motsOr": ["Seigneur", "volonté", "pratique", "écouter", "Père"],
+    "decors": ["fondations.jpg", "famille_maison.jpg", "famille_marche.jpg"],
+    "scenes": [
+      { "decor": "fondations.jpg", "mot": "", "source": "Matthieu 7:21" },
+      { "decor": "famille_maison.jpg", "mot": "parenté", "source": "Matthieu 12:50" },
+      { "decor": "famille_marche.jpg", "mot": "Jacques", "source": "Jacques 1:22" }
+    ],
+    "legende": "Beaucoup se rassurent avec une étiquette, des chants forts et des versets récités par cœur. Jésus fixe un autre critère.\n\nMatthieu 7:21 tranche : « Ceux qui me disent : Seigneur, Seigneur ! n'entreront pas tous dans le royaume des cieux, mais celui-là seul qui fait la volonté de mon Père qui est dans les cieux. » Matthieu 12:50 précise : « quiconque fait la volonté de mon Père qui est dans les cieux, celui-là est mon frère, et ma sœur, et ma mère. » Et Jacques 1:22 conclut : « Mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements. »\n\nQuelle différence vois-tu entre connaître un verset et le mettre en pratique ? 👇",
     "action": "Choisis un seul commandement clair que tu connais déjà, et mets-le en pratique concrètement avant la fin de la journée.",
-    "voix": "Beaucoup se rassurent avec une étiquette, des chants forts et des versets récités par cœur. Écoute l'avertissement glacial de Jésus en Matthieu, chapitre sept, verset vingt et un : ceux qui me disent Seigneur, Seigneur n'entreront pas tous dans le royaume des cieux, mais celui-là seul qui fait la volonté de mon Père. Jacques, chapitre un, verset vingt-deux conclut : ne vous bornez pas à écouter, mettez en pratique.",
+    "voix": "Beaucoup s'appuient sur des mots, des chants puissants et des versets récités par cœur pour se croire en sécurité. Mais Jésus renverse cette illusion en Matthieu, chapitre sept, verset vingt et un. Ceux qui me disent : Seigneur, Seigneur ! n'entreront pas tous dans le royaume des cieux, mais celui-là seul qui fait la volonté de mon Père qui est dans les cieux. Répéter son nom ne remplace jamais l'obéissance. Et lorsqu'on parle à Jésus de sa parenté terrestre, en Matthieu, chapitre douze, verset cinquante, il désigne sa véritable famille avec la même mesure : quiconque fait la volonté de mon Père qui est dans les cieux, celui-là est mon frère, et ma sœur, et ma mère. Les paroles ne suffisent pas, même si elles sont vraies. C'est pourquoi l'épître de Jacques, chapitre un, verset vingt-deux, avertit sans détour : mettez en pratique la parole, et ne vous bornez pas à l'écouter, en vous trompant vous-mêmes par de faux raisonnements. Entre savoir et faire, l'Écriture ne laisse aucune zone grise.",
     "tags": ["#Fondations", "#Obeissance"]
   },
   {
