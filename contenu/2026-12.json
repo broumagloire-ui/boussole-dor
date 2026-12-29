@@ -320,10 +320,17 @@
     "verdict": "Balances justes, poids justes, bornes intactes.",
     "phrase": "Un centimètre pris sur la parcelle du voisin ou dix grammes volés sur la balance : devant Dieu, c'est le même vol.",
     "or": "le même vol",
+    "motsOr": ["balance", "vol", "borne", "ancêtres", "héritage", "deutéronome", "lévitique", "iniquité", "balances", "poids", "justes", "fraude", "maison", "intacte"],
+    "decors": ["loi_terre.jpg", "bornes_pierre.jpg", "bornes_balance.jpg"],
+    "scenes": [
+      { "decor": "loi_terre.jpg", "source": "Deutéronome 19:14" },
+      { "decor": "bornes_pierre.jpg", "mot": "deuteronome", "source": "Deutéronome 19:14" },
+      { "decor": "bornes_balance.jpg", "mot": "levitique", "source": "Lévitique 19:36" }
+    ],
     "source": "Deutéronome 19:14",
-    "legende": "Gratter un mètre sur la limite d'un champ ou fausser une balance, certains appellent ça de l'intelligence commerciale.\n\nDeutéronome 19:14 l'interdit formellement : « Tu ne reculeras point les bornes de ton prochain. » Et Lévitique 19:36 exige : « Vous aurez des balances justes, des poids justes. »\n\nCe que tu gagnes par la fraude finit toujours par fissurer et détruire ta maison.\n\nQuelle règle d'honnêteté t'a coûté cher mais t'a gardé la paix ? 👇",
+    "legende": "Gratter un mètre sur la limite d'un champ ou fausser une balance, certains appellent ça de l'intelligence commerciale.\n\nDeutéronome 19:14 (LSG) : « Tu ne reculeras point les bornes de ton prochain, posées par tes ancêtres, dans l'héritage que tu auras au pays dont l'Éternel, ton Dieu, te donne la possession. »\n\nLévitique 19:35-36 (LSG) : « Vous ne commettrez point d'iniquité ni dans les jugements, ni dans les mesures de dimension, ni dans les poids, ni dans les mesures de capacité. Vous aurez des balances justes, des poids justes, des épha justes et des hin justes. »\n\nCe que tu gagnes par la fraude finit toujours par fissurer et détruire ta maison.\n\nQuelle règle d'honnêteté t'a coûté cher mais t'a gardé la paix ? 👇",
     "action": "Contrôle aujourd'hui tes mesures, tes devis ou tes comptes pour t'assurer qu'il n'y a aucune approximation à ton avantage.",
-    "voix": "Gratter un mètre sur la limite d'un champ ou fausser une balance, certains appellent ça de l'intelligence commerciale. Deutéronome, chapitre dix-neuf, verset quatorze l'interdit formellement : tu ne reculeras point les bornes de ton prochain. Et Lévitique, chapitre dix-neuf, verset trente-six exige des balances justes et des poids justes. Ce que tu gagnes par la fraude finit toujours par détruire ta maison.",
+    "voix": "Dix grammes de moins sur la balance, tu appelles ça du commerce ? Écoute ce que Dieu appelle un vol. Beaucoup pensent qu'un petit arrangement sur un sac, un mètre ou un devis ne fait de mal à personne. Pourtant, la loi de la terre ne tolère aucune triche, même minuscule. En Deutéronome, chapitre dix-neuf, verset quatorze, il est écrit : tu ne reculeras point les bornes de ton prochain, posées par tes ancêtres, dans l'héritage que tu auras au pays dont l'Éternel, ton Dieu, te donne la possession. Et en Lévitique, chapitre dix-neuf, verset trente-six, Dieu va encore plus loin : vous aurez des balances justes, des poids justes, des épha justes et des hin justes. Je suis l'Éternel, votre Dieu. Ce que tu prends en secret sur le terrain ou sur la mesure du voisin ne construit pas ta richesse : il fissure ta maison. Tiens tes poids droits et garde la borne intacte.",
     "tags": ["#LoiDeLaTerre", "#Integrite"]
   },
   {
@@ -336,10 +343,17 @@
     "verdict": "La justice, la miséricorde et la fidélité passent avant tout.",
     "phrase": "Un rite propre sur un cœur dur ne remplace jamais la justice, la miséricorde et la fidélité.",
     "or": "justice, la miséricorde",
+    "motsOr": ["irréprochable", "dieu", "matthieu", "dîme", "menthe", "aneth", "cumin", "justice", "miséricorde", "fidélité", "jacques", "bien", "péché", "apparence"],
+    "decors": ["fondations.jpg", "rite_epices.jpg", "rite_main.jpg"],
+    "scenes": [
+      { "decor": "fondations.jpg", "source": "Matthieu 23:23" },
+      { "decor": "rite_epices.jpg", "mot": "matthieu", "source": "Matthieu 23:23" },
+      { "decor": "rite_main.jpg", "mot": "jacques", "source": "Jacques 4:17" }
+    ],
     "source": "Matthieu 23:23",
-    "legende": "On peut payer chaque détail religieux au franc près et passer totalement à côté de Dieu.\n\nEn Matthieu 23:23, Jésus frappe dur : vous payez la dîme de la menthe, de l'aneth et du cumin, mais vous laissez ce qui est plus important dans la Loi : « la justice, la miséricorde et la fidélité ». Et Jacques 4:17 ajoute : « Celui donc qui sait faire ce qui est bien, et qui ne le fait pas, commet un péché. »\n\nL'apparence ne remplace jamais la justice.\n\nQuel bien sais-tu déjà faire aujourd'hui que tu remets encore à demain ? 👇",
+    "legende": "On peut payer chaque détail religieux au franc près et passer totalement à côté de Dieu.\n\nMatthieu 23:23 (LSG) : « Malheur à vous, scribes et pharisiens hypocrites ! parce que vous payez la dîme de la menthe, de l'aneth et du cumin, et que vous laissez ce qui est plus important dans la loi, la justice, la miséricorde et la fidélité : c'est là ce qu'il fallait pratiquer, sans négliger les autres choses. »\n\nJacques 4:17 (LSG) : « Celui donc qui sait faire ce qui est bien, et qui ne le fait pas, commet un péché. »\n\nL'apparence ne remplace jamais la justice.\n\nQuel bien sais-tu déjà faire aujourd'hui que tu remets encore à demain ? 👇",
     "action": "Pose avant ce soir un acte de justice ou de miséricorde envers quelqu'un qui ne peut pas te le rendre.",
-    "voix": "On peut payer chaque détail religieux au franc près et passer totalement à côté de Dieu. En Matthieu, chapitre vingt-trois, verset vingt-trois, Jésus frappe dur : vous négligez ce qui est le plus important dans la Loi, la justice, la miséricorde et la fidélité. Et Jacques, chapitre quatre, verset dix-sept ajoute que savoir faire le bien et ne pas le faire est un péché. L'apparence ne remplace jamais la justice.",
+    "voix": "Tu crois que tes rites propres suffisent devant Dieu ? Écoute le reproche que Jésus lance aux pharisiens. On peut respecter chaque détail religieux au franc près, tenir des comptes impeccables, et passer totalement à côté de ce qui pèse le plus lourd. En Matthieu, chapitre vingt-trois, verset vingt-trois, Jésus déclare : malheur à vous, scribes et pharisiens hypocrites, parce que vous payez la dîme de la menthe, de l'aneth et du cumin, et que vous laissez ce qui est plus important dans la loi, la justice, la miséricorde et la fidélité : c'est là ce qu'il fallait pratiquer, sans négliger les autres choses. Jésus ne méprise pas le petit détail ; il refuse qu'il serve de masque à un cœur dur. Et Jacques, chapitre quatre, verset dix-sept enfonce le clou : celui donc qui sait faire ce qui est bien, et qui ne le fait pas, commet un péché. L'apparence ne remplace jamais la justice : agis aujourd'hui.",
     "tags": ["#Fondations", "#Justice"]
   },
   {
@@ -352,10 +366,17 @@
     "verdict": "Laisse la gerbe oubliée pour l'étranger, l'orphelin et la veuve.",
     "phrase": "Quand tu moissonnes ton champ, laisse le coin et la gerbe oubliée : Dieu te bénit dans la mesure que tu laisses aux autres.",
     "or": "la gerbe oubliée",
+    "motsOr": ["racler", "grain", "inverse", "deutéronome", "gerbe", "étranger", "orphelin", "veuve", "bénisse", "travail", "lévitique", "coin", "pauvre", "récolte"],
+    "decors": ["loi_terre.jpg", "gerbe_champ.jpg", "gerbe_glaneuse.jpg"],
+    "scenes": [
+      { "decor": "loi_terre.jpg", "source": "Deutéronome 24:19" },
+      { "decor": "gerbe_champ.jpg", "mot": "deuteronome", "source": "Deutéronome 24:19" },
+      { "decor": "gerbe_glaneuse.jpg", "mot": "levitique", "source": "Lévitique 19:9-10" }
+    ],
     "source": "Deutéronome 24:19",
-    "legende": "Le monde t'enseigne à tout racler jusqu'au dernier grain pour devenir riche. La loi de la terre dit l'inverse.\n\nDeutéronome 24:19 commande : « Lorsque tu moissonneras ton champ, et que tu y auras oublié une gerbe, tu ne retourneras point la prendre : elle sera pour l'étranger, pour l'orphelin et pour la veuve. » Même principe dans Lévitique 19:9-10.\n\nLa main qui refuse de tout arracher honore celui qui donne la récolte.\n\nQuelle part laisses-tu volontairement à ceux qui n'ont pas autant que toi ? 👇",
+    "legende": "Le monde t'enseigne à tout racler jusqu'au dernier grain pour devenir riche. La loi de la terre dit l'inverse.\n\nDeutéronome 24:19 (LSG) : « Quand tu moissonneras ton champ, et que tu auras oublié une gerbe dans le champ, tu ne retourneras point la prendre : elle sera pour l'étranger, pour l'orphelin et pour la veuve, afin que l'Éternel, ton Dieu, te bénisse dans tout le travail de tes mains. »\n\nMême principe en Lévitique 19:9-10 (LSG) : laisser un coin du champ sans le moissonner.\n\nLa main qui refuse de tout arracher honore celui qui donne la récolte.\n\nQuelle part laisses-tu volontairement à ceux qui n'ont pas autant que toi ? 👇",
     "action": "Réserve cette semaine une petite part de ta récolte, de ton bénéfice ou de ton temps pour quelqu'un dans le besoin.",
-    "voix": "Le monde t'enseigne à tout racler jusqu'au dernier grain pour devenir riche. La loi de la terre dit exactement l'inverse. Deutéronome, chapitre vingt-quatre, verset dix-neuf commande : si tu oublies une gerbe dans ton champ, ne retourne pas la prendre ; elle sera pour l'étranger, l'orphelin et la veuve. La main qui refuse de tout arracher honore celui qui donne la récolte.",
+    "voix": "Tu veux tout racler jusqu'au dernier grain pour devenir riche ? La loi de la terre commande exactement l'inverse. Notre époque mesure la réussite à ce que l'on enferme et que l'on ne laisse jamais échapper. Pourtant, en Deutéronome, chapitre vingt-quatre, verset dix-neuf, Dieu écrit une règle étonnante pour les propriétaires de champs : quand tu moissonneras ton champ, et que tu auras oublié une gerbe dans le champ, tu ne retourneras point la prendre ; elle sera pour l'étranger, pour l'orphelin et pour la veuve, afin que l'Éternel, ton Dieu, te bénisse dans tout le travail de tes mains. Lévitique, chapitre dix-neuf, versets neuf et dix ajoute même de laisser un coin de ton champ sans le moissonner et de ne pas ramasser ce qui reste à glaner. La main qui refuse de tout arracher ne s'appauvrit pas : elle honore celui qui donne la pluie et la récolte. Ce que tu laisses compte devant Dieu.",
     "tags": ["#LoiDeLaTerre", "#Generosite"]
   },
   {
@@ -368,10 +389,17 @@
     "verdict": "La douceur biblique est une force tenue sous contrôle.",
     "phrase": "La douceur biblique n'est pas la faiblesse : c'est une force tenue sous contrôle.",
     "or": "force tenue sous contrôle",
+    "motsOr": ["faiblesse", "faux", "grec", "prautes", "matthieu", "débonnaires", "terre", "force", "maîtrisée", "colère", "jésus", "temple", "discipline", "caractère"],
+    "decors": ["sens_mots.jpg", "douceur_cheval.jpg", "douceur_temple.jpg"],
+    "scenes": [
+      { "decor": "sens_mots.jpg", "source": "Matthieu 5:5" },
+      { "decor": "douceur_cheval.jpg", "mot": "grec", "source": "Matthieu 5:5" },
+      { "decor": "douceur_temple.jpg", "mot": "temple", "source": "Matthieu 11:29" }
+    ],
     "source": "Matthieu 5:5",
-    "legende": "Quand tu entends qu'un homme est doux, tu imagines quelqu'un qui baisse les yeux et encaisse sans rien dire. Ce n'est pas le sens du grec.\n\nDans Matthieu 5:5, le mot grec « prautēs » désigne une force réelle, maîtrisée, qui ne se laisse pas dominer par la colère. Jésus se dit lui-même doux et humble de cœur (Matthieu 11:29), tout en chassant les vendeurs du temple quand il le fallait.\n\nLa brutalité est facile ; la maîtrise exige un vrai caractère.\n\nConfonds-tu parfois gentillesse et manque de fermeté ? 👇",
+    "legende": "Quand tu entends qu'un homme est doux, tu imagines quelqu'un qui baisse les yeux et encaisse sans rien dire. Ce n'est pas le sens du grec.\n\nMatthieu 5:5 (LSG) : « Heureux les débonnaires, car ils hériteront la terre ! » Le mot grec « prautēs » désigne une force réelle, maîtrisée, qui ne se laisse pas dominer par la colère.\n\nJésus se dit lui-même doux et humble de cœur (Matthieu 11:29 LSG : « Prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur ; et vous trouverez du repos pour vos âmes. »), tout en agissant avec fermeté dans le temple quand il le fallait.\n\nLa brutalité est facile ; la maîtrise exige un vrai caractère.\n\nConfonds-tu parfois gentillesse et manque de fermeté ? 👇",
     "action": "Face à une provocation aujourd'hui, réponds avec calme et fermeté, sans crier ni céder sur ce qui est juste.",
-    "voix": "Quand tu entends qu'un homme est doux, tu imagines quelqu'un qui baisse les yeux et encaisse sans rien dire. En grec, le mot prautēs en Matthieu, chapitre cinq, verset cinq désigne tout autre chose : une force puissante mais maîtrisée. Ce n'est pas l'impuissance de frapper, c'est la discipline de ne pas obéir à sa colère. La brutalité est facile ; la maîtrise exige un vrai caractère.",
+    "voix": "Tu penses qu'un homme doux est un homme faible ? Ce n'est pas du tout ce que dit le texte grec. Quand on entend ce mot aujourd'hui, on imagine quelqu'un qui baisse les yeux, encaisse tout et laisse passer l'injustice. Ouvre Matthieu, chapitre cinq, verset cinq : heureux les débonnaires, car ils hériteront la terre. En grec, le mot prautēs désigne une force réelle mais maîtrisée, comme un cheval puissant qui répond docilement à la bride. Ce n'est pas l'incapacité de frapper, c'est la discipline de ne pas obéir à sa colère. Jésus lui-même déclare en Matthieu, chapitre onze, verset vingt-neuf : prenez mon joug sur vous et recevez mes instructions, car je suis doux et humble de cœur ; et vous trouverez du repos pour vos âmes. Pourtant, ce même Jésus a renversé les tables des vendeurs dans le temple quand il le fallait. La brutalité est facile ; la maîtrise exige un vrai caractère.",
     "tags": ["#SensDesMots", "#Grec"]
   },
   {
@@ -384,10 +412,17 @@
     "verdict": "Avant qu'Abraham fût, je suis. Qui dis-tu qu'il est ?",
     "phrase": "Avant de te demander ce qu'il faut faire, l'Évangile te pose une seule question : qui dis-tu que je suis ?",
     "or": "qui dis-tu que je suis",
+    "motsOr": ["prophète", "morale", "case", "jean", "abraham", "suis", "exode", "moïse", "nom", "pierres", "lapider", "matthieu", "question"],
+    "decors": ["fondations.jpg", "jesuis_buisson.jpg", "jesuis_pierres.jpg"],
+    "scenes": [
+      { "decor": "fondations.jpg", "source": "Matthieu 16:15" },
+      { "decor": "jesuis_buisson.jpg", "mot": "exode", "source": "Exode 3:14" },
+      { "decor": "jesuis_pierres.jpg", "mot": "pierres", "source": "Jean 8:58-59" }
+    ],
     "source": "Matthieu 16:15",
-    "legende": "Beaucoup essaient de ranger Jésus dans la case d'un bon maître de morale ou d'un simple prophète. Lui-même brise cette case.\n\nDans Jean 8:58, il déclare : « Avant qu'Abraham fût, je suis. » Il reprend mot pour mot le nom de Dieu en Exode 3:14 (« JE SUIS »), et ses auditeurs prennent aussitôt des pierres pour le lapider.\n\nAlors la question de Matthieu 16:15 te regarde droit dans les yeux : « Et vous, qui dites-vous que je suis ? »\n\nComment réponds-tu personnellement à cette question ? 👇",
+    "legende": "Beaucoup essaient de ranger Jésus dans la case d'un bon maître de morale ou d'un simple prophète. Lui-même brise cette case.\n\nJean 8:58-59 (LSG) : « Jésus leur dit : En vérité, en vérité, je vous le dis, avant qu'Abraham fût, je suis. Là-dessus, ils prirent des pierres pour les jeter contre lui ; mais Jésus se cacha, et il sortit du temple. »\n\nIl reprend mot pour mot la déclaration de Dieu à Moïse en Exode 3:14 (LSG) : « Dieu dit à Moïse : Je suis celui qui suis. Et il ajouta : C'est ainsi que tu répondras aux enfants d'Israël : Celui qui s'appelle \"je suis\" m'a envoyé vers vous. »\n\nAlors la question de Matthieu 16:15 te regarde droit dans les yeux : « Et vous, qui dites-vous que je suis ? »\n\nComment réponds-tu personnellement à cette question ? 👇",
     "action": "Lis aujourd'hui Jean chapitre 8 versets 51 à 59 en entier, et note ce qui t'interpelle dans les paroles de Jésus.",
-    "voix": "Beaucoup essaient de ranger Jésus dans la case d'un bon maître de morale ou d'un simple prophète. Lui-même brise cette case en Jean, chapitre huit, verset cinquante-huit : avant qu'Abraham fût, je suis. Il reprend mot pour mot le nom de Dieu en Exode, chapitre trois, verset quatorze. Alors la question de Matthieu, chapitre seize, verset quinze te regarde droit dans les yeux : qui dis-tu qu'il est ?",
+    "voix": "Jésus était-il juste un bon maître de morale ? Lui-même refuse fermement cette case. Beaucoup l'admirent de loin comme un sage ou un simple prophète, mais ses propres paroles ne laissent aucune place à ce compromis commode. Écoute Jean, chapitre huit, verset cinquante-huit : Jésus leur dit : en vérité, en vérité, je vous le dis, avant qu'Abraham fût, je suis. Pourquoi ses auditeurs ont-ils immédiatement réagi ? Parce qu'en Exode, chapitre trois, verset quatorze, lorsque Moïse demande son nom à Dieu devant le buisson ardent, l'Éternel répond : je suis celui qui suis ; celui qui s'appelle je suis m'a envoyé vers vous. C'est exactement pour cela qu'au verset cinquante-neuf, ils prirent aussitôt des pierres pour les jeter contre lui. Jésus ne te laisse pas le ranger dans une simple étagère d'histoire : la question de Matthieu, chapitre seize, verset quinze te regarde droit dans les yeux. Et toi, qui dis-tu qu'il est ?",
     "tags": ["#Fondations", "#Evangile"]
   },
   {
@@ -400,10 +435,17 @@
     "verdict": "Que chacun donne selon son cœur, sans tristesse ni contrainte.",
     "phrase": "La dîme stricte de dix pour cent a été ordonnée à Israël pour les Lévites. Le Nouveau Testament appelle à donner selon son cœur.",
     "or": "selon son cœur",
+    "motsOr": ["malédiction", "bible", "nombres", "lévi", "lévites", "tente", "agricole", "corinthiens", "cœur", "tristesse", "contrainte", "joie", "don", "libre"],
+    "decors": ["ecrit_invente.jpg", "dime_panier.jpg", "dime_coeur.jpg"],
+    "scenes": [
+      { "decor": "ecrit_invente.jpg", "source": "2 Corinthiens 9:7" },
+      { "decor": "dime_panier.jpg", "mot": "nombres", "source": "Nombres 18:21" },
+      { "decor": "dime_coeur.jpg", "mot": "corinthiens", "source": "2 Corinthiens 9:7" }
+    ],
     "source": "2 Corinthiens 9:7",
-    "legende": "On menace encore des croyants : « Si tu ne donnes pas exactement 10 % de ton salaire, tu es sous malédiction. » Ouvre ta Bible.\n\nNombres 18:21 institue la dîme agricole pour les fils de Lévi sous la Loi. Dans le Nouveau Testament, aucune épître n'impose ce tarif de 10 % comme une taxe obligatoire aux croyants.\n\n2 Corinthiens 9:7 écrit : « Que chacun donne comme il l'a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie. »\n\nAvais-tu déjà lu Nombres 18:21 et 2 Corinthiens 9:7 côte à côte ? 👇",
+    "legende": "On menace encore des croyants : « Si tu ne donnes pas exactement 10 % de ton salaire, tu es sous malédiction. » Ouvre ta Bible.\n\nNombres 18:21 (LSG) : « Je donne comme possession aux fils de Lévi toute dîme en Israël, pour le service qu'ils font, le service de la tente d'assignation. » Dans le Nouveau Testament, aucune épître n'impose un tarif obligatoire de 10 % comme une taxe sous menace de malédiction.\n\n2 Corinthiens 9:7 (LSG) : « Que chacun donne comme il l'a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie. »\n\nAvais-tu déjà lu Nombres 18:21 et 2 Corinthiens 9:7 côte à côte ? 👇",
     "action": "Lis Nombres 18:21 puis 2 Corinthiens 9:7 et vérifie par toi-même la différence entre ce qui est écrit et ce qu'on répète.",
-    "voix": "On menace encore des croyants : si tu ne donnes pas exactement dix pour cent de ton salaire, tu es sous malédiction. Ouvre ta Bible. Nombres, chapitre dix-huit, verset vingt et un institue la dîme agricole pour les Lévites sous la Loi. Dans la deuxième épître aux Corinthiens, chapitre neuf, verset sept, l'ordre écrit est clair : que chacun donne comme il l'a résolu en son cœur, sans contrainte.",
+    "voix": "Sans dix pour cent de ton salaire, tu es sous malédiction ? Ouvre ta Bible avant de croire cette menace. Beaucoup répètent cette phrase pour faire peur et remplir les caisses, mais lisons les deux alliances côte à côte. En Nombres, chapitre dix-huit, verset vingt et un, il est écrit : je donne comme possession aux fils de Lévi toute dîme en Israël, pour le service qu'ils font, le service de la tente d'assignation. C'était une loi agricole précise liée aux récoltes d'Israël et aux Lévites qui n'avaient aucune terre en héritage. Dans le Nouveau Testament, aucune épître n'impose un tarif obligatoire de dix pour cent sous peine de malédiction. Écoute plutôt la deuxième épître aux Corinthiens, chapitre neuf, verset sept : que chacun donne comme il l'a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie. Donne librement, avec vérité et droiture, jamais par peur.",
     "tags": ["#EcritVsInvente", "#Don"]
   }
 ]
