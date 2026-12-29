@@ -248,10 +248,18 @@
     "verdict": "La grâce est la racine, les bonnes œuvres en sont le fruit.",
     "phrase": "Ne coupe pas Éphésiens 2 en deux : la grâce est la racine du salut, les bonnes œuvres en sont le fruit.",
     "or": "la racine",
+    "motsOr": ["obéir", "ligne", "grâce", "sauvés", "foi", "don", "glorifie", "ouvrage", "créés", "bonnes", "œuvres", "pratiquions", "jacques", "morte", "racine", "fruit"],
+    "decors": ["fondations.jpg", "grace_racines.jpg", "grace_potier.jpg", "grace_fruits.jpg"],
+    "scenes": [
+      { "decor": "fondations.jpg", "source": "Éphésiens 2:8-9" },
+      { "decor": "grace_racines.jpg", "mot": "versets", "source": "Éphésiens 2:8-9" },
+      { "decor": "grace_potier.jpg", "mot": "ouvrage", "source": "Éphésiens 2:10" },
+      { "decor": "grace_fruits.jpg", "mot": "jacques", "source": "Jacques 2:17" }
+    ],
     "source": "Éphésiens 2:8-10",
-    "legende": "Beaucoup citent Éphésiens 2:8-9 pour dire qu'obéir n'a plus d'importance. Ils s'arrêtent une ligne trop tôt.\n\nOui, les versets 8 et 9 ferment la porte à tout mérite humain : « Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Ce n'est point par les œuvres. » Mais le verset 10 ajoute aussitôt : « Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres. »\n\nJacques 2:17 confirme : la foi sans les œuvres est morte en elle-même. Ne coupe jamais la racine de son fruit.\n\nQuelle œuvre concrète ta foi te pousse-t-elle à faire cette semaine ? 👇",
+    "legende": "Beaucoup citent Éphésiens 2:8-9 pour dire qu'obéir n'a plus d'importance. Ils s'arrêtent une ligne trop tôt.\n\nÉphésiens 2:8-9 (LSG) : « Car c'est par la grâce que vous êtes sauvés, par le moyen de la foi. Et cela ne vient pas de vous, c'est le don de Dieu. Ce n'est point par les œuvres, afin que personne ne se glorifie. »\n\nMais Éphésiens 2:10 (LSG) ajoute aussitôt : « Car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d'avance, afin que nous les pratiquions. »\n\nJacques 2:17 confirme : la foi sans les œuvres est morte en elle-même. Ne coupe jamais la racine de son fruit.\n\nQuelle œuvre concrète ta foi te pousse-t-elle à faire cette semaine ? 👇",
     "action": "Relis Éphésiens 2 versets 8 à 10 d'un seul trait, puis note une action concrète d'obéissance à poser dès aujourd'hui.",
-    "voix": "Beaucoup citent Éphésiens chapitre deux pour dire qu'obéir n'a plus d'importance, mais ils s'arrêtent une ligne trop tôt. Les versets huit et neuf ferment la porte à tout mérite humain : le salut est un don de Dieu. Mais le verset dix ajoute aussitôt que nous avons été créés en Jésus-Christ pour de bonnes œuvres. Ne coupe jamais la racine de son fruit.",
+    "voix": "Tu penses que sauvé par la grâce veut dire qu'obéir ne compte plus ? Alors tu as coupé le verset en deux. Beaucoup citent Éphésiens, chapitre deux, pour se rassurer, mais ils s'arrêtent une ligne trop tôt. Les versets huit et neuf ferment la porte à tout mérite humain : car c'est par la grâce que vous êtes sauvés, par le moyen de la foi ; et cela ne vient pas de vous, c'est le don de Dieu ; ce n'est point par les œuvres, afin que personne ne se glorifie. Mais écoute le verset dix : car nous sommes son ouvrage, ayant été créés en Jésus-Christ pour de bonnes œuvres, que Dieu a préparées d'avance, afin que nous les pratiquions. Et Jacques, chapitre deux, verset dix-sept tranche : la foi sans les œuvres est morte en elle-même. Ne coupe jamais la racine de son fruit.",
     "tags": ["#Fondations", "#Grace"]
   },
   {
@@ -264,10 +272,18 @@
     "verdict": "C'est un ajout humain : la Torah ne l'a jamais écrit.",
     "phrase": "« Tu haïras ton ennemi » n'est pas écrit dans la Torah : c'est un ajout humain que Jésus a renversé.",
     "or": "ajout humain",
+    "motsOr": ["règles", "bible", "matthieu", "prochain", "haïras", "ennemi", "lévitique", "vengeras", "rancune", "existe", "torah", "deutéronome", "ajouter", "bérée", "ouvre"],
+    "decors": ["ecrit_invente.jpg", "torah_rouleau.jpg", "torah_ajout.jpg", "torah_beree.jpg"],
+    "scenes": [
+      { "decor": "ecrit_invente.jpg", "source": "Matthieu 5:43" },
+      { "decor": "torah_rouleau.jpg", "mot": "levitique", "source": "Lévitique 19:18" },
+      { "decor": "torah_ajout.jpg", "mot": "deuteronome", "source": "Deutéronome 4:2" },
+      { "decor": "torah_beree.jpg", "mot": "beree", "source": "Actes 17:11" }
+    ],
     "source": "Matthieu 5:43",
-    "legende": "Combien de règles prétendument bibliques ne sont même pas dans la Bible ?\n\nEn Matthieu 5:43, Jésus cite ce qu'on répétait partout : « Vous avez appris qu'il a été dit : Tu aimeras ton prochain, et tu haïras ton ennemi. » L'amour du prochain est bien écrit dans Lévitique 19:18. Mais « tu haïras ton ennemi » n'existe nulle part dans la Torah.\n\nDeutéronome 4:2 interdit d'ajouter ou de retrancher à la parole. Comme les habitants de Bérée (Actes 17:11), ouvre toujours le texte avant de répéter.\n\nQuelle « citation biblique » as-tu un jour découverte fausse ? 👇",
+    "legende": "Combien de règles prétendument bibliques ne sont même pas dans la Bible ?\n\nEn Matthieu 5:43 (LSG), Jésus cite ce qu'on répétait partout : « Vous avez appris qu'il a été dit : Tu aimeras ton prochain, et tu haïras ton ennemi. »\n\nLévitique 19:18 (LSG) écrit bien : « Tu ne te vengeras point, et tu ne garderas point de rancune contre les enfants de ton peuple. Tu aimeras ton prochain comme toi-même. Je suis l'Éternel. » Mais « tu haïras ton ennemi » n'existe nulle part dans la Torah.\n\nDeutéronome 4:2 interdit d'ajouter ou de retrancher à la parole. Comme les habitants de Bérée (Actes 17:11), ouvre toujours le texte avant de répéter.\n\nQuelle « citation biblique » as-tu un jour découverte fausse ? 👇",
     "action": "Avant de partager un verset cette semaine, ouvre ta Bible et lis au moins les trois versets qui précèdent et qui suivent.",
-    "voix": "Combien de règles prétendument bibliques ne sont même pas dans la Bible ? En Matthieu, chapitre cinq, verset quarante-trois, Jésus cite ce qu'on répétait partout : tu aimeras ton prochain, et tu haïras ton ennemi. Lévitique, chapitre dix-neuf, verset dix-huit ordonne bien d'aimer son prochain, mais haïr son ennemi n'existe nulle part dans la Torah. Avant de répéter un verset, ouvre le texte.",
+    "voix": "Combien de règles prétendument bibliques ne sont même pas dans la Bible ? Écoute ce que Jésus démasque. En Matthieu, chapitre cinq, verset quarante-trois, il cite ce qu'on répétait partout : vous avez appris qu'il a été dit : tu aimeras ton prochain, et tu haïras ton ennemi. Ouvre maintenant Lévitique, chapitre dix-neuf, verset dix-huit : tu ne te vengeras point, et tu ne garderas point de rancune contre les enfants de ton peuple ; tu aimeras ton prochain comme toi-même. Mais la phrase « tu haïras ton ennemi » n'existe nulle part dans la Torah. C'est un ajout humain. Et Deutéronome, chapitre quatre, verset deux interdit formellement d'ajouter ou de retrancher à la parole. Alors fais comme ceux de Bérée, en Actes dix-sept, verset onze : avant de répéter un verset, ouvre le texte.",
     "tags": ["#EcritVsInvente", "#Beree"]
   },
   {
@@ -280,10 +296,18 @@
     "verdict": "Tout m'est permis, mais rien ne doit m'asservir.",
     "phrase": "Quand une habitude n'est pas nommée mot pour mot, ne demande pas « est-ce permis ? », demande « qui commande ici ? »",
     "or": "qui commande ici",
+    "motsOr": ["interdit", "droit", "ajouter", "écrit", "principe", "paul", "test", "permis", "utile", "asservir", "arrêter", "libre", "commande", "tenu"],
+    "decors": ["six_filtres.jpg", "liberte_chaines.jpg", "liberte_sablier.jpg", "liberte_porte.jpg"],
+    "scenes": [
+      { "decor": "six_filtres.jpg", "source": "1 Corinthiens 6:12" },
+      { "decor": "liberte_chaines.jpg", "mot": "paul", "source": "1 Corinthiens 6:12" },
+      { "decor": "liberte_sablier.jpg", "mot": "utile", "source": "1 Corinthiens 6:12" },
+      { "decor": "liberte_porte.jpg", "mot": "libre", "source": "1 Corinthiens 6:12" }
+    ],
     "source": "1 Corinthiens 6:12",
-    "legende": "Tu dis souvent : « Ce n'est pas interdit mot pour mot dans la Bible, donc j'ai le droit. » Et c'est vrai qu'il ne faut rien ajouter au texte écrit.\n\nLa grille des 6 filtres est donc une lecture déduite des principes bibliques, pas un commandement ajouté. Le premier filtre vient de 1 Corinthiens 6:12 : « Tout m'est permis, mais tout n'est pas utile ; tout m'est permis, mais je ne me laisserai asservir par quoi que ce soit. »\n\nSi tu ne peux pas t'arrêter, tu n'es plus libre : tu es tenu.\n\nQuelle habitude moderne te commande un peu trop en ce moment ? 👇",
+    "legende": "Tu dis souvent : « Ce n'est pas interdit mot pour mot dans la Bible, donc j'ai le droit. » Et c'est vrai qu'il ne faut rien ajouter au texte écrit.\n\nLa grille des 6 filtres est donc une lecture déduite des principes bibliques, pas un commandement ajouté. Le premier filtre vient de 1 Corinthiens 6:12 (LSG) : « Tout m'est permis, mais tout n'est pas utile ; tout m'est permis, mais je ne me laisserai asservir par quoi que ce soit. »\n\nSi tu ne peux pas t'arrêter, tu n'es plus libre : tu es tenu.\n\nQuelle habitude moderne te commande un peu trop en ce moment ? 👇",
     "action": "Coupe pendant vingt-quatre heures l'application ou l'habitude que tu penses maîtriser, juste pour vérifier qui commande.",
-    "voix": "Tu dis souvent : ce n'est pas interdit mot pour mot dans la Bible, donc j'ai le droit. C'est vrai qu'on ne doit rien ajouter au texte écrit. Mais l'apôtre Paul pose un test implacable en première épître aux Corinthiens, chapitre six, verset douze : tout m'est permis, mais je ne me laisserai asservir par quoi que ce soit. Si tu ne peux pas t'arrêter, tu n'es plus libre.",
+    "voix": "Tu dis souvent : ce n'est pas interdit mot pour mot dans la Bible, donc j'ai le droit. Et tu as raison sur un point : on ne doit rien ajouter au texte écrit. La grille des six filtres est donc une lecture déduite des principes bibliques, pas une nouvelle loi. Mais écoute le test implacable que l'apôtre Paul pose en première épître aux Corinthiens, chapitre six, verset douze : tout m'est permis, mais tout n'est pas utile ; tout m'est permis, mais je ne me laisserai asservir par quoi que ce soit. Ne demande pas seulement si tu as le droit. Demande qui commande vraiment : si tu ne peux pas t'arrêter pendant vingt-quatre heures, tu n'es plus libre, tu es tenu.",
     "tags": ["#SixFiltres", "#Maitrise"]
   },
   {
