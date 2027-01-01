@@ -848,3 +848,193 @@ export function dessinerImageVideo(ctx, W, H, v, t) {
   ctx.fillRect(0, 0, W * prog, hBarre);
   ctx.restore();
 }
+
+// ——— Carrousel 6 slides (1080×1350 pour TikTok Mode Photo, Instagram et Facebook)
+export function slidesCarrousel(j) {
+  if (Array.isArray(j.carrousel) && j.carrousel.length) return j.carrousel;
+  const paras = String(j.legende || '').split(/\n\n+/).map((s) => s.trim()).filter(Boolean);
+  const question = j.question || [...paras].reverse().find((p) => p.includes('?')) || "Et toi, qu'en penses-tu ? Dis-le en commentaire.";
+  const corpsParas = paras.filter((p) => p !== question);
+  const pExplication = corpsParas[1] || corpsParas[0] || j.phrase;
+  const partiesAcc = j.accroche ? String(j.accroche).split('|').map((s) => s.trim()).filter(Boolean) : [j.titre];
+  const s = infoSerie(j);
+  const suite = s && s.episode && (!s.total || s.episode < s.total)
+    ? `Abonne-toi à ${MARQUE.compte || MARQUE.nom} pour l’épisode ${s.episode + 1}${s.total ? '/' + s.total : ''} demain.`
+    : `Abonne-toi à ${MARQUE.compte || MARQUE.nom} · Envoie ce carrousel à un proche.`;
+
+  return [
+    {
+      type: 'couverture',
+      badge: 'À LIRE JUSQU’AU BOUT',
+      titre: partiesAcc[0] || j.titre,
+      or: partiesAcc[1] || '',
+      sousTexte: j.source ? `— ${j.source}` : '',
+    },
+    {
+      type: 'mythe',
+      badge: 'CE QU’ON CROIT',
+      titre: j.mythe || (corpsParas[0] || j.titre),
+      sousTexte: j.mythe ? (corpsParas[0] || '') : '',
+    },
+    {
+      type: 'verite',
+      badge: 'CE QUI EST ÉCRIT',
+      titre: j.verdict || j.phrase,
+      or: j.verdict ? j.verdict : (j.or || ''),
+      sousTexte: j.source ? `— ${j.source}` : '',
+    },
+    {
+      type: 'explication',
+      badge: 'CE QU’IL FAUT COMPRENDRE',
+      titre: pExplication.length > 210 ? pExplication.slice(0, 207).replace(/\s+\S*$/, '') + '…' : pExplication,
+      sousTexte: j.source ? `Référence : ${j.source}` : '',
+    },
+    {
+      type: 'action',
+      badge: 'CE QUE ÇA CHANGE AUJOURD’HUI',
+      titre: j.action || j.phrase,
+      or: '',
+      sousTexte: 'Un pas concret vaut mieux que mille intentions.',
+    },
+    {
+      type: 'cta',
+      badge: 'TON AVIS COMPTE',
+      titre: question.replace(/👇/g, '').trim(),
+      sousTexte: suite,
+    },
+  ];
+}
+
+export function dessinerSlideCarrousel(ctx, W, H, jour, slide, { index = 0, total = 6, etiquette = '', compte = MARQUE.compte, decor = null } = {}) {
+  const A = ambianceDe(jour);
+  if (!dessinerDecor(ctx, W, H, decor, index, Math.max(1, total), A)) {
+    dessinerFond(ctx, W, H, `${jour.date || jour.titre}-${index}`, { ambiance: A });
+  } else {
+    dessinerEtoiles(ctx, W, H, creerEtoiles(W, H, `${jour.date || jour.titre}-${index}`, 65));
+  }
+  cadreCinema(ctx, W, H, 0.95, A);
+
+  // En-tête : étiquette série à gauche/centre + compteur de slide (1/6) en haut à droite
+  const yTop = H * 0.088;
+  if (etiquette) {
+    piluleVerre(ctx, W * 0.44, yTop, etiquette, {
+      taille: W * 0.019, esp: W * 0.0032, maxW: W * 0.64,
+      couleurTexte: A.accentClair, bordure: `rgba(${A.lueur},0.65)`,
+    });
+  }
+  piluleVerre(ctx, W * 0.85, yTop, `${index + 1}/${total}`, {
+    taille: W * 0.019, esp: W * 0.002, maxW: W * 0.16,
+    couleurTexte: C.ivoire, fond: `rgba(${A.voile},0.8)`, bordure: `rgba(${A.lueur},0.7)`,
+  });
+
+  // Badge de type de slide
+  const estMythe = slide.type === 'mythe';
+  const yBadge = H * 0.19;
+  if (slide.badge) {
+    piluleVerre(ctx, W / 2, yBadge, slide.badge, {
+      taille: W * 0.021, esp: W * 0.004, maxW: W * 0.78,
+      couleurTexte: estMythe ? '#FFD3CA' : A.accentVif,
+      fond: estMythe ? 'rgba(224,92,68,0.3)' : `rgba(${A.lueur},0.22)`,
+      bordure: estMythe ? 'rgba(224,92,68,0.9)' : `rgba(${A.lueur},0.85)`,
+    });
+  }
+
+  // Corps principal selon le type de slide
+  if (slide.type === 'couverture') {
+    const res1 = blocTexte(ctx, decouper(slide.titre || '', ''), {
+      x: W * 0.1, largeur: W * 0.8, y: H * 0.27, hauteur: slide.or ? H * 0.22 : H * 0.38,
+      tailleMax: W * 0.088, tailleMin: W * 0.044, famille: P.texte, poids: 800, couleur: C.ivoire, interligne: 1.18,
+    });
+    if (slide.or) {
+      blocTexte(ctx, decouper(slide.or, slide.or), {
+        x: W * 0.1, largeur: W * 0.8, y: res1.bas + H * 0.025, hauteur: H * 0.22,
+        tailleMax: W * 0.092, tailleMin: W * 0.044, famille: P.titre, poids: 700, couleurDore: A.accentVif, italiqueDore: true, interligne: 1.18,
+      });
+    }
+    if (slide.sousTexte) {
+      ctx.save();
+      ctx.font = police(W * 0.029, P.texte, 600, 'italic');
+      ctx.fillStyle = A.accentClair;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(typo(slide.sousTexte), W / 2, H * 0.725);
+      ctx.restore();
+    }
+  } else if (estMythe) {
+    const xBox = W * 0.1, wBox = W * 0.8, yBox = H * 0.26, hBox = H * 0.28;
+    ctx.save();
+    ctx.fillStyle = 'rgba(42,16,18,0.78)';
+    ctx.strokeStyle = 'rgba(224,92,68,0.75)';
+    ctx.lineWidth = Math.max(2.5, W * 0.0028);
+    ctx.beginPath();
+    ctx.roundRect(xBox, yBox, wBox, hBox, W * 0.026);
+    ctx.fill();
+    ctx.stroke();
+    const rM = blocTexte(ctx, decouper(slide.titre || '', ''), {
+      x: xBox + W * 0.05, largeur: wBox - W * 0.1, y: yBox + hBox * 0.12, hauteur: hBox * 0.76,
+      tailleMax: W * 0.06, tailleMin: W * 0.034, famille: P.texte, poids: 700, couleur: 'rgba(247,241,227,0.88)', interligne: 1.24,
+    });
+    const yBarre = (rM.haut + rM.bas) / 2;
+    ctx.strokeStyle = '#E05C44';
+    ctx.lineWidth = Math.max(5, W * 0.006);
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(xBox + W * 0.06, yBarre);
+    ctx.lineTo(xBox + wBox - W * 0.06, yBarre);
+    ctx.stroke();
+    ctx.restore();
+    if (slide.sousTexte) {
+      blocTexte(ctx, decouper(slide.sousTexte, ''), {
+        x: W * 0.11, largeur: W * 0.78, y: H * 0.58, hauteur: H * 0.18,
+        tailleMax: W * 0.038, tailleMin: W * 0.026, famille: P.texte, poids: 500, couleur: C.ivoire, interligne: 1.32,
+      });
+    }
+  } else if (slide.type === 'verite') {
+    const xBox = W * 0.1, wBox = W * 0.8, yBox = H * 0.255, hBox = H * 0.43;
+    ctx.save();
+    ctx.fillStyle = `rgba(${A.voile},0.88)`;
+    ctx.strokeStyle = `rgba(${A.lueur},0.88)`;
+    ctx.lineWidth = Math.max(2.5, W * 0.003);
+    ctx.beginPath();
+    ctx.roundRect(xBox, yBox, wBox, hBox, W * 0.026);
+    ctx.fill();
+    ctx.stroke();
+    blocTexte(ctx, decouper(slide.titre || '', slide.or || ''), {
+      x: xBox + W * 0.055, largeur: wBox - W * 0.11, y: yBox + hBox * 0.1, hauteur: hBox * 0.68,
+      tailleMax: W * 0.068, tailleMin: W * 0.034, famille: P.titre, poids: 700, couleur: C.ivoire, couleurDore: A.accentClair, italiqueDore: true, interligne: 1.24,
+    });
+    if (slide.sousTexte) {
+      ctx.font = police(W * 0.03, P.texte, 600, 'italic');
+      ctx.fillStyle = A.accentClair;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(typo(slide.sousTexte), W / 2, yBox + hBox * 0.86);
+    }
+    ctx.restore();
+  } else {
+    // explication, action, cta
+    const res = blocTexte(ctx, decouper(slide.titre || '', slide.or || ''), {
+      x: W * 0.11, largeur: W * 0.78, y: H * 0.26, hauteur: H * 0.37,
+      tailleMax: slide.type === 'cta' ? W * 0.068 : W * 0.056, tailleMin: W * 0.032,
+      famille: slide.type === 'cta' ? P.titre : P.texte, poids: 700, couleur: C.ivoire, couleurDore: A.accent, interligne: 1.28,
+    });
+    separateur(ctx, W / 2, res.bas + H * 0.035, W * 0.09, A.accent);
+    if (slide.sousTexte) {
+      blocTexte(ctx, decouper(slide.sousTexte, ''), {
+        x: W * 0.11, largeur: W * 0.78, y: res.bas + H * 0.065, hauteur: H * 0.13,
+        tailleMax: W * 0.034, tailleMin: W * 0.024, famille: P.texte, poids: 600, couleur: A.accentClair, interligne: 1.3,
+      });
+    }
+  }
+
+  // Pied de slide : indication swipe sur slides 1..N-1 + signature Boussole d'Or · @boussoledorcoach
+  if (index < total - 1) {
+    ctx.save();
+    ctx.font = police(W * 0.022, P.texte, 700);
+    ctx.fillStyle = A.accentVif;
+    ctx.textBaseline = 'middle';
+    texteEspace(ctx, 'GLISSE POUR LA SUITE  →', W / 2, H * 0.805, W * 0.003);
+    ctx.restore();
+  }
+  dessinerSignature(ctx, W / 2, H * 0.885, W, { compte });
+}

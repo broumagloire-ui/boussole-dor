@@ -13,7 +13,7 @@ import { RACINE, FFMPEG, PYTHON } from './chemins.mjs';
 import { createCanvas, loadImage } from './toile.mjs';
 import { chargerBanque, chargerBonus } from './banque.mjs';
 import { aligner } from './aligner.mjs';
-import { dessinerCarte, dessinerFond, creerEtoiles, preparerSousTitres, dessinerImageVideo } from '../src/commun/dessin.js';
+import { dessinerCarte, dessinerFond, creerEtoiles, preparerSousTitres, dessinerImageVideo, slidesCarrousel, dessinerSlideCarrousel } from '../src/commun/dessin.js';
 import { ambianceDe } from '../src/commun/marque.js';
 import { etiquette, legende, texteAudio, ajouterJours, aujourdhui, isoDe } from '../src/commun/calendrier.js';
 import { TROUPE, voixDuJour, voixDeSecours, segmentsVideo, segmentsAudio, libelleVoix } from '../src/commun/voix.js';
@@ -372,6 +372,20 @@ async function video(j, d, voix, fichier, decors = []) {
   return duree;
 }
 
+function carrousel(j, dos, decors = []) {
+  const slides = slidesCarrousel(j);
+  const et = etiquette(j);
+  return slides.map((slide, i) => {
+    const nom = `carrousel-${i + 1}.jpg`;
+    const fichier = path.join(dos, nom);
+    const c = createCanvas(1080, 1350);
+    const decor = decors.length ? decors[i % decors.length] : null;
+    dessinerSlideCarrousel(c.getContext('2d'), 1080, 1350, j, slide, { index: i, total: slides.length, etiquette: et, decor });
+    writeFileSync(fichier, c.encodeSync('jpeg', 90));
+    return { nom, octets: octets(fichier) };
+  });
+}
+
 for (const d of aFaire) {
   const { j, v, bonus } = elements.get(d);
   const dos = path.join(SORTIE, d);
@@ -381,6 +395,7 @@ for (const d of aFaire) {
   const decor = decors[0] || null;
   carte(j, d, 1080, 1350, path.join(dos, 'carre.jpg'), decor);
   carte(j, d, 1080, 1920, path.join(dos, 'statut.jpg'), decor);
+  const slides = carrousel(j, dos, decors);
   const dureeAudio = audio(j, assembler(morceaux[d].audio), path.join(dos, 'audio.mp3'));
   let dureeVideo = null;
   if (!sansVideo) dureeVideo = await video(j, d, assembler(morceaux[d].video), path.join(dos, 'video.mp4'), decors);
@@ -395,6 +410,7 @@ for (const d of aFaire) {
     legendes: Object.fromEntries(['facebook', 'instagram', 'telegram', 'tiktok', 'youtube', 'threads', 'statut'].map((r) => [r, legende(j, r)])),
     texteAudio: texteAudio(j),
     fichiers,
+    carrousel: slides,
     fabrique: new Date().toISOString(),
   };
   writeFileSync(path.join(dos, 'pack.json'), JSON.stringify(pack, null, 1));
