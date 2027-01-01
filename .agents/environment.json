@@ -2,7 +2,7 @@
   "install": "npm ci --no-audit --no-fund && python -m pip install --no-input edge-tts faster-whisper && npm run build",
   "terminals": [
     {
-      "name": "Preview",
+      "name": "Aperçu",
       "command": "node outils/serveur.mjs 8793"
     }
   ]
