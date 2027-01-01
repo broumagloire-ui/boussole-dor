@@ -1,16 +1,16 @@
-// Calendrier éditorial, dates en français, légendes par réseau et texte des audios.
+// Calendrier éditorial, dates en français, séries, légendes par réseau et texte des audios.
 // Partagé par l'appli et l'usine.
 import { MARQUE } from './marque.js';
 
 export const THEMES = {
-  demarrer: { nom: 'Démarre fort', tags: ['#Objectifs', '#Discipline'] },
-  jeunes: { nom: 'Jeunes & études', tags: ['#Etudiants', '#Reussite'] },
-  business: { nom: 'Business & argent', tags: ['#Entrepreneuriat', '#Business'] },
-  famille: { nom: 'Couple & famille', tags: ['#Famille', '#Couple'] },
-  sagesse: { nom: 'Sagesse & proverbes', tags: ['#Sagesse', '#ProverbeAfricain'] },
-  bienetre: { nom: 'Bien-être', tags: ['#BienEtre', '#PrendsSoinDeToi'] },
-  foi: { nom: 'Foi & gratitude', tags: ['#Foi', '#Gratitude'] },
-  special: { nom: 'Jour spécial', tags: [] },
+  demarrer: { nom: 'Démarre fort', tags: ['#Discipline', '#Cap'] },
+  jeunes: { nom: 'Jeunes & études', tags: ['#Jeunesse', '#Reussite'] },
+  business: { nom: 'Business & argent', tags: ['#Argent', '#Travail'] },
+  famille: { nom: 'Couple & famille', tags: ['#Couple', '#Famille'] },
+  sagesse: { nom: 'Sagesse & vérité', tags: ['#Sagesse', '#Verite'] },
+  bienetre: { nom: 'Bien-être', tags: ['#PaixInterieure', '#Equilibre'] },
+  foi: { nom: 'Foi & Écritures', tags: ['#Foi', '#Bible'] },
+  special: { nom: 'Jour spécial', tags: ['#Verite'] },
 };
 
 // Thème selon le jour de la semaine (index = getUTCDay(), 0 = dimanche)
@@ -25,7 +25,7 @@ export const isoDe = (d) => d.toISOString().slice(0, 10);
 export const ajouterJours = (iso, n) => isoDe(new Date(dateDe(iso).getTime() + n * 86400000));
 export const jourSemaine = (iso) => dateDe(iso).getUTCDay();
 export const ecartJours = (a, b) => Math.round((dateDe(b) - dateDe(a)) / 86400000);
-// Date du jour sur le téléphone (heure locale ; Côte d'Ivoire = UTC)
+// Date du jour sur le téléphone (heure locale ; Afrique de l'Ouest = UTC)
 export function aujourdhui(d = new Date()) {
   const p = (n) => String(n).padStart(2, '0');
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
@@ -39,42 +39,84 @@ export function libelleDate(iso, { annee = false, jour = true } = {}) {
   return `${jour ? JOURS[d.getUTCDay()] + ' ' : ''}${n === 1 ? '1er' : n} ${MOIS[d.getUTCMonth()]}${annee ? ' ' + d.getUTCFullYear() : ''}`;
 }
 
-export const nomTheme = (j) => j.etiquette || THEMES[j.theme]?.nom || '';
+// Informations de série : j.serie ({ nom, episode, total }) ou détectée dans j.etiquette (« La loi de la terre · 04 »)
+export function infoSerie(j = {}) {
+  if (j.serie && j.serie.nom) {
+    return {
+      nom: j.serie.nom,
+      episode: Number(j.serie.episode) || null,
+      total: Number(j.serie.total) || null,
+    };
+  }
+  const m = String(j.etiquette || '').match(/^(.+?)\s*·\s*0*(\d+)(?:\s*\/\s*0*(\d+))?$/);
+  if (m) return { nom: m[1].trim(), episode: Number(m[2]), total: m[3] ? Number(m[3]) : null };
+  return null;
+}
 
-// Petite étiquette en haut des images : « MARDI · JEUNES & ÉTUDES » ou « 25 DÉCEMBRE · JOYEUX NOËL »
+export const nomTheme = (j) => {
+  const s = infoSerie(j);
+  if (s) return s.episode ? `${s.nom} · Ép. ${s.episode}${s.total ? '/' + s.total : ''}` : s.nom;
+  return j.etiquette || THEMES[j.theme]?.nom || '';
+};
+
+// Petite étiquette en haut des images et vidéos
 export function etiquette(j) {
+  const s = infoSerie(j);
+  if (s) return s.episode ? `${s.nom} · Ép. ${s.episode}${s.total ? '/' + s.total : ''}` : s.nom;
   if (!j.date) return nomTheme(j);
   return j.etiquette ? `${libelleDate(j.date, { jour: false })} · ${j.etiquette}` : `${nomJour(j.date)} · ${nomTheme(j)}`;
 }
 
+// Hashtags francophones universels (3 à 5 max, sans verrou géographique local)
 export function hashtags(j) {
   const th = THEMES[j.theme]?.tags || [];
   const base = j.source
-    ? [MARQUE.hashtag, ...th, ...(j.tags || []), '#CoteDIvoire', '#225']
-    : [MARQUE.hashtag, '#Motivation', ...th, ...(j.tags || []), '#CoteDIvoire', '#225'];
-  return [...new Set(base)];
+    ? [MARQUE.hashtag, '#Bible', ...th, ...(j.tags || [])]
+    : [MARQUE.hashtag, '#Sagesse', ...th, ...(j.tags || [])];
+  return [...new Set(base)].slice(0, 5);
 }
 
 const premierePhrase = (t) => (t.match(/^.+?[.!?…](\s|$)/) || [t])[0].trim();
 
-// Légende adaptée à chaque réseau
+// Extrait la question de débat (j.question, sinon la dernière phrase interrogative de j.legende)
+function questionDebat(j) {
+  if (j.question) return j.question.trim();
+  const lignes = String(j.legende || '').split('\n').map((l) => l.trim()).filter(Boolean);
+  for (let i = lignes.length - 1; i >= 0; i--) {
+    if (lignes[i].includes('?')) return lignes[i];
+  }
+  return "Et toi, qu'en penses-tu ? Dis-le en commentaire 👇";
+}
+
+// Légende adaptée à chaque réseau (orientée commentaires, partages et abonnements @boussoledorcoach)
 export function legende(j, reseau = 'facebook') {
   const tags = hashtags(j).join(' ');
-  const serie = j.etiquette ? `[${j.etiquette}]` : '';
+  const s = infoSerie(j);
+  const badgeSerie = s
+    ? `[${s.nom}${s.episode ? ` · Ép. ${s.episode}${s.total ? '/' + s.total : ''}` : ''}]`
+    : (j.etiquette ? `[${j.etiquette}]` : '');
   const source = j.source ? ` (${j.source})` : '';
   const action = j.action ? `👉 Défi du jour : ${j.action}` : '';
-  const signature = `🧭 ${MARQUE.nom} · ${MARQUE.slogan}`;
+  const compte = MARQUE.compte ? ` · ${MARQUE.compte}` : '';
+  const signature = `🧭 ${MARQUE.nom}${compte}`;
+  const suite = s && s.episode && (!s.total || s.episode < s.total)
+    ? `🔔 Abonne-toi à ${MARQUE.compte || MARQUE.nom} pour ne pas rater l'épisode ${s.episode + 1}${s.total ? '/' + s.total : ''} demain.`
+    : `🔔 Abonne-toi à ${MARQUE.compte || MARQUE.nom} et envoie ce message à un proche.`;
+  const accrocheCourte = j.accroche
+    ? String(j.accroche).replace(/\s*\|\s*/g, ' — ')
+    : premierePhrase(j.voix || j.phrase);
+
   switch (reseau) {
     case 'statut': // texte seul (statut WhatsApp, Telegram court)
-      return [serie, `${j.phrase}${source}`, `🧭 ${MARQUE.nom}`].filter(Boolean).join('\n\n');
+      return [badgeSerie, `${j.phrase}${source}`, signature].filter(Boolean).join('\n\n');
     case 'tiktok':
     case 'youtube':
     case 'reel':
-      return [serie, `${premierePhrase(j.voix || j.phrase)}${source}`, 'Enregistre pour relire le texte.', tags].filter(Boolean).join('\n\n');
+      return [badgeSerie, `${accrocheCourte}${source}`, questionDebat(j), suite, tags].filter(Boolean).join('\n\n');
     case 'threads':
-      return [serie, `« ${j.phrase} »${source}`, j.legende.split('\n\n')[0], signature].filter(Boolean).join('\n\n').slice(0, 495);
+      return [badgeSerie, `« ${j.phrase} »${source}`, questionDebat(j), signature].filter(Boolean).join('\n\n').slice(0, 495);
     default: // facebook, instagram, telegram, chaîne WhatsApp
-      return [serie, j.legende, action, signature, tags].filter(Boolean).join('\n\n');
+      return [badgeSerie, j.legende, action, suite, signature, tags].filter(Boolean).join('\n\n');
   }
 }
 
@@ -92,15 +134,15 @@ const SALUTS = [
   "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi.",
   "Bonjour ! Ici Boussole d'Or. On est ensemble pour une nouvelle journée.",
   "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci.",
-  "Bonjour à toi qui te bats chaque jour. Ici Boussole d'Or.",
-  "Bonjour la famille ! C'est l'heure de ta dose de courage, avec Boussole d'Or.",
+  "Bonjour à toi qui avances chaque jour. Ici Boussole d'Or.",
+  "Bonjour la famille ! C'est l'heure de ton cap du jour, avec Boussole d'Or.",
 ];
-const SALUT_DIMANCHE = "Bon dimanche la famille ! Ici Boussole d'Or, pour un moment de foi et de gratitude.";
+const SALUT_DIMANCHE = "Bon dimanche la famille ! Ici Boussole d'Or, pour un moment de foi et de vérité.";
 const FINS = [
   'Garde le cap. On est ensemble, à demain !',
-  'Prends soin de toi, et surtout, ne lâche rien. À demain !',
-  "Si ce message t'a fait du bien, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
-  'Ça va aller. Avance, doucement mais sûrement. À demain !',
+  'Prends soin de toi, et surtout, garde le cap. À demain !',
+  "Si ce message t'a parlé, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+  'Avance avec lucidité et courage. À demain !',
   "Tu n'es pas seul. Garde le cap, et à demain !",
 ];
 
