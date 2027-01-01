@@ -2,9 +2,15 @@ package local.boussole.dor;
 
 import android.content.ActivityNotFoundException;
 import android.content.ClipData;
+import android.content.ContentResolver;
+import android.content.ContentValues;
 import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.media.MediaScannerConnection;
 import android.net.Uri;
+import android.os.Build;
+import android.os.Environment;
+import android.provider.MediaStore;
 import android.util.Base64;
 
 import androidx.core.content.FileProvider;
@@ -19,6 +25,7 @@ import com.getcapacitor.annotation.CapacitorPlugin;
 import java.io.BufferedInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.File;
+import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
@@ -232,5 +239,81 @@ public class BoussolePlugin extends Plugin {
         } catch (Exception e) {
             call.reject("Partage impossible : " + e.getMessage());
         }
+    }
+
+    private long tailleRec(File f) {
+        if (f == null || !f.exists()) return 0;
+        if (f.isFile()) return f.length();
+        long s = 0;
+        File[] enfants = f.listFiles();
+        if (enfants != null) for (File e : enfants) s += tailleRec(e);
+        return s;
+    }
+
+    /** Renvoie la taille totale (en octets) des packs et rendus en cache. */
+    @PluginMethod
+    public void tailleCache(PluginCall call) {
+        try {
+            long total = tailleRec(fichier("packs")) + tailleRec(fichier("rendus"));
+            JSObject r = new JSObject();
+            r.put("octets", total);
+            call.resolve(r);
+        } catch (Exception e) {
+            call.reject(e.getMessage());
+        }
+    }
+
+    /** Enregistre un ou plusieurs fichiers (vidéo ou images/carrousel) dans la Galerie Android. */
+    @PluginMethod
+    public void enregistrerGalerie(PluginCall call) {
+        JSArray fichiers = call.getArray("fichiers", new JSArray());
+        String type = call.getString("type", "image/jpeg");
+        new Thread(() -> {
+            try {
+                boolean estVideo = type != null && type.startsWith("video/");
+                ContentResolver cr = getContext().getContentResolver();
+                int faits = 0;
+                for (int i = 0; i < fichiers.length(); i++) {
+                    File src = new File(fichiers.getString(i));
+                    if (!src.exists()) throw new IOException("Fichier introuvable : " + src.getName());
+                    String nom = src.getName();
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                        ContentValues cv = new ContentValues();
+                        cv.put(MediaStore.MediaColumns.DISPLAY_NAME, nom);
+                        cv.put(MediaStore.MediaColumns.MIME_TYPE, type);
+                        cv.put(MediaStore.MediaColumns.RELATIVE_PATH,
+                                (estVideo ? Environment.DIRECTORY_MOVIES : Environment.DIRECTORY_PICTURES) + "/Boussole d'Or");
+                        Uri collection = estVideo
+                                ? MediaStore.Video.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
+                                : MediaStore.Images.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY);
+                        Uri destUri = cr.insert(collection, cv);
+                        if (destUri == null) throw new IOException("Création impossible dans la Galerie");
+                        try (InputStream in = new FileInputStream(src); OutputStream out = cr.openOutputStream(destUri)) {
+                            if (out == null) throw new IOException("Écriture impossible dans la Galerie");
+                            byte[] buf = new byte[65536];
+                            int n;
+                            while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                        }
+                    } else {
+                        File dossier = new File(Environment.getExternalStoragePublicDirectory(
+                                estVideo ? Environment.DIRECTORY_MOVIES : Environment.DIRECTORY_PICTURES), "Boussole d'Or");
+                        if (!dossier.exists()) dossier.mkdirs();
+                        File dest = new File(dossier, nom);
+                        try (InputStream in = new FileInputStream(src); OutputStream out = new FileOutputStream(dest)) {
+                            byte[] buf = new byte[65536];
+                            int n;
+                            while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                        }
+                        MediaScannerConnection.scanFile(getContext(), new String[]{dest.getAbsolutePath()}, new String[]{type}, null);
+                    }
+                    faits++;
+                }
+                JSObject r = new JSObject();
+                r.put("enregistres", faits);
+                call.resolve(r);
+            } catch (Exception e) {
+                call.reject("Enregistrement Galerie impossible : " + e.getMessage());
+            }
+        }).start();
     }
 }

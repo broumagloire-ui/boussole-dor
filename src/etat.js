@@ -1,5 +1,6 @@
-// Données gardées sur le téléphone (localStorage) : réglages, publications, téléchargements, coaching perso.
+// Données gardées sur le téléphone (localStorage) : réglages, publications, téléchargements, croissance, coaching.
 import { aujourdhui, ajouterJours } from './commun/calendrier.js';
+import { MARQUE } from './commun/marque.js';
 
 const P = 'bdo.';
 const lire = (k, def) => {
@@ -13,13 +14,13 @@ export const REGLAGES_DEFAUT = {
   rappels: {
     matin: { actif: true, heure: '06:30' },
     midi: { actif: true, heure: '12:30' },
-    soir: { actif: true, heure: '19:30' },
+    soir: { actif: true, heure: '18:00' },
     gratitude: { actif: false, heure: '21:00' },
   },
   whatsapp: 'com.whatsapp',
-  reseaux: ['whatsapp', 'chaineWhatsapp', 'facebook', 'instagram', 'tiktok', 'telegram', 'youtube', 'threads'],
+  reseaux: ['tiktok', 'youtube', 'instagram', 'whatsapp', 'chaineWhatsapp', 'telegram', 'threads', 'facebook'],
   prechargerWifi: true,
-  compte: '',
+  compte: MARQUE.compte,
   adressePacks: ADRESSE_PACKS,
   notifDemandee: false,
 };
@@ -27,12 +28,17 @@ export const REGLAGES_DEFAUT = {
 export const reglages = {
   get() {
     const r = lire('reglages', {});
-    return { ...REGLAGES_DEFAUT, ...r, rappels: { ...REGLAGES_DEFAUT.rappels, ...(r.rappels || {}) } };
+    return {
+      ...REGLAGES_DEFAUT,
+      ...r,
+      compte: r.compte !== undefined && r.compte !== '' ? r.compte : MARQUE.compte,
+      rappels: { ...REGLAGES_DEFAUT.rappels, ...(r.rappels || {}) },
+    };
   },
   set(m) { ecrire('reglages', { ...reglages.get(), ...m }); },
 };
 
-// Publications cochées : { 'AAAA-MM-JJ': { whatsapp: true, ... } }
+// Publications cochées : { 'AAAA-MM-JJ': { tiktok: true, ... } }
 export const publies = {
   get: (cle) => lire('publies', {})[cle] || {},
   marquer(cle, reseau, val = true) {
@@ -44,15 +50,39 @@ export const publies = {
   tous: () => lire('publies', {}),
 };
 
-// Packs téléchargés : { cle: { version, chemins: {carre, statut, video, audio}, fichiers } }
+// Packs téléchargés : { cle: { version, chemins: {carre, statut, video, audio}, carrouselChemins, fichiers, carrousel } }
 export const telecharges = {
   get: (cle) => lire('telecharges', {})[cle] || null,
   set(cle, info) { const t = lire('telecharges', {}); t[cle] = info; ecrire('telecharges', t); },
   supprimer(cle) { const t = lire('telecharges', {}); delete t[cle]; ecrire('telecharges', t); },
+  vider() { ecrire('telecharges', {}); },
   tous: () => lire('telecharges', {}),
 };
 
-// Coaching perso
+// Suivi Croissance & Abonnés : relevés par réseau + performances par épisode + objectif
+const CROISSANCE_DEFAUT = {
+  objectif: 10000,
+  releves: [], // [{ date: 'AAAA-MM-JJ', tiktok, youtube, instagram, whatsapp, telegram, facebook }]
+  performances: {}, // { 'AAAA-MM-JJ': { vues, partages, commentaires, abonnes, format, serie } }
+};
+export const croissance = {
+  get: () => ({ ...CROISSANCE_DEFAUT, ...lire('croissance', {}) }),
+  set(m) { ecrire('croissance', { ...croissance.get(), ...m }); },
+  enregistrerReleve(releve) {
+    const c = croissance.get();
+    const liste = (c.releves || []).filter((x) => x.date !== releve.date);
+    liste.push(releve);
+    liste.sort((a, b) => a.date.localeCompare(b.date));
+    croissance.set({ releves: liste.slice(-90) });
+  },
+  noterEpisode(cle, data) {
+    const c = croissance.get();
+    const perfs = { ...(c.performances || {}), [cle]: { ...(c.performances?.[cle] || {}), ...data, maj: aujourdhui() } };
+    croissance.set({ performances: perfs });
+  },
+};
+
+// Coaching perso (conservé pour compatibilité des sauvegardes existantes)
 const CAP_DEFAUT = { humeurs: {}, priorites: {}, gratitude: {}, defi: null, defisFinis: [] };
 export const cap = {
   get: () => ({ ...CAP_DEFAUT, ...lire('cap', {}) }),
@@ -71,7 +101,10 @@ export function serie() {
 }
 
 export function exporter() {
-  return JSON.stringify({ app: 'boussole-dor', version: 1, date: new Date().toISOString(), reglages: lire('reglages', {}), publies: lire('publies', {}), cap: lire('cap', {}) }, null, 1);
+  return JSON.stringify({
+    app: 'boussole-dor', version: 2, date: new Date().toISOString(),
+    reglages: lire('reglages', {}), publies: lire('publies', {}), croissance: lire('croissance', {}), cap: lire('cap', {}),
+  }, null, 1);
 }
 
 export function importer(texte) {
@@ -79,5 +112,6 @@ export function importer(texte) {
   if (d.app !== 'boussole-dor') throw new Error("Ce fichier ne vient pas de Boussole d'Or");
   if (d.reglages) ecrire('reglages', d.reglages);
   if (d.publies) ecrire('publies', d.publies);
+  if (d.croissance) ecrire('croissance', d.croissance);
   if (d.cap) ecrire('cap', d.cap);
 }

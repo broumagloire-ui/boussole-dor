@@ -164,7 +164,7 @@ audio { width: 100%; margin-top: 4px; }
 /* ——— Formulaires */
 label.champ { display: block; margin-bottom: 12px; }
 label.champ > span { display: block; font-size: 0.8rem; font-weight: 600; color: var(--brume); margin-bottom: 6px; }
-input[type=text], input[type=time], textarea, select {
+input[type=text], input[type=time], input[type=number], input[type=url], textarea, select {
   width: 100%; padding: 12px 14px; border-radius: 12px;
   background: rgba(0, 0, 0, 0.28); border: 1px solid rgba(255, 255, 255, 0.12);
   font-size: 1rem;
@@ -239,3 +239,7 @@ input:focus, textarea:focus, select:focus { outline: 2px solid var(--or); outlin
 .nb { font-family: var(--titre); font-size: 1.8rem; font-weight: 700; color: var(--or); line-height: 1; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: center; }
 .stats .petit { margin-top: 4px; }
+.onglets-scroll { overflow-x: auto; white-space: nowrap; }
+.onglets-scroll button { flex: 0 0 auto; padding: 8px 11px; }
+.canal-ligne { padding: 8px 0; }
+.pastille-mini { width: 24px; height: 24px; border-radius: 7px; display: inline-grid; place-items: center; font-weight: 800; font-size: 0.72rem; color: #fff; flex: none; }

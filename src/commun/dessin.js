@@ -1038,3 +1038,79 @@ export function dessinerSlideCarrousel(ctx, W, H, jour, slide, { index = 0, tota
   }
   dessinerSignature(ctx, W / 2, H * 0.885, W, { compte });
 }
+
+// ——— Carte Verdict réactive (Studio v2 : 4:5 ou 9:16 — Ce qu'on croit barré rouge / Ce qui est écrit doré)
+export function dessinerCarteVerdict(ctx, W, H, jour, { etiquette = '', compte = MARQUE.compte, graine } = {}) {
+  const vertical = H / W > 1.5;
+  const A = ambianceDe(jour);
+  dessinerFond(ctx, W, H, graine || jour.verdict || jour.mythe || 'studio', { ambiance: A });
+  cadreCinema(ctx, W, H, 1, A);
+
+  const yEt = vertical ? H * 0.135 : H * 0.095;
+  if (etiquette) {
+    piluleVerre(ctx, W / 2, yEt, etiquette, {
+      taille: W * 0.021, esp: W * 0.0038, maxW: W * 0.8, couleurTexte: A.accentClair, bordure: `rgba(${A.lueur},0.65)`,
+    });
+  }
+
+  const xBox = W * 0.1, wBox = W * 0.8;
+  // Encadré 1 : CE QU'ON CROIT (barré rouge)
+  const y1 = vertical ? H * 0.21 : H * 0.175;
+  const h1 = vertical ? H * 0.19 : H * 0.23;
+  ctx.save();
+  ctx.fillStyle = 'rgba(42,16,18,0.8)';
+  ctx.strokeStyle = 'rgba(224,92,68,0.72)';
+  ctx.lineWidth = Math.max(2.2, W * 0.0026);
+  ctx.beginPath();
+  ctx.roundRect(xBox, y1, wBox, h1, W * 0.024);
+  ctx.fill();
+  ctx.stroke();
+  ctx.font = police(W * 0.021, P.texte, 700);
+  ctx.fillStyle = '#F28B77';
+  ctx.textBaseline = 'middle';
+  texteEspace(ctx, 'CE QU’ON CROIT', W / 2, y1 + h1 * 0.21, W * 0.004);
+  const rM = blocTexte(ctx, decouper(jour.mythe || 'Écris une idée reçue…', ''), {
+    x: xBox + W * 0.045, largeur: wBox - W * 0.09, y: y1 + h1 * 0.32, hauteur: h1 * 0.58,
+    tailleMax: W * 0.052, tailleMin: W * 0.03, famille: P.texte, poids: 600, couleur: 'rgba(247,241,227,0.84)', interligne: 1.22,
+  });
+  const yBarre = (rM.haut + rM.bas) / 2;
+  ctx.strokeStyle = '#E05C44';
+  ctx.lineWidth = Math.max(4.5, W * 0.0055);
+  ctx.lineCap = 'round';
+  ctx.beginPath();
+  ctx.moveTo(xBox + W * 0.06, yBarre);
+  ctx.lineTo(xBox + wBox - W * 0.06, yBarre);
+  ctx.stroke();
+  ctx.restore();
+
+  // Encadré 2 : CE QUI EST ÉCRIT (accent lumineux)
+  const y2 = y1 + h1 + (vertical ? H * 0.032 : H * 0.035);
+  const h2 = vertical ? H * 0.275 : H * 0.335;
+  ctx.save();
+  ctx.fillStyle = `rgba(${A.voile},0.88)`;
+  ctx.strokeStyle = `rgba(${A.lueur},0.88)`;
+  ctx.lineWidth = Math.max(2.5, W * 0.003);
+  ctx.beginPath();
+  ctx.roundRect(xBox, y2, wBox, h2, W * 0.024);
+  ctx.fill();
+  ctx.stroke();
+  ctx.font = police(W * 0.022, P.texte, 700);
+  ctx.fillStyle = A.accent;
+  ctx.textBaseline = 'middle';
+  texteEspace(ctx, 'CE QUI EST ÉCRIT', W / 2, y2 + h2 * 0.16, W * 0.0045);
+  const reserveSrc = jour.source ? h2 * 0.19 : 0;
+  blocTexte(ctx, decouper(jour.verdict || 'Écris la vérité ou le verset…', jour.verdict || ''), {
+    x: xBox + W * 0.05, largeur: wBox - W * 0.1, y: y2 + h2 * 0.24, hauteur: h2 * 0.66 - reserveSrc,
+    tailleMax: W * 0.06, tailleMin: W * 0.032, famille: P.titre, poids: 700, couleurDore: A.accentClair, italiqueDore: true, interligne: 1.24,
+  });
+  if (jour.source) {
+    ctx.font = police(W * 0.028, P.texte, 600, 'italic');
+    ctx.fillStyle = C.brume;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('— ' + jour.source, W / 2, y2 + h2 * 0.87);
+  }
+  ctx.restore();
+
+  dessinerSignature(ctx, W / 2, vertical ? H * 0.785 : H * 0.875, W, { compte });
+}
