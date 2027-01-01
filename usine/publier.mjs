@@ -281,6 +281,73 @@ const RESEAUX = {
       return { liens: [lien.permalink || `https://www.instagram.com/${ig.username}/`] };
     },
   },
+
+  youtube: {
+    libelle: 'YouTube Shorts',
+    pret: () => Boolean(process.env.YOUTUBE_CLIENT_ID && process.env.YOUTUBE_CLIENT_SECRET && process.env.YOUTUBE_REFRESH_TOKEN),
+    manque: 'les secrets YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET et YOUTUBE_REFRESH_TOKEN',
+
+    async _token() {
+      const r = await fetch('https://oauth2.googleapis.com/token', {
+        method: 'POST',
+        headers: { 'content-type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({
+          client_id: process.env.YOUTUBE_CLIENT_ID.trim(),
+          client_secret: process.env.YOUTUBE_CLIENT_SECRET.trim(),
+          refresh_token: process.env.YOUTUBE_REFRESH_TOKEN.trim(),
+          grant_type: 'refresh_token',
+        }),
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok || !d.access_token) throw new Error(`YouTube OAuth : ${d.error_description || d.error || `HTTP ${r.status}`}`);
+      return d.access_token;
+    },
+
+    async verifier() {
+      const tok = await this._token();
+      const r = await fetch('https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true', {
+        headers: { authorization: `Bearer ${tok}` },
+      });
+      const d = await r.json().catch(() => ({}));
+      const ch = d.items?.[0];
+      if (!r.ok || !ch) throw new Error(`YouTube chaîne introuvable (${d.error?.message || `HTTP ${r.status}`})`);
+      return `chaîne « ${ch.snippet.title} » (${ch.snippet.customUrl || ch.id})`;
+    },
+
+    apercu: (pack) => [
+      `Short ${pack.fichiers.video.nom} (${pack.fichiers.video.duree} s) « ${pack.titre} #Shorts »`,
+    ],
+
+    async publier(pack) {
+      const tok = await this._token();
+      const video = await telecharger(pack, 'video');
+      const titre = `${pack.titre} #Shorts`.slice(0, 100);
+      const description = pack.legendes.youtube || pack.legendes.tiktok || pack.titre;
+      const init = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {
+        method: 'POST',
+        headers: {
+          authorization: `Bearer ${tok}`,
+          'content-type': 'application/json; charset=UTF-8',
+          'x-upload-content-length': String(video.octets.length),
+          'x-upload-content-type': 'video/mp4',
+        },
+        body: JSON.stringify({
+          snippet: { title: titre, description, categoryId: '22', defaultLanguage: 'fr' },
+          status: { privacyStatus: 'public', selfDeclaredMadeForKids: false },
+        }),
+      });
+      const uploadUrl = init.headers.get('location');
+      if (!init.ok || !uploadUrl) throw new Error(`YouTube init upload : HTTP ${init.status}`);
+      const up = await fetch(uploadUrl, {
+        method: 'PUT',
+        headers: { 'content-type': 'video/mp4', 'content-length': String(video.octets.length) },
+        body: video.octets,
+      });
+      const res = await up.json().catch(() => ({}));
+      if (!up.ok || !res.id) throw new Error(`YouTube upload : ${res.error?.message || `HTTP ${up.status}`}`);
+      return { liens: [`https://youtube.com/shorts/${res.id}`] };
+    },
+  },
 };
 
 // --- Journal : ce qui a déjà été publié ---

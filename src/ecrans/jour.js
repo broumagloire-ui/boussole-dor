@@ -1,7 +1,7 @@
 // Vue d'un jour (ou d'un bonus) : aperçu image/vidéo/audio, publication réseau par réseau, textes, défi.
-import { jourDe, estBonus, medias, telecharger, infosEnLigne, cleDuJour } from '../packs.js';
+import { jourDe, estBonus, medias, telecharger, infosEnLigne, cleDuJour, adresse } from '../packs.js';
 import { RESEAUX, FORMATS, partager, appsInstallees, estInstalle } from '../partage.js';
-import { imageCarte } from '../rendu.js';
+import { imageCarte, imagesCarrousel } from '../rendu.js';
 import { publies, reglages, serie } from '../etat.js';
 import { etiquette, libelleDate, legende, texteAudio, aujourdhui, ajouterJours, THEMES } from '../commun/calendrier.js';
 import { voixDuJour, libelleVoix } from '../commun/voix.js';
@@ -9,8 +9,9 @@ import { esc, phraseHtml, toast, ouvrirFeuille, fermerFeuille, formatOctets, ICO
 import { copier, vibrer, estNatif } from '../natif.js';
 import { rappelsAutorises, demanderRappels } from '../rappels.js';
 
-const ONGLETS = { carre: 'Post', statut: 'Statut', video: 'Vidéo', audio: 'Audio' };
+const ONGLETS = { carre: 'Post', carrousel: 'Carrousel', statut: 'Statut', video: 'Vidéo', audio: 'Audio' };
 let onglet = 'carre';
+let idxSlide = 0;
 
 const salut = () => { const h = new Date().getHours(); return h < 12 ? 'Bonjour' : h < 18 ? 'Bon après-midi' : 'Bonsoir'; };
 
@@ -118,6 +119,26 @@ export async function vueJour(racine, cle, { accueil = false } = {}) {
       const src = med[onglet] || (await imageCarte(j, onglet));
       z.innerHTML = `<div class="apercu ${onglet === 'statut' ? 'vertical' : ''}"><img alt="Image du jour" src="${src}"></div>${bandeauMaj}`;
       $('[data-maj-pack]', z)?.addEventListener('click', (e) => lancerTelechargement(z, e.target));
+      return;
+    }
+    if (onglet === 'carrousel') {
+      const enLigneSlides = enLigne?.carrousel?.length
+        ? enLigne.carrousel.map((s) => `${adresse()}${cle}/${s.nom}?v=${enLigne.version}`)
+        : null;
+      const slides = enLigneSlides || (await imagesCarrousel(j));
+      idxSlide = Math.max(0, Math.min(idxSlide, slides.length - 1));
+      const afficherSlide = () => {
+        z.innerHTML = `<div class="apercu"><img alt="Slide ${idxSlide + 1}/${slides.length}" src="${slides[idxSlide]}"></div>
+          <div class="ligne-titre" style="margin-top:10px">
+            <button class="bouton secondaire petit" data-prev ${idxSlide === 0 ? 'disabled' : ''}>‹ Préc.</button>
+            <span class="petit brume">Slide ${idxSlide + 1} / ${slides.length}</span>
+            <button class="bouton secondaire petit" data-next ${idxSlide === slides.length - 1 ? 'disabled' : ''}>Suiv. ›</button>
+          </div>${bandeauMaj}`;
+        $('[data-prev]', z)?.addEventListener('click', () => { if (idxSlide > 0) { idxSlide--; afficherSlide(); } });
+        $('[data-next]', z)?.addEventListener('click', () => { if (idxSlide < slides.length - 1) { idxSlide++; afficherSlide(); } });
+        $('[data-maj-pack]', z)?.addEventListener('click', (e) => lancerTelechargement(z, e.target));
+      };
+      afficherSlide();
       return;
     }
     if (med[onglet]) {

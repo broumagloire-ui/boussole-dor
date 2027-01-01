@@ -28,13 +28,14 @@ const opt = (n, def) => {
   return args[i + 1] && !args[i + 1].startsWith('--') ? args[i + 1] : true;
 };
 const cfg = JSON.parse(readFileSync(path.join(RACINE, 'usine', 'config.json'), 'utf8'));
-const SORTIE = path.resolve(RACINE, opt('sortie', 'packs'));
+const LANGUE = String(opt('langue', 'fr')).toLowerCase();
+const SORTIE = path.resolve(RACINE, opt('sortie', LANGUE === 'fr' ? 'packs' : `packs-${LANGUE}`));
 const CACHE = path.join(RACINE, 'voix-cache');
 const sansVideo = opt('sans-video', false);
 const forcer = opt('forcer', false);
 const sha = (s) => createHash('sha1').update(s).digest('hex');
 
-const banque = chargerBanque();
+const banque = chargerBanque(LANGUE);
 let dates = [];
 if (opt('fenetre', false)) {
   const auj = aujourdhui(new Date());
@@ -44,12 +45,12 @@ if (opt('fenetre', false)) {
   for (let d = du; d <= au; d = ajouterJours(d, 1)) dates.push(d);
 }
 const manquantes = dates.filter((d) => !banque.has(d));
-if (manquantes.length) console.warn(`⚠ Pas de contenu pour : ${manquantes.join(', ')}`);
+if (manquantes.length) console.warn(`⚠ Pas de contenu (${LANGUE}) pour : ${manquantes.join(', ')}`);
 dates = dates.filter((d) => banque.has(d));
 
 // Éléments à fabriquer (clé = sous-dossier de sortie) : les jours, plus les bonus avec --bonus
 const elements = new Map(dates.map((d) => [d, { j: banque.get(d), v: voixDuJour(d) }]));
-if (opt('bonus', false)) chargerBonus().forEach((b, i) => elements.set('bonus/' + b.id, { j: b, v: voixDuJour('bonus', i), bonus: true }));
+if (opt('bonus', false)) chargerBonus(LANGUE).forEach((b, i) => elements.set('bonus/' + b.id, { j: b, v: voixDuJour('bonus', i), bonus: true }));
 const versionDe = (k) => {
   const { j, v } = elements.get(k);
   // (v.duo ? 'duo' : 'solo') : même empreinte qu'avant pour les packs en duo déjà fabriqués
