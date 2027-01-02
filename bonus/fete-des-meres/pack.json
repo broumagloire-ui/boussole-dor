@@ -1,0 +1,86 @@
+{
+ "date": null,
+ "id": "fete-des-meres",
+ "version": "e75890318ac3",
+ "theme": "special",
+ "titre": "Bonne fête maman",
+ "etiquette": "Fête des mères",
+ "voix": {
+  "mode": "duo",
+  "principale": "Vivienne",
+  "seconde": "Iapetus",
+  "libelle": "Vivienne & Iapetus"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "fete-des-meres",
+  "theme": "special",
+  "etiquette": "Fête des mères",
+  "titre": "Bonne fête maman",
+  "phrase": "Elle a sacrifié son sommeil, ses rêves et parfois son repas pour toi. Aujourd'hui, dis-lui merci.",
+  "or": "dis-lui merci",
+  "legende": "Bonne fête à toutes les mamans ! 💐❤️\n\nÀ celles qui se lèvent avant tout le monde, qui portent la maison sur leurs épaules, qui vendent au marché sous le soleil pour payer l'école, qui prient pour leurs enfants chaque soir.\n\nAux mamans de cœur aussi : tantes, grand-mères, grandes sœurs, femmes qui élèvent des enfants qui ne sont pas les leurs.\n\nÉcris un mot pour ta maman en commentaire 👇",
+  "action": "Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.",
+  "voix": "Bonne fête à toutes les mamans ! À celles qui se lèvent avant tout le monde. À celles qui portent la maison sur leurs épaules. Elle a sacrifié son sommeil, ses rêves, et parfois son repas pour toi. Aujourd'hui, dis-lui merci. Et à toutes les mamans de cœur : merci aussi.",
+  "tags": [
+   "#FeteDesMeres"
+  ]
+ },
+ "legendes": {
+  "facebook": "[Fête des mères]\n\nBonne fête à toutes les mamans ! 💐❤️\n\nÀ celles qui se lèvent avant tout le monde, qui portent la maison sur leurs épaules, qui vendent au marché sous le soleil pour payer l'école, qui prient pour leurs enfants chaque soir.\n\nAux mamans de cœur aussi : tantes, grand-mères, grandes sœurs, femmes qui élèvent des enfants qui ne sont pas les leurs.\n\nÉcris un mot pour ta maman en commentaire 👇\n\n👉 Défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Verite #FeteDesMeres",
+  "instagram": "[Fête des mères]\n\nBonne fête à toutes les mamans ! 💐❤️\n\nÀ celles qui se lèvent avant tout le monde, qui portent la maison sur leurs épaules, qui vendent au marché sous le soleil pour payer l'école, qui prient pour leurs enfants chaque soir.\n\nAux mamans de cœur aussi : tantes, grand-mères, grandes sœurs, femmes qui élèvent des enfants qui ne sont pas les leurs.\n\nÉcris un mot pour ta maman en commentaire 👇\n\n👉 Défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Verite #FeteDesMeres",
+  "telegram": "[Fête des mères]\n\nBonne fête à toutes les mamans ! 💐❤️\n\nÀ celles qui se lèvent avant tout le monde, qui portent la maison sur leurs épaules, qui vendent au marché sous le soleil pour payer l'école, qui prient pour leurs enfants chaque soir.\n\nAux mamans de cœur aussi : tantes, grand-mères, grandes sœurs, femmes qui élèvent des enfants qui ne sont pas les leurs.\n\nÉcris un mot pour ta maman en commentaire 👇\n\n👉 Défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Verite #FeteDesMeres",
+  "tiktok": "[Fête des mères]\n\nBonne fête à toutes les mamans !\n\nEt toi, qu'en penses-tu ? Dis-le en commentaire 👇\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n#BoussoleDOr #Sagesse #Verite #FeteDesMeres",
+  "youtube": "[Fête des mères]\n\nBonne fête à toutes les mamans !\n\nEt toi, qu'en penses-tu ? Dis-le en commentaire 👇\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n#BoussoleDOr #Sagesse #Verite #FeteDesMeres",
+  "threads": "[Fête des mères]\n\n« Elle a sacrifié son sommeil, ses rêves et parfois son repas pour toi. Aujourd'hui, dis-lui merci. »\n\nEt toi, qu'en penses-tu ? Dis-le en commentaire 👇\n\n🧭 Boussole d'Or · @boussoledorcoach",
+  "statut": "[Fête des mères]\n\nElle a sacrifié son sommeil, ses rêves et parfois son repas pour toi. Aujourd'hui, dis-lui merci.\n\n🧭 Boussole d'Or · @boussoledorcoach"
+ },
+ "texteAudio": "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci. Bonne fête à toutes les mamans ! À celles qui se lèvent avant tout le monde. À celles qui portent la maison sur leurs épaules. Elle a sacrifié son sommeil, ses rêves, et parfois son repas pour toi. Aujourd'hui, dis-lui merci. Et à toutes les mamans de cœur : merci aussi. Ton défi du jour : Appelle ou va voir ta mère (ou une maman de cœur) aujourd'hui, et dis-lui merci pour une chose précise. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 163904
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 180468
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 38.4,
+   "octets": 462097
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 23.4,
+   "octets": 2623557
+  }
+ },
+ "carrousel": [
+  {
+   "nom": "carrousel-1.jpg",
+   "octets": 111117
+  },
+  {
+   "nom": "carrousel-2.jpg",
+   "octets": 119819
+  },
+  {
+   "nom": "carrousel-3.jpg",
+   "octets": 151222
+  },
+  {
+   "nom": "carrousel-4.jpg",
+   "octets": 189403
+  },
+  {
+   "nom": "carrousel-5.jpg",
+   "octets": 169464
+  },
+  {
+   "nom": "carrousel-6.jpg",
+   "octets": 141786
+  }
+ ],
+ "fabrique": "2027-01-02T06:48:26.700Z"
+}

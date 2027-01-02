@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-25",
+ "id": "2027-01-25",
+ "version": "4e7a41b7c31f",
+ "theme": "demarrer",
+ "titre": "Recommence, tout simplement",
+ "etiquette": "lundi · Démarre fort",
+ "voix": {
+  "mode": "duo",
+  "principale": "Algieba",
+  "seconde": "Aoede",
+  "libelle": "Algieba & Aoede"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-25",
+  "titre": "Recommence, tout simplement",
+  "phrase": "Tu as lâché tes bonnes résolutions ? Pas grave. Tu n'as pas besoin d'attendre l'année prochaine pour recommencer.",
+  "or": "recommencer",
+  "legende": "Fin janvier : c'est le moment où la plupart des résolutions sont abandonnées. Si c'est ton cas, tu n'es pas seul 😅\n\nMais voici la bonne nouvelle : il n'y a pas de date limite pour recommencer. Pas besoin d'attendre lundi, le mois prochain ou le 1er janvier 2028.\n\nTomber, c'est normal. Rester par terre, c'est un choix. Reprends là où tu t'es arrêté, sans te juger.\n\nQuelle résolution veux-tu reprendre dès aujourd'hui ? 👇",
+  "action": "Reprends aujourd'hui une bonne habitude que tu as abandonnée ce mois-ci, même en version réduite.",
+  "voix": "Fin janvier. C'est le moment où la plupart des résolutions sont abandonnées. C'est ton cas ? Pas grave. Il n'y a pas de date limite pour recommencer. Pas besoin d'attendre lundi, ni l'année prochaine. Tomber, c'est normal. Rester par terre, c'est un choix. Reprends, tout simplement, aujourd'hui.",
+  "theme": "demarrer"
+ },
+ "legendes": {
+  "facebook": "Fin janvier : c'est le moment où la plupart des résolutions sont abandonnées. Si c'est ton cas, tu n'es pas seul 😅\n\nMais voici la bonne nouvelle : il n'y a pas de date limite pour recommencer. Pas besoin d'attendre lundi, le mois prochain ou le 1er janvier 2028.\n\nTomber, c'est normal. Rester par terre, c'est un choix. Reprends là où tu t'es arrêté, sans te juger.\n\nQuelle résolution veux-tu reprendre dès aujourd'hui ? 👇\n\n👉 Défi du jour : Reprends aujourd'hui une bonne habitude que tu as abandonnée ce mois-ci, même en version réduite.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Discipline #Cap",
+  "instagram": "Fin janvier : c'est le moment où la plupart des résolutions sont abandonnées. Si c'est ton cas, tu n'es pas seul 😅\n\nMais voici la bonne nouvelle : il n'y a pas de date limite pour recommencer. Pas besoin d'attendre lundi, le mois prochain ou le 1er janvier 2028.\n\nTomber, c'est normal. Rester par terre, c'est un choix. Reprends là où tu t'es arrêté, sans te juger.\n\nQuelle résolution veux-tu reprendre dès aujourd'hui ? 👇\n\n👉 Défi du jour : Reprends aujourd'hui une bonne habitude que tu as abandonnée ce mois-ci, même en version réduite.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Discipline #Cap",
+  "telegram": "Fin janvier : c'est le moment où la plupart des résolutions sont abandonnées. Si c'est ton cas, tu n'es pas seul 😅\n\nMais voici la bonne nouvelle : il n'y a pas de date limite pour recommencer. Pas besoin d'attendre lundi, le mois prochain ou le 1er janvier 2028.\n\nTomber, c'est normal. Rester par terre, c'est un choix. Reprends là où tu t'es arrêté, sans te juger.\n\nQuelle résolution veux-tu reprendre dès aujourd'hui ? 👇\n\n👉 Défi du jour : Reprends aujourd'hui une bonne habitude que tu as abandonnée ce mois-ci, même en version réduite.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Discipline #Cap",
+  "tiktok": "Fin janvier.\n\nQuelle résolution veux-tu reprendre dès aujourd'hui ? 👇\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n#BoussoleDOr #Sagesse #Discipline #Cap",
+  "youtube": "Recommence, tout simplement #Shorts",
+  "threads": "« Tu as lâché tes bonnes résolutions ? Pas grave. Tu n'as pas besoin d'attendre l'année prochaine pour recommencer. »\n\nQuelle résolution veux-tu reprendre dès aujourd'hui ? 👇\n\n🧭 Boussole d'Or · @boussoledorcoach",
+  "statut": "Tu as lâché tes bonnes résolutions ? Pas grave. Tu n'as pas besoin d'attendre l'année prochaine pour recommencer.\n\n🧭 Boussole d'Or · @boussoledorcoach"
+ },
+ "texteAudio": "Bonjour à toi qui avances chaque jour. Ici Boussole d'Or. Fin janvier. C'est le moment où la plupart des résolutions sont abandonnées. C'est ton cas ? Pas grave. Il n'y a pas de date limite pour recommencer. Pas besoin d'attendre lundi, ni l'année prochaine. Tomber, c'est normal. Rester par terre, c'est un choix. Reprends, tout simplement, aujourd'hui. Ton défi du jour : Reprends aujourd'hui une bonne habitude que tu as abandonnée ce mois-ci, même en version réduite. Prends soin de toi, et surtout, garde le cap. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 212767
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 236372
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 41.1,
+   "octets": 493758
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 24.4,
+   "octets": 4446419
+  }
+ },
+ "carrousel": [
+  {
+   "nom": "carrousel-1.jpg",
+   "octets": 167184
+  },
+  {
+   "nom": "carrousel-2.jpg",
+   "octets": 168034
+  },
+  {
+   "nom": "carrousel-3.jpg",
+   "octets": 180076
+  },
+  {
+   "nom": "carrousel-4.jpg",
+   "octets": 202847
+  },
+  {
+   "nom": "carrousel-5.jpg",
+   "octets": 212891
+  },
+  {
+   "nom": "carrousel-6.jpg",
+   "octets": 192584
+  }
+ ],
+ "fabrique": "2027-01-02T15:54:08.315Z"
+}

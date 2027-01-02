@@ -1,0 +1,86 @@
+{
+ "date": null,
+ "id": "anniversaire",
+ "version": "1dcc5fd865d6",
+ "theme": "special",
+ "titre": "Joyeux anniversaire",
+ "etiquette": "Joyeux anniversaire",
+ "voix": {
+  "mode": "duo",
+  "principale": "Iapetus",
+  "seconde": "Vivienne",
+  "libelle": "Iapetus & Vivienne"
+ },
+ "provisoire": false,
+ "jour": {
+  "id": "anniversaire",
+  "theme": "special",
+  "etiquette": "Joyeux anniversaire",
+  "titre": "Joyeux anniversaire",
+  "phrase": "Une année de plus, c'est une année de leçons, de courage et de grâce. Que la nouvelle soit encore plus belle !",
+  "or": "encore plus belle",
+  "legende": "Joyeux anniversaire ! 🎂🎉\n\nAujourd'hui, on célèbre une personne précieuse. Une année de plus de vie, de combats gagnés, de rires partagés et de leçons apprises.\n\nQue cette nouvelle année t'apporte la santé, la paix, la réussite dans tes projets et beaucoup d'amour autour de toi.\n\nAjoute tes vœux en commentaire 👇",
+  "action": "Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.",
+  "voix": "Joyeux anniversaire ! Une année de plus, c'est une année de leçons, de courage et de grâce. Que cette nouvelle année t'apporte la santé, la paix, la réussite et beaucoup d'amour. Et qu'elle soit encore plus belle que la précédente. Bonne fête, de la part de toute la famille Boussole d'Or !",
+  "tags": [
+   "#JoyeuxAnniversaire"
+  ]
+ },
+ "legendes": {
+  "facebook": "[Joyeux anniversaire]\n\nJoyeux anniversaire ! 🎂🎉\n\nAujourd'hui, on célèbre une personne précieuse. Une année de plus de vie, de combats gagnés, de rires partagés et de leçons apprises.\n\nQue cette nouvelle année t'apporte la santé, la paix, la réussite dans tes projets et beaucoup d'amour autour de toi.\n\nAjoute tes vœux en commentaire 👇\n\n👉 Défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Verite #JoyeuxAnniversaire",
+  "instagram": "[Joyeux anniversaire]\n\nJoyeux anniversaire ! 🎂🎉\n\nAujourd'hui, on célèbre une personne précieuse. Une année de plus de vie, de combats gagnés, de rires partagés et de leçons apprises.\n\nQue cette nouvelle année t'apporte la santé, la paix, la réussite dans tes projets et beaucoup d'amour autour de toi.\n\nAjoute tes vœux en commentaire 👇\n\n👉 Défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Verite #JoyeuxAnniversaire",
+  "telegram": "[Joyeux anniversaire]\n\nJoyeux anniversaire ! 🎂🎉\n\nAujourd'hui, on célèbre une personne précieuse. Une année de plus de vie, de combats gagnés, de rires partagés et de leçons apprises.\n\nQue cette nouvelle année t'apporte la santé, la paix, la réussite dans tes projets et beaucoup d'amour autour de toi.\n\nAjoute tes vœux en commentaire 👇\n\n👉 Défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Verite #JoyeuxAnniversaire",
+  "tiktok": "[Joyeux anniversaire]\n\nJoyeux anniversaire !\n\nEt toi, qu'en penses-tu ? Dis-le en commentaire 👇\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n#BoussoleDOr #Sagesse #Verite #JoyeuxAnniversaire",
+  "youtube": "[Joyeux anniversaire]\n\nJoyeux anniversaire !\n\nEt toi, qu'en penses-tu ? Dis-le en commentaire 👇\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n#BoussoleDOr #Sagesse #Verite #JoyeuxAnniversaire",
+  "threads": "[Joyeux anniversaire]\n\n« Une année de plus, c'est une année de leçons, de courage et de grâce. Que la nouvelle soit encore plus belle ! »\n\nEt toi, qu'en penses-tu ? Dis-le en commentaire 👇\n\n🧭 Boussole d'Or · @boussoledorcoach",
+  "statut": "[Joyeux anniversaire]\n\nUne année de plus, c'est une année de leçons, de courage et de grâce. Que la nouvelle soit encore plus belle !\n\n🧭 Boussole d'Or · @boussoledorcoach"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Joyeux anniversaire ! Une année de plus, c'est une année de leçons, de courage et de grâce. Que cette nouvelle année t'apporte la santé, la paix, la réussite et beaucoup d'amour. Et qu'elle soit encore plus belle que la précédente. Bonne fête, de la part de toute la famille Boussole d'Or ! Ton défi du jour : Prends le temps d'écrire un vrai message personnalisé à la personne qui fête son anniversaire, pas seulement trois lettres. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 180076
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 196488
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 38.9,
+   "octets": 467113
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 21.4,
+   "octets": 2548877
+  }
+ },
+ "carrousel": [
+  {
+   "nom": "carrousel-1.jpg",
+   "octets": 115407
+  },
+  {
+   "nom": "carrousel-2.jpg",
+   "octets": 115912
+  },
+  {
+   "nom": "carrousel-3.jpg",
+   "octets": 162637
+  },
+  {
+   "nom": "carrousel-4.jpg",
+   "octets": 180446
+  },
+  {
+   "nom": "carrousel-5.jpg",
+   "octets": 190034
+  },
+  {
+   "nom": "carrousel-6.jpg",
+   "octets": 144274
+  }
+ ],
+ "fabrique": "2027-01-02T06:49:24.683Z"
+}

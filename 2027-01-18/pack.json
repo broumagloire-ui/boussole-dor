@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-18",
+ "id": "2027-01-18",
+ "version": "9a3b2320d62c",
+ "theme": "demarrer",
+ "titre": "Le plus dur d'abord",
+ "etiquette": "lundi · Démarre fort",
+ "voix": {
+  "mode": "duo",
+  "principale": "Despina",
+  "seconde": "Algieba",
+  "libelle": "Despina & Algieba"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-18",
+  "titre": "Le plus dur d'abord",
+  "phrase": "Commence ta journée par la tâche que tu as le moins envie de faire. Le reste te paraîtra léger.",
+  "or": "le moins envie de faire",
+  "legende": "Tu connais ce sentiment : une tâche désagréable qui te suit toute la journée comme une ombre. Un appel difficile, un dossier compliqué, une révision ennuyeuse… 😩\n\nAstuce : fais-la en premier, le matin, quand ton énergie est au maximum. Une fois terminée, tu te sens libéré et fier, et tout le reste devient plus facile.\n\nCette semaine, attaque le plus dur d'abord.\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇",
+  "action": "Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste.",
+  "voix": "Tu connais ce sentiment ? Une tâche désagréable qui te suit toute la journée comme une ombre. Astuce : commence ta journée par la tâche que tu as le moins envie de faire. Le matin, ton énergie est au maximum. Une fois terminée, tu te sens libéré. Et le reste te paraîtra léger.",
+  "theme": "demarrer"
+ },
+ "legendes": {
+  "facebook": "Tu connais ce sentiment : une tâche désagréable qui te suit toute la journée comme une ombre. Un appel difficile, un dossier compliqué, une révision ennuyeuse… 😩\n\nAstuce : fais-la en premier, le matin, quand ton énergie est au maximum. Une fois terminée, tu te sens libéré et fier, et tout le reste devient plus facile.\n\nCette semaine, attaque le plus dur d'abord.\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇\n\n👉 Défi du jour : Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Discipline #Cap",
+  "instagram": "Tu connais ce sentiment : une tâche désagréable qui te suit toute la journée comme une ombre. Un appel difficile, un dossier compliqué, une révision ennuyeuse… 😩\n\nAstuce : fais-la en premier, le matin, quand ton énergie est au maximum. Une fois terminée, tu te sens libéré et fier, et tout le reste devient plus facile.\n\nCette semaine, attaque le plus dur d'abord.\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇\n\n👉 Défi du jour : Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Discipline #Cap",
+  "telegram": "Tu connais ce sentiment : une tâche désagréable qui te suit toute la journée comme une ombre. Un appel difficile, un dossier compliqué, une révision ennuyeuse… 😩\n\nAstuce : fais-la en premier, le matin, quand ton énergie est au maximum. Une fois terminée, tu te sens libéré et fier, et tout le reste devient plus facile.\n\nCette semaine, attaque le plus dur d'abord.\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇\n\n👉 Défi du jour : Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Discipline #Cap",
+  "tiktok": "Tu connais ce sentiment ?\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n#BoussoleDOr #Sagesse #Discipline #Cap",
+  "youtube": "Le plus dur d'abord #Shorts",
+  "threads": "« Commence ta journée par la tâche que tu as le moins envie de faire. Le reste te paraîtra léger. »\n\nQuelle est LA tâche que tu repousses ? Dis-la, ça engage 👇\n\n🧭 Boussole d'Or · @boussoledorcoach",
+  "statut": "Commence ta journée par la tâche que tu as le moins envie de faire. Le reste te paraîtra léger.\n\n🧭 Boussole d'Or · @boussoledorcoach"
+ },
+ "texteAudio": "Bonjour à toi qui avances chaque jour. Ici Boussole d'Or. Tu connais ce sentiment ? Une tâche désagréable qui te suit toute la journée comme une ombre. Astuce : commence ta journée par la tâche que tu as le moins envie de faire. Le matin, ton énergie est au maximum. Une fois terminée, tu te sens libéré. Et le reste te paraîtra léger. Ton défi du jour : Demain, fais en premier la tâche que tu repousses depuis le plus longtemps, avant tout le reste. Tu n'es pas seul. Garde le cap, et à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 200687
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 221991
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 36.6,
+   "octets": 440468
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 25.3,
+   "octets": 4746456
+  }
+ },
+ "carrousel": [
+  {
+   "nom": "carrousel-1.jpg",
+   "octets": 156894
+  },
+  {
+   "nom": "carrousel-2.jpg",
+   "octets": 171273
+  },
+  {
+   "nom": "carrousel-3.jpg",
+   "octets": 177515
+  },
+  {
+   "nom": "carrousel-4.jpg",
+   "octets": 211843
+  },
+  {
+   "nom": "carrousel-5.jpg",
+   "octets": 209297
+  },
+  {
+   "nom": "carrousel-6.jpg",
+   "octets": 194826
+  }
+ ],
+ "fabrique": "2027-01-02T15:53:02.154Z"
+}

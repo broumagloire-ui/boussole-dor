@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-30",
+ "id": "2026-12-30",
+ "version": "941e7f1261cf",
+ "theme": "foi",
+ "titre": "Prophète ou JE SUIS ?",
+ "etiquette": "Fondations · Ép. 3",
+ "voix": {
+  "mode": "duo",
+  "principale": "Algieba",
+  "seconde": "Despina",
+  "libelle": "Algieba & Despina"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2026-12-30",
+  "theme": "foi",
+  "etiquette": "Fondations · 03",
+  "titre": "Prophète ou JE SUIS ?",
+  "accroche": "UN SIMPLE PROPHÈTE ? | IL FERME LA PORTE.",
+  "mythe": "Jésus était juste un grand maître de morale.",
+  "verdict": "Avant qu'Abraham fût, je suis. Qui dis-tu qu'il est ?",
+  "phrase": "Avant de te demander ce qu'il faut faire, l'Évangile te pose une seule question : qui dis-tu que je suis ?",
+  "or": "qui dis-tu que je suis",
+  "motsOr": [
+   "prophète",
+   "morale",
+   "case",
+   "jean",
+   "abraham",
+   "suis",
+   "exode",
+   "moïse",
+   "nom",
+   "pierres",
+   "lapider",
+   "matthieu",
+   "question"
+  ],
+  "decors": [
+   "fondations.jpg",
+   "jesuis_buisson.jpg",
+   "jesuis_pierres.jpg"
+  ],
+  "scenes": [
+   {
+    "decor": "fondations.jpg",
+    "source": "Matthieu 16:15"
+   },
+   {
+    "decor": "jesuis_buisson.jpg",
+    "mot": "exode",
+    "source": "Exode 3:14"
+   },
+   {
+    "decor": "jesuis_pierres.jpg",
+    "mot": "pierres",
+    "source": "Jean 8:58-59"
+   }
+  ],
+  "source": "Matthieu 16:15",
+  "legende": "Beaucoup essaient de ranger Jésus dans la case d'un bon maître de morale ou d'un simple prophète. Lui-même brise cette case.\n\nJean 8:58-59 (LSG) : « Jésus leur dit : En vérité, en vérité, je vous le dis, avant qu'Abraham fût, je suis. Là-dessus, ils prirent des pierres pour les jeter contre lui ; mais Jésus se cacha, et il sortit du temple. »\n\nIl reprend mot pour mot la déclaration de Dieu à Moïse en Exode 3:14 (LSG) : « Dieu dit à Moïse : Je suis celui qui suis. Et il ajouta : C'est ainsi que tu répondras aux enfants d'Israël : Celui qui s'appelle \"je suis\" m'a envoyé vers vous. »\n\nAlors la question de Matthieu 16:15 te regarde droit dans les yeux : « Et vous, qui dites-vous que je suis ? »\n\nComment réponds-tu personnellement à cette question ? 👇",
+  "action": "Lis aujourd'hui Jean chapitre 8 versets 51 à 59 en entier, et note ce qui t'interpelle dans les paroles de Jésus.",
+  "voix": "Jésus était-il juste un bon maître de morale ? Lui-même refuse fermement cette case. Beaucoup l'admirent de loin comme un sage ou un simple prophète, mais ses propres paroles ne laissent aucune place à ce compromis commode. Écoute Jean, chapitre huit, verset cinquante-huit : Jésus leur dit : en vérité, en vérité, je vous le dis, avant qu'Abraham fût, je suis. Pourquoi ses auditeurs ont-ils immédiatement réagi ? Parce qu'en Exode, chapitre trois, verset quatorze, lorsque Moïse demande son nom à Dieu devant le buisson ardent, l'Éternel répond : je suis celui qui suis ; celui qui s'appelle je suis m'a envoyé vers vous. C'est exactement pour cela qu'au verset cinquante-neuf, ils prirent aussitôt des pierres pour les jeter contre lui. Jésus ne te laisse pas le ranger dans une simple étagère d'histoire : la question de Matthieu, chapitre seize, verset quinze te regarde droit dans les yeux. Et toi, qui dis-tu qu'il est ?",
+  "tags": [
+   "#Fondations",
+   "#Evangile"
+  ]
+ },
+ "legendes": {
+  "facebook": "[Fondations · Ép. 3]\n\nBeaucoup essaient de ranger Jésus dans la case d'un bon maître de morale ou d'un simple prophète. Lui-même brise cette case.\n\nJean 8:58-59 (LSG) : « Jésus leur dit : En vérité, en vérité, je vous le dis, avant qu'Abraham fût, je suis. Là-dessus, ils prirent des pierres pour les jeter contre lui ; mais Jésus se cacha, et il sortit du temple. »\n\nIl reprend mot pour mot la déclaration de Dieu à Moïse en Exode 3:14 (LSG) : « Dieu dit à Moïse : Je suis celui qui suis. Et il ajouta : C'est ainsi que tu répondras aux enfants d'Israël : Celui qui s'appelle \"je suis\" m'a envoyé vers vous. »\n\nAlors la question de Matthieu 16:15 te regarde droit dans les yeux : « Et vous, qui dites-vous que je suis ? »\n\nComment réponds-tu personnellement à cette question ? 👇\n\n👉 Défi du jour : Lis aujourd'hui Jean chapitre 8 versets 51 à 59 en entier, et note ce qui t'interpelle dans les paroles de Jésus.\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 4 demain.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Bible #Foi #Fondations #Evangile",
+  "instagram": "[Fondations · Ép. 3]\n\nBeaucoup essaient de ranger Jésus dans la case d'un bon maître de morale ou d'un simple prophète. Lui-même brise cette case.\n\nJean 8:58-59 (LSG) : « Jésus leur dit : En vérité, en vérité, je vous le dis, avant qu'Abraham fût, je suis. Là-dessus, ils prirent des pierres pour les jeter contre lui ; mais Jésus se cacha, et il sortit du temple. »\n\nIl reprend mot pour mot la déclaration de Dieu à Moïse en Exode 3:14 (LSG) : « Dieu dit à Moïse : Je suis celui qui suis. Et il ajouta : C'est ainsi que tu répondras aux enfants d'Israël : Celui qui s'appelle \"je suis\" m'a envoyé vers vous. »\n\nAlors la question de Matthieu 16:15 te regarde droit dans les yeux : « Et vous, qui dites-vous que je suis ? »\n\nComment réponds-tu personnellement à cette question ? 👇\n\n👉 Défi du jour : Lis aujourd'hui Jean chapitre 8 versets 51 à 59 en entier, et note ce qui t'interpelle dans les paroles de Jésus.\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 4 demain.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Bible #Foi #Fondations #Evangile",
+  "telegram": "[Fondations · Ép. 3]\n\nBeaucoup essaient de ranger Jésus dans la case d'un bon maître de morale ou d'un simple prophète. Lui-même brise cette case.\n\nJean 8:58-59 (LSG) : « Jésus leur dit : En vérité, en vérité, je vous le dis, avant qu'Abraham fût, je suis. Là-dessus, ils prirent des pierres pour les jeter contre lui ; mais Jésus se cacha, et il sortit du temple. »\n\nIl reprend mot pour mot la déclaration de Dieu à Moïse en Exode 3:14 (LSG) : « Dieu dit à Moïse : Je suis celui qui suis. Et il ajouta : C'est ainsi que tu répondras aux enfants d'Israël : Celui qui s'appelle \"je suis\" m'a envoyé vers vous. »\n\nAlors la question de Matthieu 16:15 te regarde droit dans les yeux : « Et vous, qui dites-vous que je suis ? »\n\nComment réponds-tu personnellement à cette question ? 👇\n\n👉 Défi du jour : Lis aujourd'hui Jean chapitre 8 versets 51 à 59 en entier, et note ce qui t'interpelle dans les paroles de Jésus.\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 4 demain.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Bible #Foi #Fondations #Evangile",
+  "tiktok": "[Fondations · Ép. 3]\n\nUN SIMPLE PROPHÈTE ? — IL FERME LA PORTE. (Matthieu 16:15)\n\nComment réponds-tu personnellement à cette question ? 👇\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 4 demain.\n\n#BoussoleDOr #Bible #Foi #Fondations #Evangile",
+  "youtube": "[Fondations · Ép. 3]\n\nUN SIMPLE PROPHÈTE ? — IL FERME LA PORTE. (Matthieu 16:15)\n\nComment réponds-tu personnellement à cette question ? 👇\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 4 demain.\n\n#BoussoleDOr #Bible #Foi #Fondations #Evangile",
+  "threads": "[Fondations · Ép. 3]\n\n« Avant de te demander ce qu'il faut faire, l'Évangile te pose une seule question : qui dis-tu que je suis ? » (Matthieu 16:15)\n\nComment réponds-tu personnellement à cette question ? 👇\n\n🧭 Boussole d'Or · @boussoledorcoach",
+  "statut": "[Fondations · Ép. 3]\n\nAvant de te demander ce qu'il faut faire, l'Évangile te pose une seule question : qui dis-tu que je suis ? (Matthieu 16:15)\n\n🧭 Boussole d'Or · @boussoledorcoach"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Jésus était-il juste un bon maître de morale ? Lui-même refuse fermement cette case. Beaucoup l'admirent de loin comme un sage ou un simple prophète, mais ses propres paroles ne laissent aucune place à ce compromis commode. Écoute Jean, chapitre huit, verset cinquante-huit : Jésus leur dit : en vérité, en vérité, je vous le dis, avant qu'Abraham fût, je suis. Pourquoi ses auditeurs ont-ils immédiatement réagi ? Parce qu'en Exode, chapitre trois, verset quatorze, lorsque Moïse demande son nom à Dieu devant le buisson ardent, l'Éternel répond : je suis celui qui suis ; celui qui s'appelle je suis m'a envoyé vers vous. C'est exactement pour cela qu'au verset cinquante-neuf, ils prirent aussitôt des pierres pour les jeter contre lui. Jésus ne te laisse pas le ranger dans une simple étagère d'histoire : la question de Matthieu, chapitre seize, verset quinze te regarde droit dans les yeux. Et toi, qui dis-tu qu'il est ? Ton défi du jour : Lis aujourd'hui Jean chapitre 8 versets 51 à 59 en entier, et note ce qui t'interpelle dans les paroles de Jésus. Si ce message t'a parlé, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 281429
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 357488
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 83.9,
+   "octets": 1008161
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 70.2,
+   "octets": 24935646
+  }
+ },
+ "carrousel": [
+  {
+   "nom": "carrousel-1.jpg",
+   "octets": 259682
+  },
+  {
+   "nom": "carrousel-2.jpg",
+   "octets": 268855
+  },
+  {
+   "nom": "carrousel-3.jpg",
+   "octets": 246577
+  },
+  {
+   "nom": "carrousel-4.jpg",
+   "octets": 295004
+  },
+  {
+   "nom": "carrousel-5.jpg",
+   "octets": 292123
+  },
+  {
+   "nom": "carrousel-6.jpg",
+   "octets": 290826
+  }
+ ],
+ "fabrique": "2027-01-02T06:28:04.554Z"
+}

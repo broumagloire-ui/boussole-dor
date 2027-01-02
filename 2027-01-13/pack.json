@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-13",
+ "id": "2027-01-13",
+ "version": "f0a4df4b11dc",
+ "theme": "business",
+ "titre": "Ton réseau, ta richesse",
+ "etiquette": "mercredi · Business & argent",
+ "voix": {
+  "mode": "solo",
+  "principale": "Algenib",
+  "seconde": null,
+  "libelle": "Algenib"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-13",
+  "titre": "Ton réseau, ta richesse",
+  "phrase": "Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais.",
+  "or": "une personne que tu connais",
+  "legende": "Un marché, un emploi, un bon fournisseur, un conseil qui change tout : très souvent, tout commence par une relation 🤝\n\nTon réseau, ce n'est pas seulement les gens importants. C'est ton ancien camarade de classe, ta voisine commerçante, le pasteur, l'imam, le chef de quartier, le client fidèle…\n\nSois quelqu'un sur qui on peut compter, reste en contact, rends service sans calculer. Les portes s'ouvriront.\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇",
+  "action": "Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.",
+  "voix": "Un marché, un emploi, un bon conseil… Très souvent, tout commence par une relation. Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais. Sois quelqu'un sur qui on peut compter. Reste en contact. Rends service sans calculer. Les portes finiront par s'ouvrir.",
+  "theme": "business"
+ },
+ "legendes": {
+  "facebook": "Un marché, un emploi, un bon fournisseur, un conseil qui change tout : très souvent, tout commence par une relation 🤝\n\nTon réseau, ce n'est pas seulement les gens importants. C'est ton ancien camarade de classe, ta voisine commerçante, le pasteur, l'imam, le chef de quartier, le client fidèle…\n\nSois quelqu'un sur qui on peut compter, reste en contact, rends service sans calculer. Les portes s'ouvriront.\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇\n\n👉 Défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Argent #Travail",
+  "instagram": "Un marché, un emploi, un bon fournisseur, un conseil qui change tout : très souvent, tout commence par une relation 🤝\n\nTon réseau, ce n'est pas seulement les gens importants. C'est ton ancien camarade de classe, ta voisine commerçante, le pasteur, l'imam, le chef de quartier, le client fidèle…\n\nSois quelqu'un sur qui on peut compter, reste en contact, rends service sans calculer. Les portes s'ouvriront.\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇\n\n👉 Défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Argent #Travail",
+  "telegram": "Un marché, un emploi, un bon fournisseur, un conseil qui change tout : très souvent, tout commence par une relation 🤝\n\nTon réseau, ce n'est pas seulement les gens importants. C'est ton ancien camarade de classe, ta voisine commerçante, le pasteur, l'imam, le chef de quartier, le client fidèle…\n\nSois quelqu'un sur qui on peut compter, reste en contact, rends service sans calculer. Les portes s'ouvriront.\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇\n\n👉 Défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Argent #Travail",
+  "tiktok": "Un marché, un emploi, un bon conseil…\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n#BoussoleDOr #Sagesse #Argent #Travail",
+  "youtube": "Ton réseau, ta richesse #Shorts",
+  "threads": "« Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais. »\n\nGrâce à qui as-tu eu ta plus belle opportunité ? 👇\n\n🧭 Boussole d'Or · @boussoledorcoach",
+  "statut": "Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais.\n\n🧭 Boussole d'Or · @boussoledorcoach"
+ },
+ "texteAudio": "Salut à toi ! C'est Boussole d'Or. Prends une petite minute pour toi. Un marché, un emploi, un bon conseil… Très souvent, tout commence par une relation. Les opportunités ne tombent pas du ciel. Elles passent souvent par une personne que tu connais. Sois quelqu'un sur qui on peut compter. Reste en contact. Rends service sans calculer. Les portes finiront par s'ouvrir. Ton défi du jour : Reprends contact aujourd'hui avec trois personnes de ton entourage que tu n'as pas appelées depuis longtemps. Si ce message t'a parlé, partage-le à quelqu'un qui en a besoin. À demain, la famille !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 253436
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 317370
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 39.5,
+   "octets": 475263
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 24.6,
+   "octets": 7330326
+  }
+ },
+ "carrousel": [
+  {
+   "nom": "carrousel-1.jpg",
+   "octets": 212034
+  },
+  {
+   "nom": "carrousel-2.jpg",
+   "octets": 219238
+  },
+  {
+   "nom": "carrousel-3.jpg",
+   "octets": 209017
+  },
+  {
+   "nom": "carrousel-4.jpg",
+   "octets": 265657
+  },
+  {
+   "nom": "carrousel-5.jpg",
+   "octets": 262977
+  },
+  {
+   "nom": "carrousel-6.jpg",
+   "octets": 232713
+  }
+ ],
+ "fabrique": "2027-01-02T15:51:53.874Z"
+}

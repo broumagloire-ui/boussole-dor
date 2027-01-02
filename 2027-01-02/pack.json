@@ -1,0 +1,129 @@
+{
+ "date": "2027-01-02",
+ "id": "2027-01-02",
+ "version": "59f1860802b3",
+ "theme": "sagesse",
+ "titre": "Dès lundi, on vérifie le texte",
+ "etiquette": "Prélude · Lundi 4 janv. · Ép. 1/2",
+ "voix": {
+  "mode": "solo",
+  "principale": "Algieba",
+  "seconde": null,
+  "libelle": "Algieba"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-02",
+  "theme": "sagesse",
+  "format": "impact",
+  "ambiance": "obsidienne",
+  "serie": {
+   "nom": "Prélude · Lundi 4 janv.",
+   "episode": 1,
+   "total": 2
+  },
+  "etiquette": "Prélude · 01/02",
+  "titre": "Dès lundi, on vérifie le texte",
+  "accroche": "ON T'A RÉPÉTÉ CES VERSETS | MAIS AS-TU LU LE TEXTE ?",
+  "mythe": "Si tout le monde cite un verset ainsi, c'est que c'est vrai.",
+  "verdict": "Examine chaque jour les Écritures pour vérifier ce qui est écrit.",
+  "phrase": "Pendant des années, on a répété des versets coupés en deux. Dès lundi, on ouvre le texte et on vérifie ce qui est vraiment écrit.",
+  "or": "vérifie ce qui est vraiment écrit",
+  "source": "Actes 17:11",
+  "motsOr": [
+   "slogans",
+   "Bérée",
+   "examinaient",
+   "exact",
+   "sept",
+   "abonne"
+  ],
+  "decors": [
+   "torah_beree.jpg",
+   "ecrit_invente.jpg",
+   "torah_rouleau.jpg"
+  ],
+  "scenes": [
+   {
+    "decor": "torah_beree.jpg",
+    "mot": "",
+    "source": "Actes 17:11"
+   },
+   {
+    "decor": "ecrit_invente.jpg",
+    "mot": "Bérée",
+    "source": "Actes 17:11"
+   },
+   {
+    "decor": "torah_rouleau.jpg",
+    "mot": "lundi",
+    "source": "Série · Dès lundi 4 janv."
+   }
+  ],
+  "question": "Quel verset biblique t'a le plus surpris quand tu l'as enfin lu en entier ? Dis-le en commentaire 👇",
+  "legende": "On répète des versets depuis l'enfance sans jamais lire la phrase d'avant. Résultat : on croit des slogans qui ne sont même pas dans la Bible.\n\nActes 17:11 salue les chrétiens de Bérée parce qu'ils examinaient chaque jour les Écritures pour vérifier si ce qu'on leur disait était exact.\n\nDès lundi 4 janvier, nouvelle série en 7 épisodes : « 7 versets que tout le monde cite mal ».\n\nQuel verset biblique t'a le plus surpris quand tu l'as enfin lu en entier ? Dis-le en commentaire 👇",
+  "action": "Ouvre un passage que tu cites souvent par cœur et lis les trois versets qui le précèdent.",
+  "voix": "On répète des versets depuis l'enfance, sans jamais lire la phrase d'avant. Résultat : on croit des slogans qui ne sont même pas dans la Bible. Les chrétiens de Bérée, dans les Actes, chapitre dix-sept, verset onze, avaient une règle simple : ils examinaient chaque jour les Écritures pour voir si ce qu'on leur disait était exact. Dès lundi quatre janvier, nouvelle série en sept épisodes : sept versets que tout le monde cite mal. Abonne-toi maintenant pour ne pas rater le premier.",
+  "tags": [
+   "#VersetsMalCites",
+   "#Verite"
+  ]
+ },
+ "legendes": {
+  "facebook": "[Prélude · Lundi 4 janv. · Ép. 1/2]\n\nOn répète des versets depuis l'enfance sans jamais lire la phrase d'avant. Résultat : on croit des slogans qui ne sont même pas dans la Bible.\n\nActes 17:11 salue les chrétiens de Bérée parce qu'ils examinaient chaque jour les Écritures pour vérifier si ce qu'on leur disait était exact.\n\nDès lundi 4 janvier, nouvelle série en 7 épisodes : « 7 versets que tout le monde cite mal ».\n\nQuel verset biblique t'a le plus surpris quand tu l'as enfin lu en entier ? Dis-le en commentaire 👇\n\n👉 Défi du jour : Ouvre un passage que tu cites souvent par cœur et lis les trois versets qui le précèdent.\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 2/2 demain.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Bible #Sagesse #Verite #VersetsMalCites",
+  "instagram": "[Prélude · Lundi 4 janv. · Ép. 1/2]\n\nOn répète des versets depuis l'enfance sans jamais lire la phrase d'avant. Résultat : on croit des slogans qui ne sont même pas dans la Bible.\n\nActes 17:11 salue les chrétiens de Bérée parce qu'ils examinaient chaque jour les Écritures pour vérifier si ce qu'on leur disait était exact.\n\nDès lundi 4 janvier, nouvelle série en 7 épisodes : « 7 versets que tout le monde cite mal ».\n\nQuel verset biblique t'a le plus surpris quand tu l'as enfin lu en entier ? Dis-le en commentaire 👇\n\n👉 Défi du jour : Ouvre un passage que tu cites souvent par cœur et lis les trois versets qui le précèdent.\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 2/2 demain.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Bible #Sagesse #Verite #VersetsMalCites",
+  "telegram": "[Prélude · Lundi 4 janv. · Ép. 1/2]\n\nOn répète des versets depuis l'enfance sans jamais lire la phrase d'avant. Résultat : on croit des slogans qui ne sont même pas dans la Bible.\n\nActes 17:11 salue les chrétiens de Bérée parce qu'ils examinaient chaque jour les Écritures pour vérifier si ce qu'on leur disait était exact.\n\nDès lundi 4 janvier, nouvelle série en 7 épisodes : « 7 versets que tout le monde cite mal ».\n\nQuel verset biblique t'a le plus surpris quand tu l'as enfin lu en entier ? Dis-le en commentaire 👇\n\n👉 Défi du jour : Ouvre un passage que tu cites souvent par cœur et lis les trois versets qui le précèdent.\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 2/2 demain.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Bible #Sagesse #Verite #VersetsMalCites",
+  "tiktok": "[Prélude · Lundi 4 janv. · Ép. 1/2]\n\nON T'A RÉPÉTÉ CES VERSETS — MAIS AS-TU LU LE TEXTE ? (Actes 17:11)\n\nQuel verset biblique t'a le plus surpris quand tu l'as enfin lu en entier ? Dis-le en commentaire 👇\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 2/2 demain.\n\n#BoussoleDOr #Bible #Sagesse #Verite #VersetsMalCites",
+  "youtube": "[Prélude · Lundi 4 janv. · Ép. 1/2]\n\nON T'A RÉPÉTÉ CES VERSETS — MAIS AS-TU LU LE TEXTE ? (Actes 17:11)\n\nQuel verset biblique t'a le plus surpris quand tu l'as enfin lu en entier ? Dis-le en commentaire 👇\n\n🔔 Abonne-toi à @boussoledorcoach pour ne pas rater l'épisode 2/2 demain.\n\n#BoussoleDOr #Bible #Sagesse #Verite #VersetsMalCites",
+  "threads": "[Prélude · Lundi 4 janv. · Ép. 1/2]\n\n« Pendant des années, on a répété des versets coupés en deux. Dès lundi, on ouvre le texte et on vérifie ce qui est vraiment écrit. » (Actes 17:11)\n\nQuel verset biblique t'a le plus surpris quand tu l'as enfin lu en entier ? Dis-le en commentaire 👇\n\n🧭 Boussole d'Or · @boussoledorcoach",
+  "statut": "[Prélude · Lundi 4 janv. · Ép. 1/2]\n\nPendant des années, on a répété des versets coupés en deux. Dès lundi, on ouvre le texte et on vérifie ce qui est vraiment écrit. (Actes 17:11)\n\n🧭 Boussole d'Or · @boussoledorcoach"
+ },
+ "texteAudio": "Bonjour la famille ! Boussole d'Or au micro. Écoute bien ceci. On répète des versets depuis l'enfance, sans jamais lire la phrase d'avant. Résultat : on croit des slogans qui ne sont même pas dans la Bible. Les chrétiens de Bérée, dans les Actes, chapitre dix-sept, verset onze, avaient une règle simple : ils examinaient chaque jour les Écritures pour voir si ce qu'on leur disait était exact. Dès lundi quatre janvier, nouvelle série en sept épisodes : sept versets que tout le monde cite mal. Abonne-toi maintenant pour ne pas rater le premier. Ton défi du jour : Ouvre un passage que tu cites souvent par cœur et lis les trois versets qui le précèdent. Avance avec lucidité et courage. À demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 265023
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 316791
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 48,
+   "octets": 576200
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 34.5,
+   "octets": 8677515
+  }
+ },
+ "carrousel": [
+  {
+   "nom": "carrousel-1.jpg",
+   "octets": 238105
+  },
+  {
+   "nom": "carrousel-2.jpg",
+   "octets": 218659
+  },
+  {
+   "nom": "carrousel-3.jpg",
+   "octets": 196910
+  },
+  {
+   "nom": "carrousel-4.jpg",
+   "octets": 257509
+  },
+  {
+   "nom": "carrousel-5.jpg",
+   "octets": 217140
+  },
+  {
+   "nom": "carrousel-6.jpg",
+   "octets": 231954
+  }
+ ],
+ "fabrique": "2027-01-02T06:31:13.929Z"
+}

@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-14",
+ "id": "2027-01-14",
+ "version": "ff35d9ac178e",
+ "theme": "famille",
+ "titre": "Appelle tes parents",
+ "etiquette": "jeudi · Couple & famille",
+ "voix": {
+  "mode": "duo",
+  "principale": "Despina",
+  "seconde": "Algieba",
+  "libelle": "Despina & Algieba"
+ },
+ "provisoire": false,
+ "jour": {
+  "date": "2027-01-14",
+  "titre": "Appelle tes parents",
+  "phrase": "Un jour, tu donneras tout pour entendre encore sa voix. Aujourd'hui, il suffit d'un appel.",
+  "or": "il suffit d'un appel",
+  "legende": "On est occupés. Le travail, les enfants, les soucis… et les semaines passent sans qu'on appelle papa, maman, la grand-mère au village 📞\n\nEux ne demandent pas grand-chose. Juste savoir que tu vas bien, entendre ta voix, sentir que tu penses à eux.\n\nCet appel de cinq minutes peut illuminer toute leur journée. Et un jour, tu seras heureux de l'avoir passé.\n\nTu as appelé tes parents cette semaine ? 👇",
+  "action": "Appelle aujourd'hui un de tes parents, ou un ancien de ta famille, juste pour prendre des nouvelles.",
+  "voix": "On est occupés, et les semaines passent sans qu'on appelle papa, maman, ou la grand-mère au village. Eux ne demandent pas grand-chose. Juste entendre ta voix. Un jour, tu donneras tout pour l'entendre encore. Aujourd'hui, il suffit d'un appel. Alors, prends ton téléphone. Maintenant.",
+  "theme": "famille"
+ },
+ "legendes": {
+  "facebook": "On est occupés. Le travail, les enfants, les soucis… et les semaines passent sans qu'on appelle papa, maman, la grand-mère au village 📞\n\nEux ne demandent pas grand-chose. Juste savoir que tu vas bien, entendre ta voix, sentir que tu penses à eux.\n\nCet appel de cinq minutes peut illuminer toute leur journée. Et un jour, tu seras heureux de l'avoir passé.\n\nTu as appelé tes parents cette semaine ? 👇\n\n👉 Défi du jour : Appelle aujourd'hui un de tes parents, ou un ancien de ta famille, juste pour prendre des nouvelles.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Couple #Famille",
+  "instagram": "On est occupés. Le travail, les enfants, les soucis… et les semaines passent sans qu'on appelle papa, maman, la grand-mère au village 📞\n\nEux ne demandent pas grand-chose. Juste savoir que tu vas bien, entendre ta voix, sentir que tu penses à eux.\n\nCet appel de cinq minutes peut illuminer toute leur journée. Et un jour, tu seras heureux de l'avoir passé.\n\nTu as appelé tes parents cette semaine ? 👇\n\n👉 Défi du jour : Appelle aujourd'hui un de tes parents, ou un ancien de ta famille, juste pour prendre des nouvelles.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Couple #Famille",
+  "telegram": "On est occupés. Le travail, les enfants, les soucis… et les semaines passent sans qu'on appelle papa, maman, la grand-mère au village 📞\n\nEux ne demandent pas grand-chose. Juste savoir que tu vas bien, entendre ta voix, sentir que tu penses à eux.\n\nCet appel de cinq minutes peut illuminer toute leur journée. Et un jour, tu seras heureux de l'avoir passé.\n\nTu as appelé tes parents cette semaine ? 👇\n\n👉 Défi du jour : Appelle aujourd'hui un de tes parents, ou un ancien de ta famille, juste pour prendre des nouvelles.\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n🧭 Boussole d'Or · @boussoledorcoach\n\n#BoussoleDOr #Sagesse #Couple #Famille",
+  "tiktok": "On est occupés, et les semaines passent sans qu'on appelle papa, maman, ou la grand-mère au village.\n\nTu as appelé tes parents cette semaine ? 👇\n\n🔔 Abonne-toi à @boussoledorcoach et envoie ce message à un proche.\n\n#BoussoleDOr #Sagesse #Couple #Famille",
+  "youtube": "Appelle tes parents #Shorts",
+  "threads": "« Un jour, tu donneras tout pour entendre encore sa voix. Aujourd'hui, il suffit d'un appel. »\n\nTu as appelé tes parents cette semaine ? 👇\n\n🧭 Boussole d'Or · @boussoledorcoach",
+  "statut": "Un jour, tu donneras tout pour entendre encore sa voix. Aujourd'hui, il suffit d'un appel.\n\n🧭 Boussole d'Or · @boussoledorcoach"
+ },
+ "texteAudio": "Bonjour à toi qui avances chaque jour. Ici Boussole d'Or. On est occupés, et les semaines passent sans qu'on appelle papa, maman, ou la grand-mère au village. Eux ne demandent pas grand-chose. Juste entendre ta voix. Un jour, tu donneras tout pour l'entendre encore. Aujourd'hui, il suffit d'un appel. Alors, prends ton téléphone. Maintenant. Ton défi du jour : Appelle aujourd'hui un de tes parents, ou un ancien de ta famille, juste pour prendre des nouvelles. Garde le cap. On est ensemble, à demain !",
+ "fichiers": {
+  "carre": {
+   "nom": "carre.jpg",
+   "octets": 153813
+  },
+  "statut": {
+   "nom": "statut.jpg",
+   "octets": 168298
+  },
+  "audio": {
+   "nom": "audio.mp3",
+   "duree": 38.3,
+   "octets": 460530
+  },
+  "video": {
+   "nom": "video.mp4",
+   "duree": 26.7,
+   "octets": 3044223
+  }
+ },
+ "carrousel": [
+  {
+   "nom": "carrousel-1.jpg",
+   "octets": 107718
+  },
+  {
+   "nom": "carrousel-2.jpg",
+   "octets": 142423
+  },
+  {
+   "nom": "carrousel-3.jpg",
+   "octets": 141980
+  },
+  {
+   "nom": "carrousel-4.jpg",
+   "octets": 151297
+  },
+  {
+   "nom": "carrousel-5.jpg",
+   "octets": 163144
+  },
+  {
+   "nom": "carrousel-6.jpg",
+   "octets": 134389
+  }
+ ],
+ "fabrique": "2027-01-02T15:52:07.060Z"
+}
