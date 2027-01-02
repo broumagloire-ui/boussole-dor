@@ -3,7 +3,7 @@ import './style.css';
 import { vueJour } from './ecrans/jour.js';
 import { vueCalendrier } from './ecrans/calendrier.js';
 import { vueStudio } from './ecrans/studio.js';
-import { vueCap } from './ecrans/cap.js';
+import { vueCroissance } from './ecrans/croissance.js';
 import { vueReglages } from './ecrans/reglages.js';
 import { prechargement, nettoyer } from './packs.js';
 import { programmerRappels } from './rappels.js';
@@ -15,10 +15,10 @@ const NAV = [
   ['aujourdhui', "Aujourd'hui", ICONES.auj],
   ['calendrier', 'Calendrier', ICONES.cal],
   ['studio', 'Studio', ICONES.studio],
-  ['cap', 'Mon cap', ICONES.cap],
+  ['croissance', 'Croissance', ICONES.croissance],
   ['reglages', 'Réglages', ICONES.regl],
 ];
-const ACTIF = { jour: 'calendrier', bonus: 'studio' };
+const ACTIF = { jour: 'calendrier', bonus: 'studio', cap: 'croissance' };
 
 function nav(ecran) {
   const actif = ACTIF[ecran] || ecran;
@@ -37,7 +37,8 @@ async function router() {
       case 'bonus': await vueJour(app, 'bonus/' + param); break;
       case 'calendrier': vueCalendrier(app, param); break;
       case 'studio': vueStudio(app); break;
-      case 'cap': vueCap(app); break;
+      case 'croissance':
+      case 'cap': vueCroissance(app); break;
       case 'reglages': await vueReglages(app); break;
       default: await vueJour(app, null, { accueil: true });
     }

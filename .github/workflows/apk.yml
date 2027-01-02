@@ -1,0 +1,91 @@
+# Fabrique automatiquement l'APK Android de Boussole d'Or sur GitHub Actions.
+# - Si les secrets de signature (ANDROID_KEYSTORE_BASE64, ANDROID_STORE_PASSWORD, ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD)
+#   sont renseignés : fabrique l'APK Release signé (mises à jour sans désinstaller).
+# - Sinon : fabrique l'APK Debug installable immédiatement sur téléphone pour tester.
+name: APK Boussole d'Or
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/**', 'android/**', 'capacitor.config.json', 'package.json', '.github/workflows/apk.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apk
+  cancel-in-progress: true
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Installer les dépendances Node
+        run: npm ci --no-audit --no-fund
+
+      - name: Vérifier la banque et compiler l'appli web
+        run: |
+          npm test
+          npm run build
+          npx cap sync android
+
+      - name: Préparer la clé de signature (si configurée dans les secrets)
+        id: signature
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          STORE_PASS: ${{ secrets.ANDROID_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          VERSION=$(node -e "const fs=require('fs'); console.log((fs.readFileSync('android/app/build.gradle','utf8').match(/versionName \"([^\"]+)\"/)||[])[1]||'2.0.0')")
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          if [ -n "$KEYSTORE_B64" ] && [ -n "$STORE_PASS" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASS" ]; then
+            mkdir -p signature
+            printf '%s' "$KEYSTORE_B64" | base64 -d > signature/boussole.jks
+            printf 'storeFile=../../signature/boussole.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' "$STORE_PASS" "$KEY_ALIAS" "$KEY_PASS" > signature/keystore.properties
+            echo "mode=release" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=debug" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Compiler l'APK Android
+        run: |
+          chmod +x android/gradlew
+          cd android
+          if [ "${{ steps.signature.outputs.mode }}" = "release" ]; then
+            ./gradlew assembleRelease --console=plain
+          else
+            ./gradlew assembleDebug --console=plain
+          fi
+
+      - name: Préparer le fichier APK final
+        run: |
+          mkdir -p dist-apk
+          V="${{ steps.signature.outputs.version }}"
+          if [ "${{ steps.signature.outputs.mode }}" = "release" ]; then
+            cp android/app/build/outputs/apk/release/app-release.apk "dist-apk/Boussole-dOr-${V}.apk"
+          else
+            cp android/app/build/outputs/apk/debug/app-debug.apk "dist-apk/Boussole-dOr-${V}-debug.apk"
+          fi
+          ls -lh dist-apk/
+
+      - name: Publier l'APK en artefact téléchargeable
+        uses: actions/upload-artifact@v4
+        with:
+          name: Boussole-dOr-APK-${{ steps.signature.outputs.version }}-${{ steps.signature.outputs.mode }}
+          path: dist-apk/*.apk
+          retention-days: 30

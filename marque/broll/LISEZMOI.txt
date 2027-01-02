@@ -1,0 +1,13 @@
+# Dossier B-roll vidéo (Mode Hybride Cinéma v9)
+
+Dépose ici des boucles vidéo verticales ou horizontales libres de droits en `.mp4`
+(ex. `aube.mp4`, `route.mp4`, `travail.mp4`, `nuit.mp4`, `livre.mp4` depuis Pexels ou Pixabay).
+
+Pour activer un clip B-roll sur un épisode dans `contenu/AAAA-MM.json`, ajoute simplement :
+```json
+"broll": "route.mp4"
+```
+
+L'usine recadrera automatiquement le clip en 1080×1920 (30 ips), le bouclera sur la durée de la vidéo,
+et superposera l'habillage Cinéma v9 (voile cinéma, ambiance de la série, hook, sous-titres et verdict).
+Si aucun clip n'est présent, l'usine utilise automatiquement tes décors illustrés `marque/decors/*.jpg` avec mouvement Ken Burns.

@@ -13,12 +13,13 @@ import { RACINE, FFMPEG, PYTHON } from './chemins.mjs';
 import { createCanvas, loadImage } from './toile.mjs';
 import { chargerBanque, chargerBonus } from './banque.mjs';
 import { aligner } from './aligner.mjs';
-import { dessinerCarte, dessinerFond, creerEtoiles, preparerSousTitres, dessinerImageVideo } from '../src/commun/dessin.js';
+import { dessinerCarte, dessinerFond, creerEtoiles, preparerSousTitres, dessinerImageVideo, slidesCarrousel, dessinerSlideCarrousel } from '../src/commun/dessin.js';
+import { ambianceDe } from '../src/commun/marque.js';
 import { etiquette, legende, texteAudio, ajouterJours, aujourdhui, isoDe } from '../src/commun/calendrier.js';
 import { TROUPE, voixDuJour, voixDeSecours, segmentsVideo, segmentsAudio, libelleVoix } from '../src/commun/voix.js';
 
 // Augmenter ce numéro quand le dessin ou le montage change : tous les packs seront refaits.
-const VERSION_RENDU = 8;
+const VERSION_RENDU = 9;
 
 const args = process.argv.slice(2);
 const opt = (n, def) => {
@@ -27,13 +28,14 @@ const opt = (n, def) => {
   return args[i + 1] && !args[i + 1].startsWith('--') ? args[i + 1] : true;
 };
 const cfg = JSON.parse(readFileSync(path.join(RACINE, 'usine', 'config.json'), 'utf8'));
-const SORTIE = path.resolve(RACINE, opt('sortie', 'packs'));
+const LANGUE = String(opt('langue', 'fr')).toLowerCase();
+const SORTIE = path.resolve(RACINE, opt('sortie', LANGUE === 'fr' ? 'packs' : `packs-${LANGUE}`));
 const CACHE = path.join(RACINE, 'voix-cache');
 const sansVideo = opt('sans-video', false);
 const forcer = opt('forcer', false);
 const sha = (s) => createHash('sha1').update(s).digest('hex');
 
-const banque = chargerBanque();
+const banque = chargerBanque(LANGUE);
 let dates = [];
 if (opt('fenetre', false)) {
   const auj = aujourdhui(new Date());
@@ -43,12 +45,12 @@ if (opt('fenetre', false)) {
   for (let d = du; d <= au; d = ajouterJours(d, 1)) dates.push(d);
 }
 const manquantes = dates.filter((d) => !banque.has(d));
-if (manquantes.length) console.warn(`⚠ Pas de contenu pour : ${manquantes.join(', ')}`);
+if (manquantes.length) console.warn(`⚠ Pas de contenu (${LANGUE}) pour : ${manquantes.join(', ')}`);
 dates = dates.filter((d) => banque.has(d));
 
 // Éléments à fabriquer (clé = sous-dossier de sortie) : les jours, plus les bonus avec --bonus
 const elements = new Map(dates.map((d) => [d, { j: banque.get(d), v: voixDuJour(d) }]));
-if (opt('bonus', false)) chargerBonus().forEach((b, i) => elements.set('bonus/' + b.id, { j: b, v: voixDuJour('bonus', i), bonus: true }));
+if (opt('bonus', false)) chargerBonus(LANGUE).forEach((b, i) => elements.set('bonus/' + b.id, { j: b, v: voixDuJour('bonus', i), bonus: true }));
 const versionDe = (k) => {
   const { j, v } = elements.get(k);
   // (v.duo ? 'duo' : 'solo') : même empreinte qu'avant pour les packs en duo déjà fabriqués
@@ -260,15 +262,26 @@ function resoudreScenes(scenesBrutes, mots, duree) {
   return res.sort((a, b) => a.debut - b.debut);
 }
 
+const SON = (nom) => {
+  const f = path.join(RACINE, 'marque', 'sons', `${nom}.wav`);
+  return existsSync(f) ? f : null;
+};
+const BROLL = (nom) => {
+  if (!nom) return null;
+  const f = path.join(RACINE, 'marque', 'broll', nom);
+  return existsSync(f) ? f : null;
+};
+
 async function video(j, d, voix, fichier, decors = []) {
   const listeDecors = (Array.isArray(decors) ? decors : [decors]).filter(Boolean);
   const decor = listeDecors[0] || null;
+  const broll = BROLL(j.broll);
   const { largeur: W, hauteur: H, ips, crf } = cfg.video;
   const c = createCanvas(W, H), ctx = c.getContext('2d');
   const fond = createCanvas(W, H);
-  dessinerFond(fond.getContext('2d'), W, H, d, { etoiles: false, filigrane: false });
-  const debutVoix = 0.12;
-  const finAccroche = voix.finAccroche ? debutVoix + voix.finAccroche : debutVoix + Math.min(8, Math.max(3.5, voix.duree * 0.22));
+  dessinerFond(fond.getContext('2d'), W, H, d, { etoiles: false, filigrane: false, ambiance: ambianceDe(j) });
+  const debutVoix = 0.08;
+  const finAccroche = voix.finAccroche ? debutVoix + voix.finAccroche : debutVoix + Math.min(7, Math.max(3.2, voix.duree * 0.22));
   const dores = motsDores(j);
   const mots = voix.mots.map((m) => ({
     ...m, d: m.d + debutVoix, f: m.f + debutVoix,
@@ -276,16 +289,78 @@ async function video(j, d, voix, fichier, decors = []) {
   }));
   const st = preparerSousTitres(ctx, mots, W);
   const finVoix = mots[mots.length - 1].f;
-  const duree = finVoix + 0.45 + 4.6;
+  const outro = finVoix + 0.4;
+  const duree = outro + 4.2;
   const scenes = resoudreScenes(await chargerScenes(j), mots, duree);
-  const v = { fond, decor, decors: listeDecors, scenes, etoiles: creerEtoiles(W, H, d, decor ? 110 : 260), jour: j, etiquette: etiquette(j), ...st, debutVoix, finAccroche, finVoix, duree };
-  const p = spawn(FFMPEG, ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(ips), '-i', 'pipe:0',
-    '-i', voix.wav, '-stream_loop', '-1', '-i', musiqueDe(j), '-filter_complex',
-    `[1:a]adelay=${Math.round(debutVoix * 1000)}:all=1,aformat=sample_rates=44100:channel_layouts=stereo[v];` +
-    `[2:a]volume=${cfg.musique.volumeVideo},aformat=sample_rates=44100:channel_layouts=stereo,afade=t=in:d=1.2[m];` +
-    `[v][m]amix=inputs=2:duration=longest:normalize=0,afade=t=out:st=${(duree - 2.2).toFixed(2)}:d=2.2[a]`,
-    '-map', '0:v', '-map', '[a]', '-t', duree.toFixed(2), '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf),
-    '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '128k', fichier], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const v = {
+    fond, decor, decors: listeDecors, scenes, transparent: Boolean(broll),
+    etoiles: creerEtoiles(W, H, d, broll || decor ? 95 : 220),
+    jour: j, etiquette: etiquette(j), ...st, debutVoix, finAccroche, finVoix, duree,
+  };
+
+  // Entrées ffmpeg : [0] flux RGBA Canvas, [1] voix, [2] musique, puis B-roll éventuel + effets sonores
+  const inputs = [
+    '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', String(ips), '-i', 'pipe:0',
+    '-i', voix.wav,
+    '-stream_loop', '-1', '-i', musiqueDe(j),
+  ];
+  let idxIn = 3;
+  let idxBroll = null;
+  if (broll) {
+    inputs.push('-stream_loop', '-1', '-i', broll);
+    idxBroll = idxIn++;
+  }
+
+  // Effets sonores discrets (hook à 0s, bascule à finAccroche + trait rouge, verdict à l'outro)
+  const cues = [];
+  const fHook = SON('hook');
+  const fBascule = SON('bascule');
+  const fVerdict = SON('verdict');
+  if (fHook) cues.push({ fichier: fHook, ms: 0, vol: 0.28 });
+  if (fBascule && finAccroche > 1 && finAccroche < finVoix - 1) cues.push({ fichier: fBascule, ms: Math.round(finAccroche * 1000), vol: 0.24 });
+  if (fVerdict) cues.push({ fichier: fVerdict, ms: Math.round((outro + 0.2) * 1000), vol: 0.26 });
+  if (fBascule && j.mythe && j.verdict) cues.push({ fichier: fBascule, ms: Math.round((outro + 0.52) * 1000), vol: 0.2 });
+
+  const sfxInputs = [];
+  for (const cue of cues) {
+    inputs.push('-i', cue.fichier);
+    sfxInputs.push({ idx: idxIn++, ms: cue.ms, vol: cue.vol });
+  }
+
+  const filtres = [];
+  let mapVideo = '0:v';
+  if (idxBroll !== null) {
+    filtres.push(
+      `[${idxBroll}:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},fps=${ips},format=rgba[bg]`,
+      `[bg][0:v]overlay=0:0:shortest=1,format=yuv420p[vout]`,
+    );
+    mapVideo = '[vout]';
+  }
+
+  const mixLabels = ['[v]', '[m]'];
+  filtres.push(
+    `[1:a]adelay=${Math.round(debutVoix * 1000)}:all=1,aformat=sample_rates=48000:channel_layouts=stereo[v]`,
+    `[2:a]volume=${cfg.musique.volumeVideo},aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:d=0.9[m]`,
+  );
+  sfxInputs.forEach((s, i) => {
+    const lbl = `[s${i}]`;
+    filtres.push(`[${s.idx}:a]adelay=${s.ms}:all=1,volume=${s.vol},aformat=sample_rates=48000:channel_layouts=stereo${lbl}`);
+    mixLabels.push(lbl);
+  });
+  filtres.push(
+    `${mixLabels.join('')}amix=inputs=${mixLabels.length}:duration=longest:normalize=0,` +
+    `afade=t=out:st=${(duree - 1.8).toFixed(2)}:d=1.8,` +
+    `loudnorm=I=-14:TP=-1.5:LRA=11[a]`,
+  );
+
+  const p = spawn(FFMPEG, [
+    '-y', '-loglevel', 'error', ...inputs,
+    '-filter_complex', filtres.join(';'),
+    '-map', mapVideo, '-map', '[a]', '-t', duree.toFixed(2),
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', String(crf),
+    '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-movflags', '+faststart',
+    '-c:a', 'aac', '-ar', '48000', '-b:a', '192k', fichier,
+  ], { stdio: ['pipe', 'inherit', 'inherit'] });
   const fini = new Promise((ok, ko) => p.on('close', (code) => (code === 0 ? ok() : ko(new Error('ffmpeg a échoué : ' + code)))));
   const total = Math.ceil(duree * ips);
   for (let i = 0; i < total; i++) {
@@ -298,6 +373,20 @@ async function video(j, d, voix, fichier, decors = []) {
   return duree;
 }
 
+function carrousel(j, dos, decors = []) {
+  const slides = slidesCarrousel(j);
+  const et = etiquette(j);
+  return slides.map((slide, i) => {
+    const nom = `carrousel-${i + 1}.jpg`;
+    const fichier = path.join(dos, nom);
+    const c = createCanvas(1080, 1350);
+    const decor = decors.length ? decors[i % decors.length] : null;
+    dessinerSlideCarrousel(c.getContext('2d'), 1080, 1350, j, slide, { index: i, total: slides.length, etiquette: et, decor });
+    writeFileSync(fichier, c.encodeSync('jpeg', 90));
+    return { nom, octets: octets(fichier) };
+  });
+}
+
 for (const d of aFaire) {
   const { j, v, bonus } = elements.get(d);
   const dos = path.join(SORTIE, d);
@@ -307,6 +396,7 @@ for (const d of aFaire) {
   const decor = decors[0] || null;
   carte(j, d, 1080, 1350, path.join(dos, 'carre.jpg'), decor);
   carte(j, d, 1080, 1920, path.join(dos, 'statut.jpg'), decor);
+  const slides = carrousel(j, dos, decors);
   const dureeAudio = audio(j, assembler(morceaux[d].audio), path.join(dos, 'audio.mp3'));
   let dureeVideo = null;
   if (!sansVideo) dureeVideo = await video(j, d, assembler(morceaux[d].video), path.join(dos, 'video.mp4'), decors);
@@ -321,6 +411,7 @@ for (const d of aFaire) {
     legendes: Object.fromEntries(['facebook', 'instagram', 'telegram', 'tiktok', 'youtube', 'threads', 'statut'].map((r) => [r, legende(j, r)])),
     texteAudio: texteAudio(j),
     fichiers,
+    carrousel: slides,
     fabrique: new Date().toISOString(),
   };
   writeFileSync(path.join(dos, 'pack.json'), JSON.stringify(pack, null, 1));

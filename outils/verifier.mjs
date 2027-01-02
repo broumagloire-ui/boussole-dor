@@ -3,6 +3,7 @@ import { createCanvas } from '../usine/toile.mjs';
 import { chargerBanque, chargerBonus } from '../usine/banque.mjs';
 import { decouper, blocTexte } from '../src/commun/dessin.js';
 import { ajouterJours, jourSemaine, legende, THEMES } from '../src/commun/calendrier.js';
+import { AMBIANCES } from '../src/commun/marque.js';
 
 const erreurs = [], alertes = [];
 const err = (d, m) => erreurs.push(`${d} : ${m}`);
@@ -25,6 +26,9 @@ function verifierJour(j, id, bonus = false) {
   if (!tient(j.phrase, j.or, 1080, 1350)) err(id, 'la phrase ne tient pas bien sur la carte');
   const mv = nbMots(j.voix || '');
   if (mv < 30 || mv > 240) err(id, `voix : ${mv} mots (30 à 240 attendus)`);
+  if (j.format && !['impact', 'revelation'].includes(j.format)) err(id, `format inconnu : ${j.format}`);
+  if (j.format === 'impact' && mv > 115) alerte(id, `format impact un peu long (${mv} mots, cible 70-95)`);
+  if (j.ambiance && !AMBIANCES[j.ambiance]) err(id, `ambiance inconnue : ${j.ambiance}`);
   if ((j.legende || '').length > 1400) err(id, 'légende trop longue');
   if (!/[.!?]$/.test(j.action || '')) err(id, "l'action doit finir par un point");
   for (const champ of ['phrase', 'voix', 'action', 'titre']) {
@@ -32,7 +36,7 @@ function verifierJour(j, id, bonus = false) {
     if (/"/.test(j[champ] || '')) err(id, `guillemets droits dans « ${champ} » : utiliser « »`);
   }
   if (/\d+\s*:\s*\d+/.test(j.voix || '')) err(id, 'voix : écrire les références en toutes lettres (chapitre, verset)');
-  if (j.theme === 'special' && !j.etiquette) err(id, 'jour spécial sans étiquette');
+  if (j.theme === 'special' && !j.etiquette && !j.serie) err(id, 'jour spécial sans étiquette');
   if (j.theme && !THEMES[j.theme]) err(id, `thème inconnu : ${j.theme}`);
   if (!bonus && legende(j, 'threads').length > 500) err(id, 'légende Threads > 500 caractères');
 }

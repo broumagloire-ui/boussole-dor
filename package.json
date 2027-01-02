@@ -1,6 +1,6 @@
 {
   "name": "boussole-dor",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "Boussole d'Or : coach motivation qui prépare et publie chaque jour images, vidéos, textes et audios",
   "type": "module",
@@ -10,6 +10,7 @@
     "test": "node outils/verifier.mjs",
     "usine": "node usine/fabriquer.mjs",
     "musique": "node usine/musique.mjs",
+    "sons": "node usine/sons.mjs",
     "android": "node outils/build.mjs && npx cap sync android",
     "apk": "node outils/apk.mjs"
   },

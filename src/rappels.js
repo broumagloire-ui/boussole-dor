@@ -1,14 +1,14 @@
-// Rappels du jour (notifications locales) : programmés pour les 14 prochains jours à chaque ouverture.
+// Rappels du jour (notifications locales) alignés sur la cadence v2 : vidéo matin, commentaires midi, carrousel soir, bilan.
 import { LocalNotifications, estNatif } from './natif.js';
 import { reglages } from './etat.js';
 import { jourDe } from './packs.js';
 import { aujourdhui } from './commun/calendrier.js';
 
 const TEXTES = {
-  matin: (j) => ({ title: '🧭 Ton pack du jour est prêt', body: `« ${j.titre} » : ton statut du matin t'attend.` }),
-  midi: () => ({ title: "📸 C'est l'heure du post", body: "Publie l'image du jour sur Facebook, Instagram et Threads." }),
-  soir: () => ({ title: '🎬 La vidéo du soir', body: 'TikTok, Reels, Shorts : publie la vidéo du jour (pense au son tendance).' }),
-  gratitude: () => ({ title: '🌙 Trois mercis', body: 'Avant de dormir, note trois choses pour lesquelles tu dis merci.' }),
+  matin: (j) => ({ title: '🎬 Vidéo du matin prête', body: `« ${j.titre} » : publie sur TikTok, Shorts, Reels et en Statut WhatsApp.` }),
+  midi: () => ({ title: '💬 Réponds aux commentaires', body: 'Répondre aux commentaires du matin relance la portée de ta vidéo.' }),
+  soir: (j) => ({ title: '📑 Carrousel 6 slides du soir', body: `« ${j.titre} » : publie les 6 slides sur TikTok Mode Photo et Instagram.` }),
+  gratitude: () => ({ title: '📈 Bilan Croissance & Abonnés', body: 'Note tes vues et tes abonnés du jour dans Croissance.' }),
 };
 const BASE = { matin: 100, midi: 200, soir: 300, gratitude: 400 };
 
@@ -30,8 +30,13 @@ export async function programmerRappels() {
         const [hh, mm] = conf.heure.split(':').map(Number);
         const at = new Date(jour.getFullYear(), jour.getMonth(), jour.getDate(), hh, mm);
         if (at <= maintenant) continue;
-        liste.push({ id: BASE[cle] + i, ...TEXTES[cle](j), schedule: { at, allowWhileIdle: true }, smallIcon: 'ic_stat_boussole',
-          extra: { ecran: cle === 'gratitude' ? 'cap' : 'aujourdhui' } });
+        liste.push({
+          id: BASE[cle] + i,
+          ...TEXTES[cle](j),
+          schedule: { at, allowWhileIdle: true },
+          smallIcon: 'ic_stat_boussole',
+          extra: { ecran: cle === 'gratitude' ? 'croissance' : 'aujourdhui' },
+        });
       }
     }
     if (liste.length) await LocalNotifications.schedule({ notifications: liste });
@@ -53,5 +58,10 @@ export async function demanderRappels() {
 
 export async function rappelTest() {
   if (!estNatif) return;
-  await LocalNotifications.schedule({ notifications: [{ id: 999, title: '🧭 Boussole d’Or', body: 'Les rappels fonctionnent. Garde le cap !', schedule: { at: new Date(Date.now() + 5000), allowWhileIdle: true }, smallIcon: 'ic_stat_boussole' }] });
+  await LocalNotifications.schedule({
+    notifications: [{
+      id: 999, title: '🧭 Boussole d’Or', body: 'Les rappels fonctionnent. Garde le cap !',
+      schedule: { at: new Date(Date.now() + 5000), allowWhileIdle: true }, smallIcon: 'ic_stat_boussole',
+    }],
+  });
 }
