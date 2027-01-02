@@ -106,11 +106,25 @@ export function legende(j, reseau = 'facebook') {
     ? String(j.accroche).replace(/\s*\|\s*/g, ' — ')
     : premierePhrase(j.voix || j.phrase);
 
+  const couperPropre = (txt, max) => (txt.length <= max ? txt : txt.slice(0, max - 1).replace(/\s+\S*$/, '') + '…');
+  const titreYoutube = () => {
+    const suffixe = ' #Shorts';
+    const base = j.accroche ? accrocheCourte : j.titre;
+    const avecSource = j.source ? `${base} (${j.source})${suffixe}` : `${base}${suffixe}`;
+    if (avecSource.length <= 100) return avecSource;
+    const sansSource = `${base}${suffixe}`;
+    if (sansSource.length <= 100) return sansSource;
+    const court = j.source ? `${j.titre} (${j.source})${suffixe}` : `${j.titre}${suffixe}`;
+    if (court.length <= 100) return court;
+    return couperPropre(j.titre, 100 - suffixe.length) + suffixe;
+  };
+
   switch (reseau) {
     case 'statut': // texte seul (statut WhatsApp, Telegram court)
       return [badgeSerie, `${j.phrase}${source}`, signature].filter(Boolean).join('\n\n');
+    case 'youtube': // titre YouTube Shorts strictement <= 100 caractères
+      return titreYoutube();
     case 'tiktok':
-    case 'youtube':
     case 'reel':
       return [badgeSerie, `${accrocheCourte}${source}`, questionDebat(j), suite, tags].filter(Boolean).join('\n\n');
     case 'threads':

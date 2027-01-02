@@ -315,14 +315,14 @@ const RESEAUX = {
     },
 
     apercu: (pack) => [
-      `Short ${pack.fichiers.video.nom} (${pack.fichiers.video.duree} s) « ${pack.titre} #Shorts »`,
+      `Short ${pack.fichiers.video.nom} (${pack.fichiers.video.duree} s) « ${(pack.legendes.youtube || `${pack.titre} #Shorts`).slice(0, 100)} »`,
     ],
 
     async publier(pack) {
       const tok = await this._token();
       const video = await telecharger(pack, 'video');
-      const titre = `${pack.titre} #Shorts`.slice(0, 100);
-      const description = pack.legendes.youtube || pack.legendes.tiktok || pack.titre;
+      const titre = (pack.legendes.youtube || `${pack.titre} #Shorts`).slice(0, 100);
+      const description = pack.legendes.tiktok || pack.legendes.instagram || pack.titre;
       const init = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {
         method: 'POST',
         headers: {

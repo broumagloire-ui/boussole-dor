@@ -12,7 +12,8 @@ import { rappelsAutorises, demanderRappels } from '../rappels.js';
 
 const ONGLETS = { video: 'Vidéo', carrousel: 'Carrousel', statut: 'Statut', carre: 'Post', audio: 'Audio' };
 const ONGLETS_LEGENDE = [
-  ['tiktok', 'TikTok / Shorts'],
+  ['tiktok', 'TikTok'],
+  ['youtube', 'YouTube Shorts'],
   ['instagram', 'Instagram'],
   ['telegram', 'Telegram'],
   ['statut', 'WhatsApp'],

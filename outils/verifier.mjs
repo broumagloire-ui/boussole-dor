@@ -39,6 +39,7 @@ function verifierJour(j, id, bonus = false) {
   if (j.theme === 'special' && !j.etiquette && !j.serie) err(id, 'jour spécial sans étiquette');
   if (j.theme && !THEMES[j.theme]) err(id, `thème inconnu : ${j.theme}`);
   if (!bonus && legende(j, 'threads').length > 500) err(id, 'légende Threads > 500 caractères');
+  if (legende(j, 'youtube').length > 100) err(id, `titre YouTube Shorts > 100 caractères (${legende(j, 'youtube').length})`);
 }
 
 const banque = chargerBanque();

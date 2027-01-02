@@ -17,7 +17,7 @@ export const RESEAUX = {
   tiktok: { nom: 'TikTok', couleur: '#161823', lettre: 'Tk', paquets: ['com.zhiliaoapp.musically', 'com.ss.android.ugc.trill', 'com.zhiliaoapp.musically.go'], formats: ['video', 'carrousel', 'statut'], legende: 'tiktok',
     aide: 'Colle la légende (déjà copiée). En Mode Photo, sélectionne les 6 slides.' },
   youtube: { nom: 'YouTube Shorts', couleur: '#FF0033', lettre: '▶', paquets: ['com.google.android.youtube'], formats: ['video'], legende: 'youtube',
-    aide: 'Choisis « Short », puis colle la légende copiée.' },
+    aide: 'Choisis « Short », puis colle le titre (déjà copié, ≤ 100 caractères).' },
   instagram: { nom: 'Instagram', couleur: '#E1306C', lettre: 'In', paquets: ['com.instagram.android'], formats: ['video', 'carrousel', 'carre', 'statut'], legende: 'instagram',
     aide: 'Choisis Reel, Publication (carrousel 6 slides) ou Story, puis colle la légende.' },
   whatsapp: { nom: 'Statut WhatsApp', couleur: '#25D366', lettre: 'W', paquets: 'whatsapp', formats: ['video', 'statut', 'texte'], legende: 'statut',
